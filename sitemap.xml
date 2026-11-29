@@ -133,6 +133,27 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://taste10.com/pl/poradniki-smaku/odmiany-jablek.html"/>
   </url>
   <url>
+    <loc>https://taste10.com/guides/types-of-cheese.html</loc>
+    <lastmod>2026-11-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://taste10.com/guides/types-of-cheese.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://taste10.com/de/geschmacksratgeber/kaesesorten.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://taste10.com/pl/poradniki-smaku/rodzaje-serow.html"/>
+  </url>
+  <url>
+    <loc>https://taste10.com/de/geschmacksratgeber/kaesesorten.html</loc>
+    <lastmod>2026-11-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://taste10.com/guides/types-of-cheese.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://taste10.com/de/geschmacksratgeber/kaesesorten.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://taste10.com/pl/poradniki-smaku/rodzaje-serow.html"/>
+  </url>
+  <url>
+    <loc>https://taste10.com/pl/poradniki-smaku/rodzaje-serow.html</loc>
+    <lastmod>2026-11-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://taste10.com/guides/types-of-cheese.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://taste10.com/de/geschmacksratgeber/kaesesorten.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://taste10.com/pl/poradniki-smaku/rodzaje-serow.html"/>
+  </url>
+  <url>
     <loc>https://taste10.com/guides/what-does-sea-urchin-taste-like.html</loc>
     <lastmod>2026-11-11</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://taste10.com/guides/what-does-sea-urchin-taste-like.html"/>
@@ -1037,21 +1058,21 @@
   </url>
   <url>
     <loc>https://taste10.com/guides/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://taste10.com/guides/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://taste10.com/de/geschmacksratgeber/"/>
     <xhtml:link rel="alternate" hreflang="pl" href="https://taste10.com/pl/poradniki-smaku/"/>
   </url>
   <url>
     <loc>https://taste10.com/de/geschmacksratgeber/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://taste10.com/guides/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://taste10.com/de/geschmacksratgeber/"/>
     <xhtml:link rel="alternate" hreflang="pl" href="https://taste10.com/pl/poradniki-smaku/"/>
   </url>
   <url>
     <loc>https://taste10.com/pl/poradniki-smaku/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://taste10.com/guides/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://taste10.com/de/geschmacksratgeber/"/>
     <xhtml:link rel="alternate" hreflang="pl" href="https://taste10.com/pl/poradniki-smaku/"/>

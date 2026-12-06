@@ -139,6 +139,19 @@ body.site-taste10 header.top .brand {
   white-space: nowrap;
 }
 
+/* Six entries since Taste Tools (6 December 2026): the German names needed
+   about 1,100 px and pushed the language menu off a 1,030 px screen. Between
+   the menu button (1,024 px and below) and 1,200 px the menu is set a little
+   tighter, in every language. */
+@media (min-width: 1025px) and (max-width: 1200px) {
+  .site-menu {
+    gap: 0.85rem;
+  }
+  .site-menu a {
+    font-size: 0.88rem;
+  }
+}
+
 .site-menu a:hover {
   color: var(--ink);
 }
@@ -908,4 +921,395 @@ body.site-taste10 footer.bottom .footer-stores .store {
 
 body.site-taste10 footer.bottom .footer-stores .store strong {
   font-size: 1rem;
+}
+
+/* ---------------------------------------------------------------------
+   Taste Tools (since 6 December 2026; version 2 the same day, after
+   Patrick's review): a tool page opens with its headline, one line and the
+   tool, as on Vaultaire's tool pages. Questions come one at a time as big
+   picture tiles (the app's food characters); a tap moves on. The result is
+   three picture cards that land after a short shuffle.
+   --------------------------------------------------------------------- */
+.lede {
+  font-size: 1.15rem;
+  color: var(--ink-soft);
+  margin: -0.25rem 0 1.25rem;
+}
+
+.tool {
+  margin: 0 0 2.25rem;
+  padding: 1.25rem 1rem 1.4rem;
+  border-radius: 24px;
+  background: var(--glass);
+  border: 1px solid var(--glass-edge);
+  box-shadow: var(--shadow);
+}
+
+/* "hidden" must win over the display rules below (the Back button showed on
+   the first question when .tool-back's display: block overrode it). */
+.tool [hidden] {
+  display: none !important;
+}
+
+.tool-progress {
+  display: flex;
+  justify-content: center;
+  gap: 0.5rem;
+  list-style: none;
+  margin: 0 0 0.75rem;
+  padding: 0;
+}
+
+.tool-progress li {
+  width: 2.2rem;
+  height: 0.35rem;
+  border-radius: 999px;
+  background: var(--line);
+  transition: background 0.25s;
+}
+
+.tool-progress li.on {
+  background: var(--accent);
+}
+
+.step-q {
+  text-align: center;
+  font-size: 1.45rem;
+  font-weight: 800;
+  margin: 0.25rem 0 1rem;
+  line-height: 1.25;
+}
+
+.step:not([hidden]) {
+  animation: tool-in 0.3s ease-out;
+}
+
+.tiles {
+  display: grid;
+  gap: 0.7rem;
+  grid-template-columns: repeat(2, 1fr);
+}
+
+@media (min-width: 640px) {
+  .tiles-6,
+  .tiles-3 {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .tiles-2 {
+    max-width: 30rem;
+    margin: 0 auto;
+  }
+}
+
+.tiles-3 .tile:last-child:nth-child(odd) {
+  grid-column: 1 / -1;
+}
+
+@media (min-width: 640px) {
+  .tiles-3 .tile:last-child:nth-child(odd) {
+    grid-column: auto;
+  }
+}
+
+.tile {
+  font: inherit;
+  color: var(--ink);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.8rem 0.5rem 0.9rem;
+  border-radius: 20px;
+  border: 2px solid transparent;
+  background: var(--surface);
+  box-shadow: 0 1px 3px rgba(31, 26, 23, 0.08);
+  cursor: pointer;
+  transition: transform 0.15s, border-color 0.15s, box-shadow 0.15s;
+}
+
+.tile img {
+  width: 104px;
+  height: 104px;
+  object-fit: cover;
+  border-radius: 50%;
+  transition: transform 0.2s;
+}
+
+.tile span {
+  font-weight: 700;
+  font-size: 1rem;
+  line-height: 1.2;
+  text-align: center;
+}
+
+.tile:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 18px rgba(31, 26, 23, 0.12);
+}
+
+.tile:hover img {
+  transform: rotate(-4deg) scale(1.06);
+}
+
+.tile:focus-visible {
+  outline: 3px solid var(--accent-deep);
+  outline-offset: 2px;
+}
+
+.tile.chosen {
+  border-color: var(--accent);
+  background: var(--honey);
+  transform: scale(0.97);
+}
+
+.tile-icon svg {
+  width: 56px;
+  height: 56px;
+  margin: 20px 0;
+  color: var(--accent);
+}
+
+.tool-back {
+  font: inherit;
+  display: block;
+  margin: 1rem auto 0;
+  padding: 0.4rem 1rem;
+  border: 0;
+  background: none;
+  color: var(--ink-soft);
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.tool-result h2 {
+  text-align: center;
+  margin: 0.25rem 0 1rem;
+}
+
+.tool-result h2:focus {
+  outline: none;
+}
+
+.result-cards {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 0.8rem;
+}
+
+@media (min-width: 640px) {
+  .result-cards {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.result-card {
+  display: flex;
+  flex-direction: column;
+  background: var(--surface);
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 2px 10px rgba(31, 26, 23, 0.08);
+  animation: card-land 0.45s cubic-bezier(0.2, 1.4, 0.4, 1) both;
+}
+
+/* On a phone a card is a row: picture left, words right, so all three fit. */
+@media (max-width: 639px) {
+  .result-card {
+    display: grid;
+    grid-template-columns: 7rem 1fr;
+    grid-template-rows: auto auto auto 1fr;
+    column-gap: 0.8rem;
+  }
+  .result-cards .result-card img {
+    grid-row: 1 / 5;
+    width: 7rem;
+    height: 100%;
+    min-height: 7rem;
+  }
+}
+
+/* height: auto, or the height="400" in the HTML wins over the square shape. */
+.result-card img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1;
+  object-fit: cover;
+  display: block;
+}
+
+/* The articles' dish tables keep a dish name on one line; cards must wrap. */
+.tool .dish-name,
+.dish-grid .dish-name {
+  white-space: normal;
+}
+
+.shuffling .result-card img {
+  filter: blur(1px);
+}
+
+.result-card .dish-cuisine {
+  margin: 0.7rem 0.9rem 0 0;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--accent-deep);
+}
+
+.result-card .dish-name {
+  margin: 0.15rem 0.9rem 0 0;
+  font-size: 1.15rem;
+  line-height: 1.25;
+}
+
+.result-card .dish-taste {
+  margin: 0.25rem 0.9rem 0.9rem 0;
+  font-size: 0.93rem;
+  color: var(--ink-soft);
+  line-height: 1.4;
+}
+
+/* "Find a recipe" only when the visitor will cook at home (Patrick,
+   6 December 2026); ordering in or eating out needs no recipe. */
+.dish-recipe {
+  display: none;
+}
+
+.result-cards[data-how="home"] .dish-recipe {
+  display: inline-block;
+  align-self: start;
+  margin: -0.4rem 0.9rem 0.9rem 0;
+  font-size: 0.93rem;
+  font-weight: 700;
+  color: var(--accent-deep);
+}
+
+@media (min-width: 640px) {
+  .result-card .dish-cuisine,
+  .result-card .dish-name,
+  .result-card .dish-taste,
+  .result-cards[data-how="home"] .dish-recipe {
+    margin-left: 0.9rem;
+  }
+}
+
+.result-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 0.5rem;
+  margin: 1.1rem 0 0.5rem;
+}
+
+.btn-main,
+.btn-soft {
+  font: inherit;
+  font-weight: 700;
+  border-radius: 999px;
+  padding: 0.7rem 1.3rem;
+  cursor: pointer;
+}
+
+.btn-main {
+  border: 0;
+  background: var(--accent);
+  color: #fff;
+}
+
+.btn-main:hover {
+  background: var(--accent-deep);
+}
+
+.btn-soft {
+  border: 1px solid var(--line);
+  background: var(--surface);
+  color: var(--ink);
+}
+
+.copied {
+  font-size: 0.9rem;
+  color: var(--accent-deep);
+  font-weight: 700;
+}
+
+.result-tip {
+  margin: 0.75rem 0 0;
+  padding: 0.8rem 1rem;
+  border-radius: 16px;
+  background: var(--honey);
+  font-size: 0.97rem;
+}
+
+@keyframes tool-in {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: none; }
+}
+
+@keyframes card-land {
+  from { opacity: 0; transform: translateY(14px) scale(0.94); }
+  to { opacity: 1; transform: none; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .step:not([hidden]),
+  .result-card {
+    animation: none;
+  }
+  .tile,
+  .tile img {
+    transition: none;
+  }
+}
+
+/* All the dishes, folded away below the tool. */
+.dish-gallery summary {
+  cursor: pointer;
+  font-weight: 700;
+  color: var(--accent-deep);
+  margin-bottom: 1rem;
+}
+
+.dish-grid {
+  list-style: none;
+  margin: 0 0 1.5rem;
+  padding: 0;
+  display: grid;
+  gap: 0.8rem;
+  grid-template-columns: repeat(2, 1fr);
+}
+
+@media (min-width: 640px) {
+  .dish-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+.dish-grid .dish {
+  display: flex;
+  flex-direction: column;
+  font-size: 0.88rem;
+  line-height: 1.35;
+}
+
+.dish-grid img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1;
+  border-radius: 14px;
+  margin-bottom: 0.35rem;
+}
+
+.dish-grid .dish-cuisine {
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--accent-deep);
+}
+
+.dish-grid .dish-taste {
+  color: var(--ink-soft);
 }

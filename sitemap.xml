@@ -1183,6 +1183,27 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://taste10.com/pl/z-zycia-wziete/obiad-w-pracy-co-zamowic.html"/>
   </url>
   <url>
+    <loc>https://taste10.com/taste-tools/what-should-i-eat.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://taste10.com/taste-tools/what-should-i-eat.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://taste10.com/de/geschmacks-tools/was-soll-ich-heute-essen.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://taste10.com/pl/narzedzia-smaku/co-zjesc.html"/>
+  </url>
+  <url>
+    <loc>https://taste10.com/de/geschmacks-tools/was-soll-ich-heute-essen.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://taste10.com/taste-tools/what-should-i-eat.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://taste10.com/de/geschmacks-tools/was-soll-ich-heute-essen.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://taste10.com/pl/narzedzia-smaku/co-zjesc.html"/>
+  </url>
+  <url>
+    <loc>https://taste10.com/pl/narzedzia-smaku/co-zjesc.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://taste10.com/taste-tools/what-should-i-eat.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://taste10.com/de/geschmacks-tools/was-soll-ich-heute-essen.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://taste10.com/pl/narzedzia-smaku/co-zjesc.html"/>
+  </url>
+  <url>
     <loc>https://taste10.com/how-it-works/</loc>
     <lastmod>2026-11-02</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://taste10.com/how-it-works/"/>
@@ -1244,6 +1265,27 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://taste10.com/eating-abroad/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://taste10.com/de/essen-im-ausland/"/>
     <xhtml:link rel="alternate" hreflang="pl" href="https://taste10.com/pl/jedzenie-za-granica/"/>
+  </url>
+  <url>
+    <loc>https://taste10.com/taste-tools/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://taste10.com/taste-tools/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://taste10.com/de/geschmacks-tools/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://taste10.com/pl/narzedzia-smaku/"/>
+  </url>
+  <url>
+    <loc>https://taste10.com/de/geschmacks-tools/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://taste10.com/taste-tools/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://taste10.com/de/geschmacks-tools/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://taste10.com/pl/narzedzia-smaku/"/>
+  </url>
+  <url>
+    <loc>https://taste10.com/pl/narzedzia-smaku/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://taste10.com/taste-tools/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://taste10.com/de/geschmacks-tools/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://taste10.com/pl/narzedzia-smaku/"/>
   </url>
   <url>
     <loc>https://taste10.com/glossary/</loc>

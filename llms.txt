@@ -134,16 +134,19 @@ Key facts:
 ## Taste Tools
 
 - [Taste Tools](https://taste10.com/taste-tools/): Free tools and quizzes for everyday food choices, starting with what to eat today.
+- [Heat-O-Meter: how hot is it? Compare peppers and hot sauces](https://taste10.com/taste-tools/how-hot-is-it.html): How hot is a habanero next to a jalapeño, or sriracha next to Tabasco? Pick two peppers or hot sauces and see how many times hotter one is.
 - [Your Mood Food Roulette: what should I eat?](https://taste10.com/taste-tools/what-should-i-eat.html): Can’t decide what to eat? Tap what you’re craving and how hungry you are, and your Mood Food Roulette serves three dishes, from comfort food to something new.
 
 ## Geschmacks-Tools
 
 - [Geschmacks-Tools](https://taste10.com/de/geschmacks-tools/): Kostenlose Tools und Quizze für die tägliche Essenswahl, angefangen mit der Frage, was du heute essen sollst.
+- [Heat-O-Meter: Wie scharf ist das? Chilis und Soßen im Vergleich](https://taste10.com/de/geschmacks-tools/wie-scharf-ist-das.html): Wie scharf ist eine Habanero neben einer Jalapeño, Sriracha neben Tabasco? Wähle zwei Chilis oder Soßen und sieh, wievielmal schärfer eine ist.
 - [Dein Mood-Food-Roulette: Was soll ich heute essen?](https://taste10.com/de/geschmacks-tools/was-soll-ich-heute-essen.html): Du weißt nicht, was du essen sollst? Tippe, worauf du Lust hast und wie hungrig du bist, und dein Mood-Food-Roulette serviert drei Gerichte.
 
 ## Narzędzia smaku
 
 - [Narzędzia smaku](https://taste10.com/pl/narzedzia-smaku/): Darmowe narzędzia i quizy do codziennych wyborów jedzenia, na początek: co dziś zjeść.
+- [Ostrometr: porównaj ostrość papryczek i ostrych sosów](https://taste10.com/pl/narzedzia-smaku/porownanie-ostrosci.html): Jak ostre jest habanero przy jalapeño, a sriracha przy Tabasco? Wybierz dwie papryczki albo sosy i zobacz, ile razy mocniej pali jedna z nich.
 - [Twoja ruletka smaków: co zjeść?](https://taste10.com/pl/narzedzia-smaku/co-zjesc.html): Nie wiesz, co zjeść? Wybierz, na co masz ochotę i jak duży posiłek chcesz, a twoja ruletka smaków poda trzy dania, od klasyki po coś nowego.
 
 ## Taste Glossary

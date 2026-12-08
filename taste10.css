@@ -1503,3 +1503,188 @@ body.site-taste10 footer.bottom .footer-stores .store strong {
     transition: none;
   }
 }
+
+/* ---------------------------------------------------------------------
+   Picky Eater Test (Taste Tools, 8 December 2026): 60 small food tiles on
+   one screen; a tapped tile ("won't eat") turns grey with a cross. A bar
+   with the count and "See my result" stays at the bottom of the screen
+   while the list scrolls past. The result: the level, the count, a meter
+   from fearless to very picky, and the tapped foods as a small list.
+   --------------------------------------------------------------------- */
+.picky-hint {
+  margin: -0.5rem 0 1rem;
+  text-align: center;
+  color: var(--ink-soft);
+  font-size: 0.95rem;
+}
+
+/* minmax(0, 1fr) and min-width: 0: a long name ("Coriander (cilantro)")
+   must wrap inside its tile, not widen the column past the screen edge. */
+.tiles-picky {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.tiles-picky .tile {
+  position: relative;
+  min-width: 0;
+}
+
+.tiles-picky .tile {
+  padding-left: 0.1rem;
+  padding-right: 0.1rem;
+}
+
+.tiles-picky .tile span {
+  font-size: 0.74rem;
+  hyphens: auto;
+  overflow-wrap: break-word;
+}
+
+@media (min-width: 640px) {
+  .tiles-picky .tile span {
+    font-size: 0.85rem;
+  }
+}
+
+@media (min-width: 640px) {
+  .tiles-picky {
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+  }
+}
+
+.tiles-picky .tile.refused {
+  border-color: var(--accent);
+  background: var(--honey);
+}
+
+.tiles-picky .tile.refused img {
+  filter: grayscale(1);
+  opacity: 0.55;
+}
+
+/* The cross over a refused food. */
+.tiles-picky .tile.refused::after {
+  content: "\00d7";
+  position: absolute;
+  top: 0.2rem;
+  right: 0.25rem;
+  width: 1.3rem;
+  height: 1.3rem;
+  border-radius: 50%;
+  background: var(--accent);
+  color: #fff;
+  font-weight: 800;
+  font-size: 1rem;
+  line-height: 1.3rem;
+  text-align: center;
+}
+
+.picky-bar {
+  position: sticky;
+  bottom: 0.6rem;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin: 0.4rem -0.3rem 0;
+  padding: 0.55rem 0.6rem 0.55rem 1rem;
+  border-radius: 999px;
+  background: var(--surface);
+  box-shadow: 0 4px 18px rgba(31, 26, 23, 0.18);
+}
+
+.picky-count {
+  margin: 0;
+  font-weight: 700;
+  font-size: 0.95rem;
+  white-space: nowrap;
+}
+
+.picky-bar .btn-main {
+  white-space: nowrap;
+  padding: 0.6rem 1.1rem;
+}
+
+.picky-count span {
+  color: var(--accent-deep);
+  font-size: 1.2rem;
+}
+
+.picky-level {
+  margin: 0.2rem 0 0.2rem;
+  text-align: center;
+  font-size: 1.9rem;
+  font-weight: 800;
+  line-height: 1.2;
+  color: var(--accent-deep);
+}
+
+.picky-score {
+  margin: 0;
+  text-align: center;
+  font-size: 1.1rem;
+  font-weight: 700;
+}
+
+.picky-meter {
+  position: relative;
+  height: 0.9rem;
+  margin: 1.4rem 0.6rem 0.3rem;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #8fbf5a 0%, #f2c14e 50%, #e8542f 100%);
+}
+
+.picky-meter .heat-mark::after {
+  content: none;
+}
+
+.picky-text {
+  text-align: center;
+}
+
+.picky-list-title {
+  margin: 1rem 0 0.5rem;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--accent-deep);
+  text-align: center;
+}
+
+.picky-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.45rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.picky-list li {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+  margin: 0;
+  padding: 0.2rem 0.65rem 0.2rem 0.2rem;
+  border-radius: 999px;
+  background: var(--surface);
+  font-size: 0.88rem;
+  font-weight: 600;
+}
+
+.picky-list img {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+/* The result (and the list, after "Change my answers") is scrolled into
+   view; without this offset its heading landed under the sticky header. */
+.picky-tool .tool-result,
+.picky-tool .tool-steps {
+  scroll-margin-top: 5.5rem;
+}

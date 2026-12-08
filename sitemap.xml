@@ -1225,6 +1225,27 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://taste10.com/pl/narzedzia-smaku/porownanie-ostrosci.html"/>
   </url>
   <url>
+    <loc>https://taste10.com/taste-tools/picky-eater-test.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://taste10.com/taste-tools/picky-eater-test.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://taste10.com/de/geschmacks-tools/picky-eater-test.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://taste10.com/pl/narzedzia-smaku/picky-eater-test.html"/>
+  </url>
+  <url>
+    <loc>https://taste10.com/de/geschmacks-tools/picky-eater-test.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://taste10.com/taste-tools/picky-eater-test.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://taste10.com/de/geschmacks-tools/picky-eater-test.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://taste10.com/pl/narzedzia-smaku/picky-eater-test.html"/>
+  </url>
+  <url>
+    <loc>https://taste10.com/pl/narzedzia-smaku/picky-eater-test.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://taste10.com/taste-tools/picky-eater-test.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://taste10.com/de/geschmacks-tools/picky-eater-test.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://taste10.com/pl/narzedzia-smaku/picky-eater-test.html"/>
+  </url>
+  <url>
     <loc>https://taste10.com/how-it-works/</loc>
     <lastmod>2026-11-02</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://taste10.com/how-it-works/"/>
@@ -1289,21 +1310,21 @@
   </url>
   <url>
     <loc>https://taste10.com/taste-tools/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://taste10.com/taste-tools/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://taste10.com/de/geschmacks-tools/"/>
     <xhtml:link rel="alternate" hreflang="pl" href="https://taste10.com/pl/narzedzia-smaku/"/>
   </url>
   <url>
     <loc>https://taste10.com/de/geschmacks-tools/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://taste10.com/taste-tools/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://taste10.com/de/geschmacks-tools/"/>
     <xhtml:link rel="alternate" hreflang="pl" href="https://taste10.com/pl/narzedzia-smaku/"/>
   </url>
   <url>
     <loc>https://taste10.com/pl/narzedzia-smaku/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://taste10.com/taste-tools/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://taste10.com/de/geschmacks-tools/"/>
     <xhtml:link rel="alternate" hreflang="pl" href="https://taste10.com/pl/narzedzia-smaku/"/>

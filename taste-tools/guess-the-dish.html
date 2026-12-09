@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Guess the Food: name 100 world dishes from a picture</title>
+<meta name="description" content="A food picture quiz: see a painted dish, pick its name from four and learn what it tastes like. 10 dishes a round, 100 from 30 cuisines.">
+<link rel="canonical" href="https://taste10.com/taste-tools/guess-the-dish.html">
+<link rel="alternate" hreflang="en" href="https://taste10.com/taste-tools/guess-the-dish.html">
+<link rel="alternate" hreflang="de" href="https://taste10.com/de/geschmacks-tools/guess-the-dish.html">
+<link rel="alternate" hreflang="pl" href="https://taste10.com/pl/narzedzia-smaku/guess-the-dish.html">
+<link rel="alternate" hreflang="x-default" href="https://taste10.com/taste-tools/guess-the-dish.html">
+<meta name="theme-color" content="#e8542f">
+<link rel="icon" type="image/png" sizes="32x32" href="/img/favicon-32.png">
+<link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
+
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Taste10">
+<meta property="og:title" content="Guess the Dish: can you name the food from its picture?">
+<meta property="og:description" content="A food picture quiz: see a painted dish, pick its name from four and learn what it tastes like. 10 dishes a round, 100 from 30 cuisines.">
+<meta property="og:url" content="https://taste10.com/taste-tools/guess-the-dish.html">
+<meta property="og:image" content="https://taste10.com/img/og-image.jpg">
+<meta property="og:locale" content="en_GB">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/taste10.css">
+
+<!--
+  Structured data: the article, its questions and answers (also on the page,
+  word for word), and where it sits on the site. Author "Taste10 team"
+  (CLAUDE.md, rule 10).
+-->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://taste10.com/taste-tools/guess-the-dish.html#article",
+      "headline": "Guess the Dish: can you name the food from its picture?",
+      "description": "A food picture quiz: see a painted dish, pick its name from four and learn what it tastes like. 10 dishes a round, 100 from 30 cuisines.",
+      "inLanguage": "en",
+      "datePublished": "2026-12-09",
+      "dateModified": "2026-12-09",
+      "author": {
+        "@type": "Organization",
+        "name": "Taste10 team",
+        "url": "https://taste10.com/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Taste10 team",
+        "url": "https://taste10.com/"
+      },
+      "image": "https://taste10.com/img/content/guess-the-dish.webp",
+      "mainEntityOfPage": "https://taste10.com/taste-tools/guess-the-dish.html",
+      "isPartOf": {
+        "@id": "https://taste10.com/#website"
+      },
+      "keywords": "guess the food, guess the dish, food guessing game, guess the food quiz, food picture quiz, food quiz"
+    },
+    {
+      "@type": "WebApplication",
+      "name": "Guess the Dish",
+      "url": "https://taste10.com/taste-tools/guess-the-dish.html",
+      "applicationCategory": "LifestyleApplication",
+      "operatingSystem": "Any",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "en",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How does Guess the Dish work?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "You see a painted dish and pick its name from four. Ten dishes make a round, and at the end you see how many you named, from curious taster to food detective."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How many dishes are in the game?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "100 dishes from 30 cuisines, from pierogi and pho to doro wat and pão de queijo. Each round picks 10 at random, so the next round brings different dishes."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why are some answers so close?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "When a dish has a well-known look-alike, such as ramen and pho or gyoza and pierogi, the look-alike is one of the four names. Another name often comes from the same kitchen."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is it free?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, free and with no sign-up. The game runs in your browser, and nothing you tap is sent or stored."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Taste10",
+          "item": "https://taste10.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Taste Tools",
+          "item": "https://taste10.com/taste-tools/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Guess the Dish",
+          "item": "https://taste10.com/taste-tools/guess-the-dish.html"
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body class="site-taste10">
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="/"><img src="/img/taste10-mark.png" alt="" width="34" height="34"><span>Taste<b>10</b></span></a>
+    <nav class="site-menu" aria-label="Menu">
+      <a href="/">Home</a>
+      <a href="/how-it-works/">How Taste10 Works</a>
+      <a href="/guides/">Taste Guides</a>
+      <a href="/eating-abroad/">Eating Abroad</a>
+      <a href="/taste-tools/" aria-current="true">Taste Tools</a>
+      <a href="/glossary/">Taste Glossary</a>
+    </nav>
+    <details class="lang-menu">
+      <summary aria-label="Language: English"><svg class="icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg>EN</summary>
+      <nav class="lang" aria-label="Language">
+        <a href="/taste-tools/guess-the-dish.html" aria-current="true" data-lang="en">English</a>
+        <a href="/de/geschmacks-tools/guess-the-dish.html" data-lang="de">Deutsch</a>
+        <a href="/pl/narzedzia-smaku/guess-the-dish.html" data-lang="pl">Polski</a>
+      </nav>
+    </details>
+    <input type="checkbox" id="menu-toggle" class="menu-toggle" aria-label="Menu">
+    <label for="menu-toggle" class="menu-button" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16"/><path d="M4 12h16"/><path d="M4 18h16"/></svg></label>
+  </div>
+</header>
+
+<main class="wrap article">
+  <p class="crumbs"><a href="/taste-tools/">Taste Tools</a></p>
+  <h1>Guess the Dish: can you name the food from its picture?</h1>
+  <p class="byline">By the <a href="/">Taste10</a> team · Updated December 2026</p>
+
+  <p class="lede">A painted dish, four names, ten rounds. See how many dishes from around the world you know.</p>
+
+<section class="tool guess-tool" id="tool" aria-label="Guess the Dish">
+    <div class="tool-steps" id="steps">
+      <ol class="tool-progress guess-progress" aria-hidden="true">
+        <li></li>
+        <li></li>
+        <li></li>
+        <li></li>
+        <li></li>
+        <li></li>
+        <li></li>
+        <li></li>
+        <li></li>
+        <li></li>
+      </ol>
+      <p class="guess-round" aria-live="polite">Dish <span id="round">1</span> of 10 · <span id="points">0</span> right</p>
+      <p class="step-q" id="q">Which dish is this?</p>
+      <img class="guess-pic" id="pic" src="/img/tools/dish-chicken-tikka-masala.webp" alt="A painted dish to guess" width="400" height="400">
+      <div class="guess-options" id="options" role="group" aria-labelledby="q">
+        <button type="button" class="guess-option"></button>
+        <button type="button" class="guess-option"></button>
+        <button type="button" class="guess-option"></button>
+        <button type="button" class="guess-option"></button>
+      </div>
+      <div class="guess-feedback" id="feedback" hidden>
+        <p class="guess-verdict" id="verdict" aria-live="polite"></p>
+        <p class="guess-about"><span class="dish-cuisine" id="fb-cuisine"></span> <strong id="fb-name"></strong></p>
+        <p class="guess-taste" id="fb-taste"></p>
+        <button type="button" class="btn-main" id="next" data-last="See my result">Next dish</button>
+      </div>
+    </div>
+
+    <div class="tool-result" id="result" hidden>
+      <h2 id="result-title" tabindex="-1">Your result</h2>
+      <p class="picky-level" id="level"></p>
+      <p class="picky-score" id="score"></p>
+      <div class="picky-text" id="level-text"></div>
+      <p class="picky-list-title">The dishes in your round</p>
+      <ul class="picky-list guess-list" id="list"></ul>
+      <div class="result-actions">
+        <button type="button" class="btn-main" id="share" data-copied="Copied. Paste it anywhere.">Share my result</button>
+        <button type="button" class="btn-soft" id="again">Play again</button>
+      </div>
+      <p class="result-tip"><strong>Naming a dish is one thing. Liking it is another.</strong> Take a photo of a menu with <a href="/">Taste10</a>, and it ranks every dish for your personal taste, before you order.</p>
+    </div>
+
+    <template id="dishes">
+      <ul>
+        <li data-id="chicken-tikka-masala" data-cuisine="Indian"><img src="/img/tools/dish-chicken-tikka-masala.webp" alt="" width="400" height="400"><span class="dish-cuisine">Indian</span><strong class="dish-name">Chicken tikka masala</strong><span class="dish-taste">Grilled chicken in a creamy, gently spiced tomato sauce, warm rather than very hot.</span></li>
+        <li data-id="chilli-con-carne" data-cuisine="Tex-Mex"><img src="/img/tools/dish-chilli-con-carne.webp" alt="" width="400" height="400"><span class="dish-cuisine">Tex-Mex</span><strong class="dish-name">Chilli con carne</strong><span class="dish-taste">Minced beef and beans slow-cooked with chilli, cumin and tomato. Deep, smoky and warming.</span></li>
+        <li data-id="tacos-al-pastor" data-cuisine="Mexican"><img src="/img/tools/dish-tacos-al-pastor.webp" alt="" width="400" height="400"><span class="dish-cuisine">Mexican</span><strong class="dish-name">Tacos al pastor</strong><span class="dish-taste">Small corn tortillas with pork marinated in chilli and pineapple, onion and coriander.</span></li>
+        <li data-id="spicy-tuna-roll" data-cuisine="Japanese"><img src="/img/tools/dish-spicy-tuna-roll.webp" alt="" width="400" height="400"><span class="dish-cuisine">Japanese</span><strong class="dish-name">Spicy tuna roll</strong><span class="dish-taste">Sushi rice and seaweed around raw tuna mixed with chilli mayonnaise. Creamy with a little heat.</span></li>
+        <li data-id="pad-kra-pao" data-cuisine="Thai"><img src="/img/tools/dish-pad-kra-pao.webp" alt="" width="400" height="400"><span class="dish-cuisine">Thai</span><strong class="dish-name">Pad kra pao</strong><span class="dish-taste">Minced pork or chicken stir-fried with holy basil, garlic and lots of chilli, on rice with a fried egg.</span></li>
+        <li data-id="kimchi-jjigae" data-cuisine="Korean"><img src="/img/tools/dish-kimchi-jjigae.webp" alt="" width="400" height="400"><span class="dish-cuisine">Korean</span><strong class="dish-name">Kimchi jjigae</strong><span class="dish-taste">A bubbling stew of kimchi, pork and tofu. Sour, spicy and deeply savoury.</span></li>
+        <li data-id="mapo-tofu" data-cuisine="Chinese"><img src="/img/tools/dish-mapo-tofu.webp" alt="" width="400" height="400"><span class="dish-cuisine">Chinese</span><strong class="dish-name">Mapo tofu</strong><span class="dish-taste">Soft tofu in a red sauce with minced pork, chilli and Sichuan pepper, which makes the lips tingle.</span></li>
+        <li data-id="laksa" data-cuisine="Malaysian"><img src="/img/tools/dish-laksa.webp" alt="" width="400" height="400"><span class="dish-cuisine">Malaysian</span><strong class="dish-name">Laksa</strong><span class="dish-taste">Noodles in a rich, spicy coconut curry broth with prawns or chicken.</span></li>
+        <li data-id="shakshuka" data-cuisine="North African"><img src="/img/tools/dish-shakshuka.webp" alt="" width="400" height="400"><span class="dish-cuisine">North African</span><strong class="dish-name">Shakshuka</strong><span class="dish-taste">Eggs gently cooked in a spiced tomato and pepper sauce, eaten with bread.</span></li>
+        <li data-id="mac-and-cheese" data-cuisine="American"><img src="/img/tools/dish-mac-and-cheese.webp" alt="" width="400" height="400"><span class="dish-cuisine">American</span><strong class="dish-name">Mac and cheese</strong><span class="dish-taste">Pasta in a thick, creamy cheese sauce, often with a crisp top.</span></li>
+        <li data-id="lasagne" data-cuisine="Italian"><img src="/img/tools/dish-lasagne.webp" alt="" width="400" height="400"><span class="dish-cuisine">Italian</span><strong class="dish-name">Lasagne</strong><span class="dish-taste">Layers of pasta, meat sauce and creamy béchamel, baked until bubbling.</span></li>
+        <li data-id="butter-chicken" data-cuisine="Indian"><img src="/img/tools/dish-butter-chicken.webp" alt="" width="400" height="400"><span class="dish-cuisine">Indian</span><strong class="dish-name">Butter chicken</strong><span class="dish-taste">Chicken in a mild, buttery tomato and cream sauce, a little sweet. Good with naan.</span></li>
+        <li data-id="ramen" data-cuisine="Japanese" data-twin="pho"><img src="/img/tools/dish-ramen.webp" alt="" width="400" height="400"><span class="dish-cuisine">Japanese</span><strong class="dish-name">Ramen</strong><span class="dish-taste">Wheat noodles in a hot, rich broth with sliced pork, egg and spring onion. Salty and filling.</span></li>
+        <li data-id="mushroom-risotto" data-cuisine="Italian" data-twin="paella"><img src="/img/tools/dish-mushroom-risotto.webp" alt="" width="400" height="400"><span class="dish-cuisine">Italian</span><strong class="dish-name">Mushroom risotto</strong><span class="dish-taste">Creamy rice slowly cooked with mushrooms, butter and parmesan. Earthy and soft.</span></li>
+        <li data-id="tomato-soup-grilled-cheese" data-cuisine="American"><img src="/img/tools/dish-tomato-soup-grilled-cheese.webp" alt="" width="400" height="400"><span class="dish-cuisine">American</span><strong class="dish-name">Tomato soup with grilled cheese</strong><span class="dish-taste">Smooth tomato soup with a toasted cheese sandwich to dip in.</span></li>
+        <li data-id="wonton-soup" data-cuisine="Chinese"><img src="/img/tools/dish-wonton-soup.webp" alt="" width="400" height="400"><span class="dish-cuisine">Chinese</span><strong class="dish-name">Wonton soup</strong><span class="dish-taste">Clear, savoury broth with soft pork and prawn dumplings.</span></li>
+        <li data-id="japanese-curry-katsu" data-cuisine="Japanese"><img src="/img/tools/dish-japanese-curry-katsu.webp" alt="" width="400" height="400"><span class="dish-cuisine">Japanese</span><strong class="dish-name">Japanese curry with katsu</strong><span class="dish-taste">A thick, mild, slightly sweet curry sauce over rice with a crisp breaded pork cutlet.</span></li>
+        <li data-id="moussaka" data-cuisine="Greek"><img src="/img/tools/dish-moussaka.webp" alt="" width="400" height="400"><span class="dish-cuisine">Greek</span><strong class="dish-name">Moussaka</strong><span class="dish-taste">Baked layers of aubergine, spiced minced meat and creamy béchamel.</span></li>
+        <li data-id="khachapuri" data-cuisine="Georgian"><img src="/img/tools/dish-khachapuri.webp" alt="" width="400" height="400"><span class="dish-cuisine">Georgian</span><strong class="dish-name">Khachapuri</strong><span class="dish-taste">A bread boat filled with melted cheese, with an egg and butter stirred in at the table.</span></li>
+        <li data-id="greek-salad" data-cuisine="Greek"><img src="/img/tools/dish-greek-salad.webp" alt="" width="400" height="400"><span class="dish-cuisine">Greek</span><strong class="dish-name">Greek salad</strong><span class="dish-taste">Tomato, cucumber, onion, olives and a slab of feta with olive oil. Salty and fresh.</span></li>
+        <li data-id="poke-bowl" data-cuisine="Hawaiian" data-twin="bibimbap"><img src="/img/tools/dish-poke-bowl.webp" alt="" width="400" height="400"><span class="dish-cuisine">Hawaiian</span><strong class="dish-name">Poke bowl</strong><span class="dish-taste">Rice with raw marinated fish, avocado, cucumber and sesame. Fresh, salty and a little sweet.</span></li>
+        <li data-id="fish-tacos" data-cuisine="Mexican"><img src="/img/tools/dish-fish-tacos.webp" alt="" width="400" height="400"><span class="dish-cuisine">Mexican</span><strong class="dish-name">Fish tacos</strong><span class="dish-taste">Soft tortillas with fried fish, crunchy cabbage, lime and a creamy sauce.</span></li>
+        <li data-id="burrito-bowl" data-cuisine="Tex-Mex"><img src="/img/tools/dish-burrito-bowl.webp" alt="" width="400" height="400"><span class="dish-cuisine">Tex-Mex</span><strong class="dish-name">Burrito bowl</strong><span class="dish-taste">Rice, beans, grilled meat, salsa, corn and cheese in one bowl. Filling and fresh.</span></li>
+        <li data-id="pho" data-cuisine="Vietnamese" data-twin="ramen"><img src="/img/tools/dish-pho.webp" alt="" width="400" height="400"><span class="dish-cuisine">Vietnamese</span><strong class="dish-name">Pho</strong><span class="dish-taste">Rice noodles in a clear, fragrant beef broth with herbs, lime and bean sprouts.</span></li>
+        <li data-id="summer-rolls" data-cuisine="Vietnamese"><img src="/img/tools/dish-summer-rolls.webp" alt="" width="400" height="400"><span class="dish-cuisine">Vietnamese</span><strong class="dish-name">Summer rolls</strong><span class="dish-taste">Rice paper rolls with prawns, herbs and noodles, dipped in peanut sauce. Cool and fresh.</span></li>
+        <li data-id="som-tam" data-cuisine="Thai"><img src="/img/tools/dish-som-tam.webp" alt="" width="400" height="400"><span class="dish-cuisine">Thai</span><strong class="dish-name">Som tam</strong><span class="dish-taste">Green papaya salad pounded with lime, fish sauce, chilli and peanuts. Sour, hot and crunchy.</span></li>
+        <li data-id="ceviche" data-cuisine="Peruvian"><img src="/img/tools/dish-ceviche.webp" alt="" width="400" height="400"><span class="dish-cuisine">Peruvian</span><strong class="dish-name">Ceviche</strong><span class="dish-taste">Raw fish &quot;cooked&quot; in lime juice with onion, chilli and coriander. Sharp and zingy.</span></li>
+        <li data-id="bun-cha" data-cuisine="Vietnamese"><img src="/img/tools/dish-bun-cha.webp" alt="" width="400" height="400"><span class="dish-cuisine">Vietnamese</span><strong class="dish-name">Bún chả</strong><span class="dish-taste">Grilled pork with rice noodles, herbs and a sweet, tangy fish-sauce dip.</span></li>
+        <li data-id="fish-and-chips" data-cuisine="British"><img src="/img/tools/dish-fish-and-chips.webp" alt="" width="400" height="400"><span class="dish-cuisine">British</span><strong class="dish-name">Fish and chips</strong><span class="dish-taste">Battered white fish with thick chips, salt and vinegar.</span></li>
+        <li data-id="pizza" data-cuisine="Italian"><img src="/img/tools/dish-pizza.webp" alt="" width="400" height="400"><span class="dish-cuisine">Italian</span><strong class="dish-name">Pizza</strong><span class="dish-taste">Thin or thick crust with tomato and melted cheese; the toppings decide the rest.</span></li>
+        <li data-id="gyoza" data-cuisine="Japanese" data-twin="pierogi"><img src="/img/tools/dish-gyoza.webp" alt="" width="400" height="400"><span class="dish-cuisine">Japanese</span><strong class="dish-name">Gyoza</strong><span class="dish-taste">Pan-fried dumplings with a crisp bottom and a juicy pork filling, dipped in soy and vinegar.</span></li>
+        <li data-id="falafel-wrap" data-cuisine="Middle Eastern"><img src="/img/tools/dish-falafel-wrap.webp" alt="" width="400" height="400"><span class="dish-cuisine">Middle Eastern</span><strong class="dish-name">Falafel wrap</strong><span class="dish-taste">Crisp chickpea fritters in flatbread with salad, pickles and tahini sauce.</span></li>
+        <li data-id="korean-fried-chicken" data-cuisine="Korean"><img src="/img/tools/dish-korean-fried-chicken.webp" alt="" width="400" height="400"><span class="dish-cuisine">Korean</span><strong class="dish-name">Korean fried chicken</strong><span class="dish-taste">Very crisp fried chicken, plain or glazed in a sticky sweet and spicy sauce.</span></li>
+        <li data-id="tonkatsu" data-cuisine="Japanese" data-twin="schnitzel"><img src="/img/tools/dish-tonkatsu.webp" alt="" width="400" height="400"><span class="dish-cuisine">Japanese</span><strong class="dish-name">Tonkatsu</strong><span class="dish-taste">A breaded, deep-fried pork cutlet, sliced, with shredded cabbage and a fruity brown sauce.</span></li>
+        <li data-id="okonomiyaki" data-cuisine="Japanese"><img src="/img/tools/dish-okonomiyaki.webp" alt="" width="400" height="400"><span class="dish-cuisine">Japanese</span><strong class="dish-name">Okonomiyaki</strong><span class="dish-taste">A savoury pancake of cabbage and batter, topped with sweet sauce, mayonnaise and bonito flakes.</span></li>
+        <li data-id="salt-and-pepper-squid" data-cuisine="Chinese"><img src="/img/tools/dish-salt-and-pepper-squid.webp" alt="" width="400" height="400"><span class="dish-cuisine">Chinese</span><strong class="dish-name">Salt and pepper squid</strong><span class="dish-taste">Squid fried until crisp, tossed with salt, pepper, garlic and chilli.</span></li>
+        <li data-id="sweet-and-sour-chicken" data-cuisine="Chinese"><img src="/img/tools/dish-sweet-and-sour-chicken.webp" alt="" width="400" height="400"><span class="dish-cuisine">Chinese</span><strong class="dish-name">Sweet and sour chicken</strong><span class="dish-taste">Crisp chicken in a sticky, fruity sauce with peppers and pineapple.</span></li>
+        <li data-id="pad-thai" data-cuisine="Thai"><img src="/img/tools/dish-pad-thai.webp" alt="" width="400" height="400"><span class="dish-cuisine">Thai</span><strong class="dish-name">Pad thai</strong><span class="dish-taste">Stir-fried rice noodles, sweet, sour and salty, with peanuts and lime.</span></li>
+        <li data-id="teriyaki-salmon" data-cuisine="Japanese"><img src="/img/tools/dish-teriyaki-salmon.webp" alt="" width="400" height="400"><span class="dish-cuisine">Japanese</span><strong class="dish-name">Teriyaki salmon</strong><span class="dish-taste">Salmon in a glossy, sweet soy glaze, with rice.</span></li>
+        <li data-id="chicken-satay" data-cuisine="Indonesian"><img src="/img/tools/dish-chicken-satay.webp" alt="" width="400" height="400"><span class="dish-cuisine">Indonesian</span><strong class="dish-name">Chicken satay</strong><span class="dish-taste">Grilled chicken skewers with a sweet, rich peanut sauce.</span></li>
+        <li data-id="bulgogi" data-cuisine="Korean"><img src="/img/tools/dish-bulgogi.webp" alt="" width="400" height="400"><span class="dish-cuisine">Korean</span><strong class="dish-name">Bulgogi</strong><span class="dish-taste">Thin slices of beef marinated in soy, sugar, garlic and sesame, grilled until caramelised.</span></li>
+        <li data-id="char-siu" data-cuisine="Chinese"><img src="/img/tools/dish-char-siu.webp" alt="" width="400" height="400"><span class="dish-cuisine">Chinese</span><strong class="dish-name">Char siu</strong><span class="dish-taste">Barbecue pork with a sticky, sweet red glaze, on rice or in buns.</span></li>
+        <li data-id="yakitori" data-cuisine="Japanese"><img src="/img/tools/dish-yakitori.webp" alt="" width="400" height="400"><span class="dish-cuisine">Japanese</span><strong class="dish-name">Yakitori</strong><span class="dish-taste">Small grilled chicken skewers brushed with a sweet soy glaze.</span></li>
+        <li data-id="peking-duck-pancakes" data-cuisine="Chinese"><img src="/img/tools/dish-peking-duck-pancakes.webp" alt="" width="400" height="400"><span class="dish-cuisine">Chinese</span><strong class="dish-name">Peking duck pancakes</strong><span class="dish-taste">Crisp duck with cucumber and spring onion in thin pancakes with sweet hoisin sauce.</span></li>
+        <li data-id="croque-monsieur" data-cuisine="French"><img src="/img/tools/dish-croque-monsieur.webp" alt="" width="400" height="400"><span class="dish-cuisine">French</span><strong class="dish-name">Croque monsieur</strong><span class="dish-taste">A toasted ham and cheese sandwich with creamy béchamel, golden on top.</span></li>
+        <li data-id="beef-bourguignon" data-cuisine="French"><img src="/img/tools/dish-beef-bourguignon.webp" alt="" width="400" height="400"><span class="dish-cuisine">French</span><strong class="dish-name">Beef bourguignon</strong><span class="dish-taste">Beef slowly braised in red wine with mushrooms, bacon and small onions. Deep and rich.</span></li>
+        <li data-id="crepe-complete" data-cuisine="French"><img src="/img/tools/dish-crepe-complete.webp" alt="" width="400" height="400"><span class="dish-cuisine">French</span><strong class="dish-name">Galette complète</strong><span class="dish-taste">A thin buckwheat pancake folded around ham, cheese and an egg.</span></li>
+        <li data-id="patatas-bravas" data-cuisine="Spanish"><img src="/img/tools/dish-patatas-bravas.webp" alt="" width="400" height="400"><span class="dish-cuisine">Spanish</span><strong class="dish-name">Patatas bravas</strong><span class="dish-taste">Crisp fried potato cubes with a spicy tomato sauce and garlic mayonnaise.</span></li>
+        <li data-id="paella" data-cuisine="Spanish" data-twin="mushroom-risotto"><img src="/img/tools/dish-paella.webp" alt="" width="400" height="400"><span class="dish-cuisine">Spanish</span><strong class="dish-name">Paella</strong><span class="dish-taste">Saffron rice cooked in a wide pan with seafood or chicken, with a crisp crust at the bottom.</span></li>
+        <li data-id="gambas-al-ajillo" data-cuisine="Spanish"><img src="/img/tools/dish-gambas-al-ajillo.webp" alt="" width="400" height="400"><span class="dish-cuisine">Spanish</span><strong class="dish-name">Gambas al ajillo</strong><span class="dish-taste">Prawns sizzling in olive oil with lots of garlic and a little chilli, with bread to dip.</span></li>
+        <li data-id="lahmacun" data-cuisine="Turkish"><img src="/img/tools/dish-lahmacun.webp" alt="" width="400" height="400"><span class="dish-cuisine">Turkish</span><strong class="dish-name">Lahmacun</strong><span class="dish-taste">A thin, crisp flatbread with spiced minced meat, rolled up with salad and lemon.</span></li>
+        <li data-id="doner-kebab" data-cuisine="Turkish" data-twin="gyros"><img src="/img/tools/dish-doner-kebab.webp" alt="" width="400" height="400"><span class="dish-cuisine">Turkish</span><strong class="dish-name">Döner kebab</strong><span class="dish-taste">Thin slices of spiced grilled meat in bread with salad and a garlic yoghurt sauce.</span></li>
+        <li data-id="iskender-kebab" data-cuisine="Turkish"><img src="/img/tools/dish-iskender-kebab.webp" alt="" width="400" height="400"><span class="dish-cuisine">Turkish</span><strong class="dish-name">İskender kebab</strong><span class="dish-taste">Grilled meat on pieces of bread with tomato sauce, melted butter and yoghurt.</span></li>
+        <li data-id="doro-wat" data-cuisine="Ethiopian"><img src="/img/tools/dish-doro-wat.webp" alt="" width="400" height="400"><span class="dish-cuisine">Ethiopian</span><strong class="dish-name">Doro wat</strong><span class="dish-taste">A deep red, spicy chicken stew with a boiled egg, eaten with soft, sour injera bread.</span></li>
+        <li data-id="misir-wat" data-cuisine="Ethiopian"><img src="/img/tools/dish-misir-wat.webp" alt="" width="400" height="400"><span class="dish-cuisine">Ethiopian</span><strong class="dish-name">Misir wat</strong><span class="dish-taste">Red lentils slowly cooked with a warm, spicy berbere spice mix, eaten with injera.</span></li>
+        <li data-id="schnitzel" data-cuisine="German" data-twin="tonkatsu"><img src="/img/tools/dish-schnitzel.webp" alt="" width="400" height="400"><span class="dish-cuisine">German</span><strong class="dish-name">Schnitzel with potato salad</strong><span class="dish-taste">A thin, crisp breaded cutlet with a tangy potato salad and a lemon wedge.</span></li>
+        <li data-id="kasespatzle" data-cuisine="German"><img src="/img/tools/dish-kasespatzle.webp" alt="" width="400" height="400"><span class="dish-cuisine">German</span><strong class="dish-name">Käsespätzle</strong><span class="dish-taste">Soft egg noodles baked with lots of melted cheese and topped with crisp fried onions.</span></li>
+        <li data-id="currywurst" data-cuisine="German"><img src="/img/tools/dish-currywurst.webp" alt="" width="400" height="400"><span class="dish-cuisine">German</span><strong class="dish-name">Currywurst</strong><span class="dish-taste">Sliced sausage in a sweet, tangy curry ketchup, often with chips.</span></li>
+        <li data-id="swedish-meatballs" data-cuisine="Nordic"><img src="/img/tools/dish-swedish-meatballs.webp" alt="" width="400" height="400"><span class="dish-cuisine">Nordic</span><strong class="dish-name">Swedish meatballs</strong><span class="dish-taste">Small meatballs in a creamy gravy with mashed potatoes and sweet lingonberry jam.</span></li>
+        <li data-id="smorrebrod" data-cuisine="Nordic"><img src="/img/tools/dish-smorrebrod.webp" alt="" width="400" height="400"><span class="dish-cuisine">Nordic</span><strong class="dish-name">Smørrebrød with prawns</strong><span class="dish-taste">An open sandwich on dark rye bread with prawns, egg, dill and lemon.</span></li>
+        <li data-id="gravlax" data-cuisine="Nordic"><img src="/img/tools/dish-gravlax.webp" alt="" width="400" height="400"><span class="dish-cuisine">Nordic</span><strong class="dish-name">Gravlax</strong><span class="dish-taste">Thin slices of cured salmon with dill and a sweet mustard sauce.</span></li>
+        <li data-id="chicken-tagine" data-cuisine="Moroccan"><img src="/img/tools/dish-chicken-tagine.webp" alt="" width="400" height="400"><span class="dish-cuisine">Moroccan</span><strong class="dish-name">Chicken tagine with apricots</strong><span class="dish-taste">Chicken slowly cooked with apricots, cinnamon, ginger and almonds. Sweet and warmly spiced.</span></li>
+        <li data-id="couscous-royale" data-cuisine="Moroccan"><img src="/img/tools/dish-couscous-royale.webp" alt="" width="400" height="400"><span class="dish-cuisine">Moroccan</span><strong class="dish-name">Couscous royale</strong><span class="dish-taste">Fluffy couscous with lamb, chicken, spicy sausage and vegetables in a light broth.</span></li>
+        <li data-id="feijoada" data-cuisine="Brazilian"><img src="/img/tools/dish-feijoada.webp" alt="" width="400" height="400"><span class="dish-cuisine">Brazilian</span><strong class="dish-name">Feijoada</strong><span class="dish-taste">A rich stew of black beans and pork, with rice, orange slices and toasted cassava flour.</span></li>
+        <li data-id="pao-de-queijo" data-cuisine="Brazilian"><img src="/img/tools/dish-pao-de-queijo.webp" alt="" width="400" height="400"><span class="dish-cuisine">Brazilian</span><strong class="dish-name">Pão de queijo</strong><span class="dish-taste">Small cheese breads, crisp outside and soft and chewy inside.</span></li>
+        <li data-id="jerk-chicken" data-cuisine="Caribbean"><img src="/img/tools/dish-jerk-chicken.webp" alt="" width="400" height="400"><span class="dish-cuisine">Caribbean</span><strong class="dish-name">Jerk chicken</strong><span class="dish-taste">Chicken grilled with a hot, smoky marinade of scotch bonnet chilli, allspice and thyme.</span></li>
+        <li data-id="jamaican-patty" data-cuisine="Caribbean"><img src="/img/tools/dish-jamaican-patty.webp" alt="" width="400" height="400"><span class="dish-cuisine">Caribbean</span><strong class="dish-name">Jamaican beef patty</strong><span class="dish-taste">A flaky golden pastry filled with spiced, slightly hot minced beef.</span></li>
+        <li data-id="lomo-saltado" data-cuisine="Peruvian"><img src="/img/tools/dish-lomo-saltado.webp" alt="" width="400" height="400"><span class="dish-cuisine">Peruvian</span><strong class="dish-name">Lomo saltado</strong><span class="dish-taste">Beef stir-fried with onion, tomato and soy sauce, served with chips and rice.</span></li>
+        <li data-id="arancini" data-cuisine="Italian"><img src="/img/tools/dish-arancini.webp" alt="" width="400" height="400"><span class="dish-cuisine">Italian</span><strong class="dish-name">Arancini</strong><span class="dish-taste">Fried rice balls with a crisp crust and a soft centre of cheese or ragù.</span></li>
+        <li data-id="caprese" data-cuisine="Italian"><img src="/img/tools/dish-caprese.webp" alt="" width="400" height="400"><span class="dish-cuisine">Italian</span><strong class="dish-name">Caprese salad</strong><span class="dish-taste">Slices of tomato and mozzarella with basil and olive oil. Simple and fresh.</span></li>
+        <li data-id="masala-dosa" data-cuisine="Indian"><img src="/img/tools/dish-masala-dosa.webp" alt="" width="400" height="400"><span class="dish-cuisine">Indian</span><strong class="dish-name">Masala dosa</strong><span class="dish-taste">A huge, thin, crisp rice pancake filled with spiced potato, with coconut chutney.</span></li>
+        <li data-id="quesadilla" data-cuisine="Mexican" data-twin="enchiladas"><img src="/img/tools/dish-quesadilla.webp" alt="" width="400" height="400"><span class="dish-cuisine">Mexican</span><strong class="dish-name">Quesadilla</strong><span class="dish-taste">A tortilla toasted around melted cheese, with salsa and sour cream.</span></li>
+        <li data-id="enchiladas" data-cuisine="Mexican" data-twin="quesadilla"><img src="/img/tools/dish-enchiladas.webp" alt="" width="400" height="400"><span class="dish-cuisine">Mexican</span><strong class="dish-name">Enchiladas</strong><span class="dish-taste">Rolled tortillas filled with chicken, baked in a red chilli sauce with cheese.</span></li>
+        <li data-id="hummus-pita" data-cuisine="Middle Eastern"><img src="/img/tools/dish-hummus-pita.webp" alt="" width="400" height="400"><span class="dish-cuisine">Middle Eastern</span><strong class="dish-name">Hummus with warm pita</strong><span class="dish-taste">Smooth chickpea and tahini dip with olive oil and paprika, with warm flatbread.</span></li>
+        <li data-id="gyros" data-cuisine="Greek" data-twin="doner-kebab"><img src="/img/tools/dish-gyros.webp" alt="" width="400" height="400"><span class="dish-cuisine">Greek</span><strong class="dish-name">Gyros</strong><span class="dish-taste">Thin slices of seasoned grilled meat in pita with tomato, onion, chips and tzatziki.</span></li>
+        <li data-id="bbq-ribs" data-cuisine="American"><img src="/img/tools/dish-bbq-ribs.webp" alt="" width="400" height="400"><span class="dish-cuisine">American</span><strong class="dish-name">BBQ ribs</strong><span class="dish-taste">Pork ribs cooked until tender, with a sticky, smoky and sweet barbecue glaze.</span></li>
+        <li data-id="cheeseburger" data-cuisine="American"><img src="/img/tools/dish-cheeseburger.webp" alt="" width="400" height="400"><span class="dish-cuisine">American</span><strong class="dish-name">Cheeseburger</strong><span class="dish-taste">A grilled beef burger with melted cheese, pickles, ketchup and mustard in a soft bun.</span></li>
+        <li data-id="banh-mi" data-cuisine="Vietnamese"><img src="/img/tools/dish-banh-mi.webp" alt="" width="400" height="400"><span class="dish-cuisine">Vietnamese</span><strong class="dish-name">Bánh mì</strong><span class="dish-taste">A crisp baguette with grilled pork, pickled carrot, cucumber and coriander.</span></li>
+        <li data-id="nicoise-salad" data-cuisine="French"><img src="/img/tools/dish-nicoise-salad.webp" alt="" width="400" height="400"><span class="dish-cuisine">French</span><strong class="dish-name">Niçoise salad</strong><span class="dish-taste">Tuna, green beans, potatoes, egg, tomatoes, olives and anchovies with a mustard dressing.</span></li>
+        <li data-id="cobb-salad" data-cuisine="American"><img src="/img/tools/dish-cobb-salad.webp" alt="" width="400" height="400"><span class="dish-cuisine">American</span><strong class="dish-name">Cobb salad</strong><span class="dish-taste">Chicken, bacon, egg, avocado, tomato and blue cheese on crisp lettuce.</span></li>
+        <li data-id="bibimbap" data-cuisine="Korean" data-twin="poke-bowl"><img src="/img/tools/dish-bibimbap.webp" alt="" width="400" height="400"><span class="dish-cuisine">Korean</span><strong class="dish-name">Bibimbap</strong><span class="dish-taste">Rice topped with vegetables, beef and a fried egg, mixed with red chilli paste at the table.</span></li>
+        <li data-id="souvlaki-plate" data-cuisine="Greek"><img src="/img/tools/dish-souvlaki-plate.webp" alt="" width="400" height="400"><span class="dish-cuisine">Greek</span><strong class="dish-name">Chicken souvlaki plate</strong><span class="dish-taste">Grilled chicken skewers with pita, tomato and onion salad and creamy tzatziki.</span></li>
+        <li data-id="fattoush" data-cuisine="Middle Eastern"><img src="/img/tools/dish-fattoush.webp" alt="" width="400" height="400"><span class="dish-cuisine">Middle Eastern</span><strong class="dish-name">Fattoush</strong><span class="dish-taste">A crunchy salad of tomato, cucumber, radish, herbs and toasted flatbread, sour with sumac.</span></li>
+        <li data-id="cold-soba" data-cuisine="Japanese"><img src="/img/tools/dish-cold-soba.webp" alt="" width="400" height="400"><span class="dish-cuisine">Japanese</span><strong class="dish-name">Cold soba noodles</strong><span class="dish-taste">Chilled buckwheat noodles dipped in a cool, salty-sweet soy sauce with spring onion.</span></li>
+        <li data-id="gazpacho" data-cuisine="Spanish"><img src="/img/tools/dish-gazpacho.webp" alt="" width="400" height="400"><span class="dish-cuisine">Spanish</span><strong class="dish-name">Gazpacho</strong><span class="dish-taste">A cold soup of tomato, cucumber, pepper, garlic and olive oil. Bright and tangy.</span></li>
+        <li data-id="pancakes-bacon" data-cuisine="American"><img src="/img/tools/dish-pancakes-bacon.webp" alt="" width="400" height="400"><span class="dish-cuisine">American</span><strong class="dish-name">Pancakes with bacon and maple syrup</strong><span class="dish-taste">Fluffy pancakes with crisp, salty bacon and sweet maple syrup.</span></li>
+        <li data-id="gua-bao" data-cuisine="Taiwanese"><img src="/img/tools/dish-gua-bao.webp" alt="" width="400" height="400"><span class="dish-cuisine">Taiwanese</span><strong class="dish-name">Gua bao</strong><span class="dish-taste">Soft steamed buns with sweet braised pork belly, pickled greens, coriander and peanuts.</span></li>
+        <li data-id="prosciutto-melon" data-cuisine="Italian"><img src="/img/tools/dish-prosciutto-melon.webp" alt="" width="400" height="400"><span class="dish-cuisine">Italian</span><strong class="dish-name">Prosciutto and melon</strong><span class="dish-taste">Sweet, juicy melon wrapped in thin, salty cured ham.</span></li>
+        <li data-id="chicken-waffles" data-cuisine="American"><img src="/img/tools/dish-chicken-waffles.webp" alt="" width="400" height="400"><span class="dish-cuisine">American</span><strong class="dish-name">Chicken and waffles</strong><span class="dish-taste">Crisp fried chicken on a warm waffle with syrup. Salty, sweet and crunchy.</span></li>
+        <li data-id="congee" data-cuisine="Chinese"><img src="/img/tools/dish-congee.webp" alt="" width="400" height="400"><span class="dish-cuisine">Chinese</span><strong class="dish-name">Congee</strong><span class="dish-taste">A soft, silky rice porridge with spring onion, ginger and a little soy sauce.</span></li>
+        <li data-id="french-onion-soup" data-cuisine="French"><img src="/img/tools/dish-french-onion-soup.webp" alt="" width="400" height="400"><span class="dish-cuisine">French</span><strong class="dish-name">French onion soup</strong><span class="dish-taste">Sweet, slowly cooked onions in a rich broth under a crust of melted cheese on bread.</span></li>
+        <li data-id="eggs-benedict" data-cuisine="American"><img src="/img/tools/dish-eggs-benedict.webp" alt="" width="400" height="400"><span class="dish-cuisine">American</span><strong class="dish-name">Eggs Benedict</strong><span class="dish-taste">Poached eggs and ham on a toasted muffin with rich, buttery hollandaise sauce.</span></li>
+        <li data-id="dal-tadka" data-cuisine="Indian"><img src="/img/tools/dish-dal-tadka.webp" alt="" width="400" height="400"><span class="dish-cuisine">Indian</span><strong class="dish-name">Dal tadka</strong><span class="dish-taste">Soft yellow lentils with a sizzling topping of spiced butter, cumin and chilli, with rice.</span></li>
+        <li data-id="chicken-parmigiana" data-cuisine="Italian"><img src="/img/tools/dish-chicken-parmigiana.webp" alt="" width="400" height="400"><span class="dish-cuisine">Italian</span><strong class="dish-name">Chicken parmigiana</strong><span class="dish-taste">A crisp breaded chicken cutlet under tomato sauce and melted mozzarella.</span></li>
+        <li data-id="tempura" data-cuisine="Japanese"><img src="/img/tools/dish-tempura.webp" alt="" width="400" height="400"><span class="dish-cuisine">Japanese</span><strong class="dish-name">Tempura</strong><span class="dish-taste">Prawns and vegetables in a very light, crisp batter, dipped in a mild soy broth.</span></li>
+        <li data-id="orange-chicken" data-cuisine="Chinese"><img src="/img/tools/dish-orange-chicken.webp" alt="" width="400" height="400"><span class="dish-cuisine">Chinese</span><strong class="dish-name">Orange chicken</strong><span class="dish-taste">Crisp chicken pieces in a sticky, sweet and tangy orange glaze.</span></li>
+        <li data-id="dan-dan-noodles" data-cuisine="Chinese"><img src="/img/tools/dish-dan-dan-noodles.webp" alt="" width="400" height="400"><span class="dish-cuisine">Chinese</span><strong class="dish-name">Dan dan noodles</strong><span class="dish-taste">Noodles in chilli oil with minced pork, peanuts and Sichuan pepper. Nutty, hot and tingly.</span></li>
+        <li data-id="tom-yum" data-cuisine="Thai"><img src="/img/tools/dish-tom-yum.webp" alt="" width="400" height="400"><span class="dish-cuisine">Thai</span><strong class="dish-name">Tom yum soup</strong><span class="dish-taste">A hot and sour broth with prawns, lemongrass, lime leaves and chilli.</span></li>
+        <li data-id="nasi-goreng" data-cuisine="Indonesian"><img src="/img/tools/dish-nasi-goreng.webp" alt="" width="400" height="400"><span class="dish-cuisine">Indonesian</span><strong class="dish-name">Nasi goreng</strong><span class="dish-taste">Fried rice with sweet soy sauce and chilli, topped with a fried egg.</span></li>
+        <li data-id="pierogi" data-cuisine="Polish" data-twin="gyoza"><img src="/img/tools/dish-pierogi.webp" alt="" width="400" height="400"><span class="dish-cuisine">Polish</span><strong class="dish-name">Pierogi</strong><span class="dish-taste">Soft dumplings filled with potato and cheese, topped with fried onions and sour cream.</span></li>
+      </ul>
+    </template>
+    <template id="levels">
+      <div data-max="3" data-name="Curious taster"><p>Plenty of dishes are still new to you, and that is the fun part. Pick one you didn’t know and look out for it the next time you eat out.</p></div>
+      <div data-max="6" data-name="Keen foodie"><p>You know the dishes from home well and quite a few from further away. A few more trips and menus, and you’ll be naming them all.</p></div>
+      <div data-max="8" data-name="Seasoned foodie"><p>You recognise dishes from kitchens all over the world. A menu abroad holds few surprises for you.</p></div>
+      <div data-max="10" data-name="Food detective"><p>Hardly anything gets past you. From pierogi to pho, you know the world’s dishes by sight.</p></div>
+    </template>
+    <template id="phrases">
+      <span data-phrase="right">Right!</span>
+      <span data-phrase="wrong">Not quite. It’s this one:</span>
+      <span data-phrase="score">You named {n} of 10 dishes.</span>
+      <span data-phrase="score-one">You named 1 of 10 dishes.</span>
+      <span data-phrase="score-all">You named all 10 dishes.</span>
+      <span data-phrase="score-none">You named none of the 10 dishes this time.</span>
+      <span data-phrase="got">named</span>
+      <span data-phrase="missed">missed</span>
+      <span data-phrase="share">I named {n} of 10 dishes on Guess the Dish: {level}. Can you beat me?</span>
+    </template>
+    <noscript><p>The game needs JavaScript to pick the dishes and count your answers. It shows a painted dish, you pick its name from four, and after ten dishes you see how many you named.</p></noscript>
+</section>
+
+<h2>How to guess a dish from a picture</h2>
+  <p>You don’t need to know every recipe. A few clues get you most of the way:</p>
+  <ol>
+    <li><strong>The bowl or pan.</strong> A deep bowl of broth points to a noodle soup such as ramen, pho or laksa; a wide, flat pan to paella.</li>
+    <li><strong>The colour of the sauce.</strong> A deep red usually means chilli or tomato, as in mapo tofu, kimchi jjigae or shakshuka. A pale, creamy sauce points to dishes like mac and cheese or risotto.</li>
+    <li><strong>The bread or wrapper.</strong> A tortilla, a pita, a rice paper roll, a fluffy steamed bun or a crisp baguette each narrow it down to a few kitchens.</li>
+    <li><strong>The herbs and garnish.</strong> Coriander and lime are common in Mexico, Thailand and Vietnam; sesame seeds and spring onion in China, Japan and Korea; dill in the Nordic countries.</li>
+    <li><strong>How it is served.</strong> Skewers (yakitori, chicken satay, souvlaki), dumplings (gyoza, wontons, pierogi) and rice bowls (bibimbap, poke) are easy to spot, but each group has look-alikes.</li>
+  </ol>
+
+<h2>Dishes people often mix up</h2>
+  <p>Some dishes look alike on a plate. In the game, when one of them comes up, its look-alike is among the four names.</p>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th scope="col">Look-alikes</th><th scope="col">How to tell them apart</th></tr></thead>
+      <tbody>
+        <tr><th scope="row"><a href="/eating-abroad/japanese-menu-guide.html">Ramen</a> or <a href="/eating-abroad/vietnamese-menu-guide.html">pho</a></th><td>Both are noodle soups. Ramen has wheat noodles in a rich broth with slices of pork and an egg; pho has rice noodles in a clear broth with fresh herbs, lime and bean sprouts.</td></tr>
+        <tr><th scope="row">Gyoza or pierogi</th><td>Gyoza are pan-fried, with a crisp brown bottom and a soy and vinegar dip. Pierogi are soft, topped with fried onions and a spoon of sour cream.</td></tr>
+        <tr><th scope="row">Paella or mushroom risotto</th><td>Paella is cooked in a wide, flat pan, yellow from saffron, with seafood or chicken on top. Risotto is creamy and pale, served in a bowl or on a plate.</td></tr>
+        <tr><th scope="row"><a href="/eating-abroad/mexican-dishes-beyond-tacos.html">Quesadilla or enchiladas</a></th><td>A quesadilla is a tortilla folded around melted cheese and toasted. Enchiladas are rolled tortillas, baked under a red chilli sauce.</td></tr>
+        <tr><th scope="row">Tonkatsu or schnitzel</th><td>Both are breaded cutlets. Tonkatsu is thick, cut into strips and served with shredded cabbage and a brown sauce; schnitzel is thin and whole, with potato salad and a lemon wedge.</td></tr>
+        <tr><th scope="row"><a href="/eating-abroad/greek-menu-guide.html">Gyros</a> or döner kebab</th><td>Both are thin slices of grilled meat in bread. Gyros comes in a soft pita with chips and tzatziki; döner kebab in a thicker bread with salad and a garlic yoghurt sauce.</td></tr>
+        <tr><th scope="row"><a href="/eating-abroad/korean-menu-guide.html">Bibimbap</a> or poke bowl</th><td>Both are rice bowls with toppings. Bibimbap has vegetables, beef, a fried egg and red chilli paste; a poke bowl has raw marinated fish with avocado and cucumber.</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+<h2>Knowing the name is half of ordering</h2>
+  <p>The game shows whether you recognise a dish. It can’t show whether you would enjoy it: two people can both know what laksa is, and only one of them loves it. That depends on your personal taste. <a href="/">Taste10</a> learns it and predicts how much you will enjoy a dish before you order it, with the reason why. If you got stuck on a few names, the <a href="/eating-abroad/">Eating Abroad</a> guides explain the dishes on menus around the world.</p>
+
+  <section class="cta" aria-labelledby="cta-title">
+    <h2 id="cta-title">Know the dish? Now find the one you’ll love</h2>
+    <p><a href="/">Taste10</a> learns your personal taste and predicts which dishes on a menu you will enjoy most, before you order.</p>
+    <div class="stores" aria-label="Where to get Taste10">
+      <span class="store"><small>Coming soon to the</small><strong>App Store</strong></span>
+      <span class="store"><small>Coming soon to</small><strong>Google Play</strong></span>
+    </div>
+    <p class="early">Taste10 is in testing. Want to try it early? <a href="/support.html">Get in touch</a>.</p>
+  </section>
+
+  <section class="faq" aria-labelledby="questions">
+    <h2 id="questions">Questions and answers</h2>
+
+    <h3>How does Guess the Dish work?</h3>
+    <p>You see a painted dish and pick its name from four. Ten dishes make a round, and at the end you see how many you named, from curious taster to food detective.</p>
+
+    <h3>How many dishes are in the game?</h3>
+    <p>100 dishes from 30 cuisines, from pierogi and pho to doro wat and pão de queijo. Each round picks 10 at random, so the next round brings different dishes.</p>
+
+    <h3>Why are some answers so close?</h3>
+    <p>When a dish has a well-known look-alike, such as ramen and pho or gyoza and pierogi, the look-alike is one of the four names. Another name often comes from the same kitchen.</p>
+
+    <h3>Is it free?</h3>
+    <p>Yes, free and with no sign-up. The game runs in your browser, and nothing you tap is sent or stored.</p>
+  </section>
+
+  <h2>More about taste</h2>
+  <ul>
+    <li><a href="/taste-tools/what-should-i-eat.html">Your Mood Food Roulette: what should I eat?</a></li>
+    <li><a href="/how-to/decide-what-to-order.html">How to decide what to order at a restaurant</a></li>
+    <li><a href="/real-life-moments/business-dinner-abroad.html">I’m at a business dinner abroad and don’t recognise anything on the menu</a></li>
+    <li><a href="/taste-tools/picky-eater-test.html">Picky Eater Test: how fussy are you?</a></li>
+  </ul>
+</main>
+
+<footer class="bottom">
+  <div class="wrap">
+    <p class="store-name footer-store-name">Taste10: Your Taste Companion</p>
+    <div class="stores footer-stores" aria-label="Where to get Taste10">
+      <span class="store"><small>Coming soon to the</small><strong>App Store</strong></span>
+      <span class="store"><small>Coming soon to</small><strong>Google Play</strong></span>
+    </div>
+    <a href="/">Home</a>
+    <a href="/how-it-works/">How Taste10 Works</a>
+    <a href="/guides/">Taste Guides</a>
+    <a href="/eating-abroad/">Eating Abroad</a>
+    <a href="/taste-tools/">Taste Tools</a>
+    <a href="/glossary/">Taste Glossary</a>
+    <a href="/how-to/">How-To Guides</a>
+    <a href="/real-life-moments/">Real-Life Moments</a>
+    <span class="footer-break" aria-hidden="true"></span>
+    <a href="/support.html">Support</a>
+    <a href="/privacy.html">Privacy</a>
+    <a href="/terms.html">Terms</a>
+    <a href="/consumer-health-data.html">Consumer Health Data Privacy Policy</a>
+    <a href="/legal-notice.html">Legal notice</a>  </div>
+</footer>
+
+<script src="/mail.js"></script>
+<script src="/taste-tools/guess-the-dish.js" defer></script>
+
+</body>
+</html>

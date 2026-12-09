@@ -1688,3 +1688,156 @@ body.site-taste10 footer.bottom .footer-stores .store strong {
 .picky-tool .tool-steps {
   scroll-margin-top: 5.5rem;
 }
+
+/* ---------------------------------------------------------------------
+   Guess the Dish (Taste Tools, 9 December 2026): one painted dish at a
+   time, four names as big buttons, the answer and its taste line below,
+   ten dishes a round. The result reuses the Picky Eater Test's level,
+   score and small picture list (.picky-*), with named / missed per dish.
+   --------------------------------------------------------------------- */
+.guess-tool .tool-result,
+.guess-tool .tool-steps {
+  scroll-margin-top: 5.5rem;
+}
+
+/* Ten bars do not fit a phone at the shared width of 2.2rem. */
+.guess-progress {
+  gap: 0.3rem;
+}
+
+.guess-progress li {
+  width: 1.5rem;
+}
+
+.guess-round {
+  margin: 0;
+  text-align: center;
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--ink-soft);
+}
+
+.guess-pic {
+  display: block;
+  width: min(15rem, 70vw);
+  height: auto;
+  aspect-ratio: 1;
+  object-fit: cover;
+  margin: 0 auto 1rem;
+  border-radius: 24px;
+  box-shadow: 0 4px 18px rgba(31, 26, 23, 0.14);
+}
+
+.guess-options {
+  display: grid;
+  gap: 0.6rem;
+  grid-template-columns: minmax(0, 1fr);
+  max-width: 30rem;
+  margin: 0 auto;
+}
+
+@media (min-width: 640px) {
+  .guess-options {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+.guess-option {
+  font: inherit;
+  font-weight: 700;
+  color: var(--ink);
+  min-height: 3.2rem;
+  padding: 0.6rem 1rem;
+  border-radius: 999px;
+  border: 2px solid var(--line);
+  background: var(--surface);
+  cursor: pointer;
+  transition: border-color 0.15s, background 0.15s;
+}
+
+.guess-option:hover:not(:disabled) {
+  border-color: var(--accent);
+}
+
+.guess-option:focus-visible {
+  outline: 3px solid var(--accent-deep);
+  outline-offset: 2px;
+}
+
+.guess-option:disabled {
+  cursor: default;
+  opacity: 0.55;
+}
+
+.guess-option.right,
+.guess-option.wrong {
+  opacity: 1;
+}
+
+.guess-option.right {
+  border-color: #5f9a2e;
+  background: #e5f2d6;
+}
+
+.guess-option.wrong {
+  border-color: #c2402a;
+  background: #f9ddd5;
+}
+
+.guess-feedback {
+  max-width: 30rem;
+  margin: 1rem auto 0;
+  text-align: center;
+  animation: tool-in 0.3s ease-out;
+}
+
+.guess-verdict {
+  margin: 0 0 0.3rem;
+  font-size: 1.3rem;
+  font-weight: 800;
+}
+
+.guess-verdict.is-right {
+  color: #4a7d20;
+}
+
+.guess-verdict.is-wrong {
+  color: #b23a25;
+}
+
+.guess-about {
+  margin: 0;
+}
+
+.guess-about .dish-cuisine {
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--accent-deep);
+}
+
+.guess-taste {
+  margin: 0.2rem 0 0.9rem;
+  color: var(--ink-soft);
+}
+
+.guess-list li.got {
+  background: #e5f2d6;
+}
+
+.guess-list li.missed {
+  background: #f9ddd5;
+}
+
+.guess-mark {
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--ink-soft);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .guess-feedback {
+    animation: none;
+  }
+}

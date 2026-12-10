@@ -134,6 +134,7 @@ Key facts:
 ## Taste Tools
 
 - [Taste Tools](https://taste10.com/taste-tools/): Free tools and quizzes for everyday food choices, starting with what to eat today.
+- [This or That: food edition. What’s your perfect food day?](https://taste10.com/taste-tools/this-or-that-food.html): This or that food questions as a quick game: pick one of two painted foods, twelve times, from breakfast to a drink, and share your perfect food day.
 - [Guess the Dish: can you name the food from its picture?](https://taste10.com/taste-tools/guess-the-dish.html): A food picture quiz: see a painted dish, pick its name from four and learn what it tastes like. 10 dishes a round, 100 from 30 cuisines.
 - [Picky Eater Test: how fussy are you?](https://taste10.com/taste-tools/picky-eater-test.html): Tap the foods you won’t eat and find out how picky you are, from fearless to very picky. 60 foods that divide people, from olives to natto.
 - [Heat-O-Meter: how hot is it? Compare peppers and hot sauces](https://taste10.com/taste-tools/how-hot-is-it.html): How hot is a habanero next to a jalapeño, or sriracha next to Tabasco? Pick two peppers or hot sauces and see how many times hotter one is.
@@ -142,6 +143,7 @@ Key facts:
 ## Geschmacks-Tools
 
 - [Geschmacks-Tools](https://taste10.com/de/geschmacks-tools/): Kostenlose Tools und Quizze für die tägliche Essenswahl, angefangen mit der Frage, was du heute essen sollst.
+- [This or That: Food Edition. Wie sieht dein perfekter Genusstag aus?](https://taste10.com/de/geschmacks-tools/this-or-that-essen.html): Das oder das? Entweder-oder-Fragen zum Essen als schnelles Spiel: zwölfmal eins von zwei gemalten Gerichten wählen und deinen Genusstag teilen.
 - [Guess the Dish: Erkennst du das Gericht am Bild?](https://taste10.com/de/geschmacks-tools/guess-the-dish.html): Ein Essen-Quiz mit Bildern: Erkenne das gemalte Gericht unter vier Namen und erfahre, wie es schmeckt. 10 Gerichte pro Runde, 100 aus 30 Küchen.
 - [Picky-Eater-Test: Wie wählerisch bist du beim Essen?](https://taste10.com/de/geschmacks-tools/picky-eater-test.html): Tippe an, was du nicht isst, und finde heraus, wie wählerisch du bist. 60 Lebensmittel, an denen sich die Geister scheiden, von Oliven bis Natto.
 - [Heat-O-Meter: Wie scharf ist das? Chilis und Soßen im Vergleich](https://taste10.com/de/geschmacks-tools/wie-scharf-ist-das.html): Wie scharf ist eine Habanero neben einer Jalapeño, Sriracha neben Tabasco? Wähle zwei Chilis oder Soßen und sieh, wievielmal schärfer eine ist.
@@ -150,6 +152,7 @@ Key facts:
 ## Narzędzia smaku
 
 - [Narzędzia smaku](https://taste10.com/pl/narzedzia-smaku/): Darmowe narzędzia i quizy do codziennych wyborów jedzenia, na początek: co dziś zjeść.
+- [This or That: food edition. Jak wygląda twój idealny dzień smaków?](https://taste10.com/pl/narzedzia-smaku/this-or-that-jedzenie.html): To czy to? Pytania „co wolisz” o jedzeniu jako szybka gra: dwanaście razy wybierz jedno z dwóch malowanych dań i udostępnij swój idealny dzień smaków.
 - [Guess the Dish: czy rozpoznasz potrawę po obrazku?](https://taste10.com/pl/narzedzia-smaku/guess-the-dish.html): Quiz o jedzeniu z obrazkami: rozpoznaj namalowaną potrawę wśród czterech nazw i sprawdź, jak smakuje. 10 potraw w rundzie, 100 z 30 kuchni.
 - [Picky eater test: jak bardzo wybrzydzasz przy jedzeniu?](https://taste10.com/pl/narzedzia-smaku/picky-eater-test.html): Zaznacz jedzenie, którego nie jesz, i sprawdź, jak bardzo wybrzydzasz. 60 potraw i produktów, które dzielą ludzi, od oliwek po natto.
 - [Ostrometr: porównaj ostrość papryczek i ostrych sosów](https://taste10.com/pl/narzedzia-smaku/porownanie-ostrosci.html): Jak ostre jest habanero przy jalapeño, a sriracha przy Tabasco? Wybierz dwie papryczki albo sosy i zobacz, ile razy mocniej pali jedna z nich.

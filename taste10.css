@@ -1841,3 +1841,268 @@ body.site-taste10 footer.bottom .footer-stores .store strong {
     animation: none;
   }
 }
+
+/* ---------------------------------------------------------------------
+   This or That: food edition (Taste Tools, 10 December 2026): two painted
+   foods side by side, "or" between them; a tap marks the pick, and after a
+   short pause the next pair comes. Six moments, two taps each. The result
+   is "Your perfect food day": six small cards, moment, picture and name.
+   --------------------------------------------------------------------- */
+.pick-tool .tool-result,
+.pick-tool .tool-steps {
+  scroll-margin-top: 5.5rem;
+}
+
+.pick-count {
+  margin: 0;
+  text-align: center;
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--ink-soft);
+}
+
+/* Two cards and the "or" between them, side by side even on a phone. */
+.pick-pair {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+  align-items: center;
+  gap: 0.5rem;
+  max-width: 34rem;
+  margin: 0 auto;
+}
+
+.pick-card {
+  font: inherit;
+  color: var(--ink);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+  min-width: 0;
+  padding: 0.6rem 0.5rem 0.8rem;
+  border-radius: 22px;
+  border: 2px solid var(--line);
+  background: var(--surface);
+  cursor: pointer;
+  position: relative;
+  /* Slow, soft settling (Patrick, 10 December 2026: the first version's quick
+     scale up and snap back read as a "sterile, metallic" twitch). */
+  transition: transform 0.45s cubic-bezier(0.34, 1.4, 0.64, 1), opacity 0.35s ease,
+    border-color 0.3s ease, background 0.3s ease, box-shadow 0.3s ease;
+}
+
+.pick-card img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1;
+  object-fit: cover;
+  border-radius: 16px;
+}
+
+.pick-card .pick-name {
+  font-weight: 700;
+  line-height: 1.25;
+  text-align: center;
+  hyphens: auto;
+  overflow-wrap: anywhere;
+}
+
+.pick-card:hover:not(:disabled) {
+  border-color: var(--accent);
+}
+
+.pick-card:focus-visible {
+  outline: 3px solid var(--accent-deep);
+  outline-offset: 2px;
+}
+
+.pick-card:disabled {
+  cursor: default;
+}
+
+/* The pick: a gentle springy grow, a warm glow and a small orange tick that
+   pops in. The other food sinks away softly. The next food then slides in
+   beside the pick (.enter), while the pick itself settles back without a jump. */
+.pick-card.picked {
+  border-color: var(--accent);
+  background: var(--honey);
+  transform: scale(1.05);
+  box-shadow: 0 8px 22px rgba(232, 84, 47, 0.22);
+}
+
+.pick-card.picked::after {
+  content: "";
+  position: absolute;
+  top: -0.55rem;
+  right: -0.55rem;
+  width: 1.9rem;
+  height: 1.9rem;
+  border-radius: 50%;
+  background: var(--accent) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5'/%3E%3C/svg%3E") center / 62% no-repeat;
+  box-shadow: 0 2px 6px rgba(31, 26, 23, 0.2);
+  animation: pick-tick 0.4s cubic-bezier(0.34, 1.56, 0.64, 1) both;
+}
+
+.pick-card.not-picked {
+  opacity: 0;
+  transform: translateY(10px) scale(0.94);
+}
+
+.pick-card.enter {
+  animation: pick-enter 0.45s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+/* The tap's celebration (Patrick, 10 December 2026, second review): a warm
+   ripple spreading across the card from the tap, and eighteen confetti dots
+   and dashes in the site's colours flying out and falling a little. */
+.pick-fx {
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.pick-ripple {
+  position: absolute;
+  width: 18rem;
+  height: 18rem;
+  margin: -9rem 0 0 -9rem;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(232, 84, 47, 0.38) 0%, rgba(242, 193, 78, 0.26) 45%, rgba(242, 193, 78, 0) 70%);
+  transform: scale(0);
+  animation: pick-ripple 0.6s ease-out forwards;
+}
+
+.pick-burst {
+  position: absolute;
+  width: 0;
+  height: 0;
+  pointer-events: none;
+  z-index: 2;
+}
+
+.pick-burst span {
+  position: absolute;
+  left: -6px;
+  top: -6px;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  box-shadow: 0 1px 3px rgba(31, 26, 23, 0.25);
+  animation: pick-confetti 0.9s cubic-bezier(0.15, 0.7, 0.3, 1) forwards;
+}
+
+.pick-burst span.long {
+  width: 6px;
+  height: 16px;
+  left: -3px;
+  top: -8px;
+  border-radius: 3px;
+}
+
+@keyframes pick-ripple {
+  0% { transform: scale(0); opacity: 1; }
+  100% { transform: scale(1.4); opacity: 0; }
+}
+
+@keyframes pick-confetti {
+  0% { transform: translate(0, 0) rotate(0) scale(0.4); opacity: 1; }
+  70% { opacity: 1; }
+  100% { transform: translate(var(--dx), calc(var(--dy) + 30px)) rotate(var(--spin)) scale(0.9); opacity: 0; }
+}
+
+@keyframes pick-tick {
+  from { transform: scale(0); }
+  to { transform: scale(1); }
+}
+
+@keyframes pick-enter {
+  from { opacity: 0; transform: translateY(12px) scale(0.95); }
+  to { opacity: 1; transform: none; }
+}
+
+.pick-or {
+  font-weight: 800;
+  font-size: 1.05rem;
+  color: var(--accent-deep);
+}
+
+.pick-hint {
+  margin: 0.9rem 0 0;
+  text-align: center;
+  font-size: 0.92rem;
+  color: var(--ink-soft);
+}
+
+/* The food day: two columns on a phone, three from 640 px. */
+.pick-day {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.6rem;
+  list-style: none;
+  margin: 0.5rem 0 0;
+  padding: 0;
+}
+
+@media (min-width: 640px) {
+  .pick-day {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+.pick-day li {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.2rem;
+  margin: 0;
+  padding: 0.6rem 0.5rem 0.7rem;
+  border-radius: 18px;
+  background: var(--surface);
+  text-align: center;
+  animation: card-land 0.35s ease-out both;
+}
+
+.pick-day li:nth-child(2) { animation-delay: 0.06s; }
+.pick-day li:nth-child(3) { animation-delay: 0.12s; }
+.pick-day li:nth-child(4) { animation-delay: 0.18s; }
+.pick-day li:nth-child(5) { animation-delay: 0.24s; }
+.pick-day li:nth-child(6) { animation-delay: 0.3s; }
+
+.pick-day img {
+  width: 96px;
+  height: 96px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.pick-moment {
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--accent-deep);
+}
+
+.pick-day strong {
+  line-height: 1.25;
+  overflow-wrap: anywhere;
+}
+
+.pick-tool #result-title {
+  text-align: center;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pick-card,
+  .pick-card.enter,
+  .pick-card.picked::after,
+  .pick-ripple,
+  .pick-burst span,
+  .pick-day li {
+    animation: none;
+    transition: none;
+  }
+}

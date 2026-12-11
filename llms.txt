@@ -134,6 +134,7 @@ Key facts:
 ## Taste Tools
 
 - [Taste Tools](https://taste10.com/taste-tools/): Free tools and quizzes for everyday food choices, starting with what to eat today.
+- [Food Tier List Maker: rank foods from S tier to F tier](https://taste10.com/taste-tools/food-tier-list.html): Free food tier list maker: rank fast food, snacks, fruit, vegetables, desserts or drinks from S tier to F tier, then save your tier list as a picture.
 - [This or That: food edition. What’s your perfect food day?](https://taste10.com/taste-tools/this-or-that-food.html): This or that food questions as a quick game: pick one of two painted foods, twelve times, from breakfast to a drink, and share your perfect food day.
 - [Guess the Dish: can you name the food from its picture?](https://taste10.com/taste-tools/guess-the-dish.html): A food picture quiz: see a painted dish, pick its name from four and learn what it tastes like. 10 dishes a round, 100 from 30 cuisines.
 - [Picky Eater Test: how fussy are you?](https://taste10.com/taste-tools/picky-eater-test.html): Tap the foods you won’t eat and find out how picky you are, from fearless to very picky. 60 foods that divide people, from olives to natto.
@@ -143,6 +144,7 @@ Key facts:
 ## Geschmacks-Tools
 
 - [Geschmacks-Tools](https://taste10.com/de/geschmacks-tools/): Kostenlose Tools und Quizze für die tägliche Essenswahl, angefangen mit der Frage, was du heute essen sollst.
+- [Food Tier List Maker: Essen ranken von S-Tier bis F-Tier](https://taste10.com/de/geschmacks-tools/food-tier-list.html): Kostenloser Tier List Maker fürs Essen: Fast Food, Snacks, Obst, Gemüse, Desserts oder Getränke von S-Tier bis F-Tier ranken und als Bild speichern.
 - [This or That: Food Edition. Wie sieht dein perfekter Genusstag aus?](https://taste10.com/de/geschmacks-tools/this-or-that-essen.html): Das oder das? Entweder-oder-Fragen zum Essen als schnelles Spiel: zwölfmal eins von zwei gemalten Gerichten wählen und deinen Genusstag teilen.
 - [Guess the Dish: Erkennst du das Gericht am Bild?](https://taste10.com/de/geschmacks-tools/guess-the-dish.html): Ein Essen-Quiz mit Bildern: Erkenne das gemalte Gericht unter vier Namen und erfahre, wie es schmeckt. 10 Gerichte pro Runde, 100 aus 30 Küchen.
 - [Picky-Eater-Test: Wie wählerisch bist du beim Essen?](https://taste10.com/de/geschmacks-tools/picky-eater-test.html): Tippe an, was du nicht isst, und finde heraus, wie wählerisch du bist. 60 Lebensmittel, an denen sich die Geister scheiden, von Oliven bis Natto.
@@ -152,6 +154,7 @@ Key facts:
 ## Narzędzia smaku
 
 - [Narzędzia smaku](https://taste10.com/pl/narzedzia-smaku/): Darmowe narzędzia i quizy do codziennych wyborów jedzenia, na początek: co dziś zjeść.
+- [Food Tier List Maker: tier lista jedzenia od S do F](https://taste10.com/pl/narzedzia-smaku/food-tier-list.html): Darmowy tier list maker: ułóż fast food, przekąski, owoce, warzywa, desery i napoje od S do F i zapisz swoją tier listę jako obrazek. Ranking jedzenia w minutę.
 - [This or That: food edition. Jak wygląda twój idealny dzień smaków?](https://taste10.com/pl/narzedzia-smaku/this-or-that-jedzenie.html): To czy to? Pytania „co wolisz” o jedzeniu jako szybka gra: dwanaście razy wybierz jedno z dwóch malowanych dań i udostępnij swój idealny dzień smaków.
 - [Guess the Dish: czy rozpoznasz potrawę po obrazku?](https://taste10.com/pl/narzedzia-smaku/guess-the-dish.html): Quiz o jedzeniu z obrazkami: rozpoznaj namalowaną potrawę wśród czterech nazw i sprawdź, jak smakuje. 10 potraw w rundzie, 100 z 30 kuchni.
 - [Picky eater test: jak bardzo wybrzydzasz przy jedzeniu?](https://taste10.com/pl/narzedzia-smaku/picky-eater-test.html): Zaznacz jedzenie, którego nie jesz, i sprawdź, jak bardzo wybrzydzasz. 60 potraw i produktów, które dzielą ludzi, od oliwek po natto.

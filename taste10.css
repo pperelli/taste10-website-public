@@ -2106,3 +2106,317 @@ body.site-taste10 footer.bottom .footer-stores .store strong {
     transition: none;
   }
 }
+
+/* ---------------------------------------------------------------------------
+   Food Tier List Maker (Taste Tools, 11 December 2026): seven list buttons,
+   then a board of rows S to F and a tray of foods. A food is a .tier-chip
+   (picture and name); tap a chip, then a row, or drag it. The letter colours
+   are also read by the script for the saved picture, so the picture matches.
+   --------------------------------------------------------------------------- */
+.tier-tool .step-q {
+  margin-bottom: 0.9rem;
+}
+
+/* The lists as pill buttons above the board: two columns on a phone, four
+   from 640 px (eight lists, so the rows come out even). A pill with a small
+   round picture, not a card, so it does not look like a food to rank
+   (Patrick, 11 December 2026). */
+.tier-lists {
+  display: grid;
+  gap: 0.5rem;
+  grid-template-columns: repeat(2, 1fr);
+  margin-bottom: 1.2rem;
+}
+
+@media (min-width: 640px) {
+  .tier-lists {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+.tier-list {
+  font: inherit;
+  color: var(--ink);
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  min-height: 3.2rem;
+  padding: 0.3rem 0.6rem 0.3rem 0.3rem;
+  border-radius: 999px;
+  border: 2px solid var(--line);
+  background: var(--surface);
+  cursor: pointer;
+  text-align: left;
+  transition: transform 0.15s, border-color 0.15s, background 0.15s, box-shadow 0.15s;
+}
+
+.tier-list img {
+  flex: 0 0 auto;
+  width: 2.4rem;
+  height: 2.4rem;
+  object-fit: cover;
+  border-radius: 50%;
+  transition: transform 0.2s;
+}
+
+.tier-list span {
+  font-weight: 700;
+  font-size: 0.95rem;
+  line-height: 1.15;
+}
+
+.tier-list:hover {
+  border-color: var(--accent);
+  box-shadow: 0 4px 12px rgba(31, 26, 23, 0.1);
+}
+
+.tier-list:hover img {
+  transform: rotate(-6deg) scale(1.08);
+}
+
+.tier-list[aria-pressed="true"] {
+  border-color: var(--accent);
+  background: var(--honey);
+}
+
+.tier-empty {
+  text-align: center;
+  color: var(--ink-soft);
+  font-size: 0.95rem;
+  margin: 0.3rem 0 0.5rem;
+}
+
+.tier-list:focus-visible,
+.tier-chip:focus-visible,
+.tier-label:focus-visible,
+.tier-tray-label:focus-visible {
+  outline: 3px solid var(--accent-deep);
+  outline-offset: 2px;
+}
+
+.tier-tool #board-title {
+  text-align: center;
+  font-size: 1.35rem;
+  margin: 0 0 0.75rem;
+}
+
+/* The site's header stays on top while scrolling: keep the board's title
+   below it when the board opens. */
+.tier-tool #board,
+.tier-tool #choose {
+  scroll-margin-top: 5.5rem;
+}
+
+.tier-tool #board-title:focus {
+  outline: none;
+}
+
+.tier-rows {
+  display: grid;
+  gap: 0.4rem;
+}
+
+.tier-row {
+  display: flex;
+  min-height: 3.6rem;
+  border-radius: 14px;
+  background: var(--surface);
+  box-shadow: 0 1px 3px rgba(31, 26, 23, 0.08);
+  overflow: hidden;
+  cursor: pointer;
+  transition: box-shadow 0.15s, transform 0.15s;
+}
+
+.tier-label {
+  font: inherit;
+  flex: 0 0 3rem;
+  border: 0;
+  font-size: 1.6rem;
+  font-weight: 800;
+  cursor: pointer;
+  color: var(--ink);
+}
+
+.tier-row[data-tier="s"] .tier-label { background: #e8542f; color: #fff; }
+.tier-row[data-tier="a"] .tier-label { background: #f28a6b; color: #1f1a17; }
+.tier-row[data-tier="b"] .tier-label { background: #f2c14e; color: #1f1a17; }
+.tier-row[data-tier="c"] .tier-label { background: #b7d68a; color: #1f1a17; }
+.tier-row[data-tier="d"] .tier-label { background: #a9cfdf; color: #1f1a17; }
+.tier-row[data-tier="f"] .tier-label { background: #d9cfc6; color: #1f1a17; }
+
+.tier-drop {
+  flex: 1;
+  display: flex;
+  flex-wrap: wrap;
+  align-content: flex-start;
+  gap: 0.3rem;
+  padding: 0.35rem;
+  min-width: 0;
+}
+
+/* While a food is chosen, every row shows it can take it. */
+.placing .tier-row,
+.placing .tier-tray {
+  box-shadow: 0 0 0 2px var(--honey), 0 1px 3px rgba(31, 26, 23, 0.08);
+}
+
+.tier-row.over,
+.tier-tray.over,
+.placing .tier-row:hover,
+.placing .tier-tray:hover {
+  box-shadow: 0 0 0 3px var(--accent), 0 4px 14px rgba(31, 26, 23, 0.12);
+}
+
+.tier-chip {
+  font: inherit;
+  color: var(--ink);
+  width: 4.4rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.15rem;
+  padding: 0.2rem 0.15rem 0.25rem;
+  border-radius: 12px;
+  border: 2px solid transparent;
+  background: transparent;
+  cursor: grab;
+  -webkit-touch-callout: none;
+  -webkit-user-select: none;
+  user-select: none;
+  touch-action: manipulation;
+  transition: transform 0.15s, background 0.15s, border-color 0.15s;
+}
+
+.tier-chip img {
+  width: 3.4rem;
+  height: 3.4rem;
+  object-fit: cover;
+  border-radius: 12px;
+  pointer-events: none;
+}
+
+.tier-chip .tier-name {
+  font-size: 0.72rem;
+  font-weight: 700;
+  line-height: 1.15;
+  text-align: center;
+  hyphens: manual;
+  overflow-wrap: anywhere;
+}
+
+.tier-chip:hover {
+  background: var(--honey);
+}
+
+.tier-chip.sel {
+  border-color: var(--accent);
+  background: var(--honey);
+  transform: translateY(-3px) scale(1.06);
+  box-shadow: 0 6px 14px rgba(232, 84, 47, 0.25);
+}
+
+.tier-chip.lifted {
+  opacity: 0.3;
+}
+
+.tier-chip.landed {
+  animation: tier-land 0.35s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+@keyframes tier-land {
+  from { transform: scale(0.6); }
+  to { transform: scale(1); }
+}
+
+.tier-ghost {
+  position: fixed;
+  left: 0;
+  top: 0;
+  z-index: 50;
+  pointer-events: none;
+  background: var(--honey);
+  border-color: var(--accent);
+  box-shadow: 0 10px 24px rgba(31, 26, 23, 0.25);
+}
+
+.tier-tray {
+  margin-top: 0.9rem;
+  padding: 0.6rem 0.4rem 0.4rem;
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.55);
+  border: 2px dashed var(--line);
+  cursor: pointer;
+  transition: box-shadow 0.15s;
+}
+
+.tier-tray-label {
+  font: inherit;
+  display: block;
+  margin: 0 auto 0.2rem;
+  padding: 0.1rem 0.5rem;
+  border: 0;
+  background: none;
+  font-weight: 800;
+  color: var(--ink-soft);
+  cursor: pointer;
+}
+
+.tier-tray .tier-drop {
+  justify-content: center;
+}
+
+.tier-hint {
+  text-align: center;
+  font-size: 0.92rem;
+  color: var(--ink-soft);
+  margin: 0.5rem 0 0;
+}
+
+.tier-done {
+  text-align: center;
+  font-weight: 700;
+  color: var(--accent-deep);
+  margin: 0.9rem 0 0;
+}
+
+.tier-tool .btn-main:disabled {
+  opacity: 0.45;
+  cursor: default;
+}
+
+.tier-status {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+/* On a phone a placed food shows its picture only, so six rows and the
+   foods still to rank fit on about one screen; the name stays for screen
+   readers (aria-label) and in the saved picture. From 640 px it shows again. */
+@media (max-width: 639px) {
+  .tier-chip { width: 3.9rem; }
+  .tier-chip img { width: 3.2rem; height: 3.2rem; }
+  .tier-row .tier-chip { width: auto; padding: 0.1rem; }
+  .tier-row .tier-chip img { width: 2.8rem; height: 2.8rem; }
+  .tier-row .tier-name { display: none; }
+  .tier-drop { gap: 0.15rem; padding: 0.25rem; }
+}
+
+@media (min-width: 640px) {
+  .tier-chip { width: 5rem; }
+  .tier-chip img { width: 4rem; height: 4rem; }
+  .tier-label { flex-basis: 3.6rem; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .tier-chip,
+  .tier-chip.landed,
+  .tier-list,
+  .tier-list img {
+    animation: none;
+    transition: none;
+  }
+}

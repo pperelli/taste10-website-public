@@ -1309,6 +1309,27 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://taste10.com/pl/narzedzia-smaku/food-tier-list.html"/>
   </url>
   <url>
+    <loc>https://taste10.com/taste-tools/supertaster-test.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://taste10.com/taste-tools/supertaster-test.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://taste10.com/de/geschmacks-tools/supertaster-test.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://taste10.com/pl/narzedzia-smaku/supertaster-test.html"/>
+  </url>
+  <url>
+    <loc>https://taste10.com/de/geschmacks-tools/supertaster-test.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://taste10.com/taste-tools/supertaster-test.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://taste10.com/de/geschmacks-tools/supertaster-test.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://taste10.com/pl/narzedzia-smaku/supertaster-test.html"/>
+  </url>
+  <url>
+    <loc>https://taste10.com/pl/narzedzia-smaku/supertaster-test.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://taste10.com/taste-tools/supertaster-test.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://taste10.com/de/geschmacks-tools/supertaster-test.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://taste10.com/pl/narzedzia-smaku/supertaster-test.html"/>
+  </url>
+  <url>
     <loc>https://taste10.com/how-it-works/</loc>
     <lastmod>2026-11-02</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://taste10.com/how-it-works/"/>
@@ -1373,21 +1394,21 @@
   </url>
   <url>
     <loc>https://taste10.com/taste-tools/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://taste10.com/taste-tools/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://taste10.com/de/geschmacks-tools/"/>
     <xhtml:link rel="alternate" hreflang="pl" href="https://taste10.com/pl/narzedzia-smaku/"/>
   </url>
   <url>
     <loc>https://taste10.com/de/geschmacks-tools/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://taste10.com/taste-tools/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://taste10.com/de/geschmacks-tools/"/>
     <xhtml:link rel="alternate" hreflang="pl" href="https://taste10.com/pl/narzedzia-smaku/"/>
   </url>
   <url>
     <loc>https://taste10.com/pl/narzedzia-smaku/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://taste10.com/taste-tools/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://taste10.com/de/geschmacks-tools/"/>
     <xhtml:link rel="alternate" hreflang="pl" href="https://taste10.com/pl/narzedzia-smaku/"/>

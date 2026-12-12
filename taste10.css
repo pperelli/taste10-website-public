@@ -2420,3 +2420,172 @@ body.site-taste10 footer.bottom .footer-stores .store strong {
     transition: none;
   }
 }
+
+/* ---------------------------------------------------------------------
+   Supertaster Test (Taste Tools, 12 December 2026): the Guess the Dish
+   layout for eight foods (three answers each, "never tried" and Back below),
+   then an optional tongue check with three painted steps and a count field,
+   then the picky test's result parts (level, meter, list).
+   --------------------------------------------------------------------- */
+.super-tool .tool-steps,
+.super-tool .super-tongue,
+.super-tool .tool-result {
+  scroll-margin-top: 5.5rem;
+}
+
+.super-options {
+  grid-template-columns: minmax(0, 1fr);
+  max-width: 22rem;
+}
+
+@media (min-width: 640px) {
+  .super-options {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    max-width: 36rem;
+  }
+}
+
+.super-under {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.2rem;
+  margin-top: 0.8rem;
+}
+
+.super-under .tool-back {
+  margin: 0;
+}
+
+.super-skip {
+  font: inherit;
+  padding: 0.4rem 1rem;
+  border: 0;
+  background: none;
+  color: var(--ink-soft);
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.super-tongue h2 {
+  text-align: center;
+  margin: 0.25rem 0 0.6rem;
+}
+
+.super-tongue h2:focus {
+  outline: none;
+}
+
+.super-tongue-intro {
+  text-align: center;
+  margin: 0 auto 1rem;
+  max-width: 34rem;
+}
+
+.super-howto {
+  list-style: none;
+  counter-reset: howto;
+  display: grid;
+  gap: 0.7rem;
+  max-width: 34rem;
+  margin: 0 auto 1.2rem;
+  padding: 0;
+}
+
+.super-howto li {
+  counter-increment: howto;
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  margin: 0;
+}
+
+.super-howto img {
+  flex: 0 0 4.5rem;
+  width: 4.5rem;
+  height: 4.5rem;
+  border-radius: 16px;
+  object-fit: cover;
+}
+
+.super-howto span::before {
+  content: counter(howto) ". ";
+  font-weight: 700;
+}
+
+.super-count-label {
+  display: block;
+  text-align: center;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+}
+
+.super-count {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.super-count .btn-soft {
+  min-width: 3rem;
+  font-size: 1.2rem;
+  padding: 0.45rem 0.9rem;
+}
+
+.super-count input {
+  font: inherit;
+  font-size: 1.3rem;
+  font-weight: 700;
+  width: 5rem;
+  padding: 0.45rem 0.5rem;
+  text-align: center;
+  border: 2px solid var(--line);
+  border-radius: 14px;
+  background: var(--surface);
+  color: var(--ink);
+}
+
+.super-count input:focus-visible {
+  outline: none;
+  border-color: var(--accent);
+}
+
+.super-dots,
+.super-agree {
+  text-align: center;
+  margin: 0.6rem auto 0;
+  max-width: 34rem;
+}
+
+.super-dots {
+  font-weight: 700;
+}
+
+.super-agree {
+  font-size: 0.95rem;
+  color: var(--ink-soft);
+}
+
+.super-list li {
+  padding-right: 0.8rem;
+}
+
+.super-list .guess-mark {
+  font-weight: 600;
+}
+
+/* The questions run to two or three lines on a phone; the same height for
+   all keeps the answer buttons in one place from food to food. */
+.super-tool .step-q {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 3.75em;
+}
+
+@media (min-width: 640px) {
+  .super-tool .step-q {
+    min-height: 2.5em;
+  }
+}

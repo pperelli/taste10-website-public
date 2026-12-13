@@ -2589,3 +2589,185 @@ body.site-taste10 footer.bottom .footer-stores .store strong {
     min-height: 2.5em;
   }
 }
+
+/* ---------------------------------------------------------------------
+   Food Trivia Quiz (Taste Tools, 13 December 2026): Guess the Dish's
+   layout (.guess-*) with a smaller picture, a question above four answer
+   buttons, and the reason behind the answer. Below the quiz, all 40
+   questions stand as a list with their choices, answer and reason; the
+   script reads that list. The result lists the ten questions as links to
+   their answers.
+   --------------------------------------------------------------------- */
+.trivia-pic {
+  width: min(10rem, 45vw);
+  margin-bottom: 0.6rem;
+}
+
+/* The questions run to one to four lines; the same height for all keeps
+   the answer buttons in one place from question to question. */
+.trivia-tool .step-q {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  max-width: 32rem;
+  min-height: 5em;
+  margin: 0 auto 0.8rem;
+  font-size: 1.05rem;
+}
+
+@media (min-width: 640px) {
+  .trivia-tool .step-q {
+    min-height: 3.75em;
+    font-size: 1.15rem;
+  }
+}
+
+/* Answers can run to two lines: a rounded box instead of a pill. */
+.trivia-tool .guess-option {
+  border-radius: 18px;
+  line-height: 1.25;
+}
+
+.trivia-results {
+  list-style: none;
+  margin: 0 auto;
+  padding: 0;
+  max-width: 32rem;
+  text-align: left;
+}
+
+.trivia-results li {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin: 0 0 0.4rem;
+  padding: 0.35rem 0.7rem 0.35rem 0.35rem;
+  border-radius: 14px;
+  font-size: 0.9rem;
+}
+
+.trivia-results li.got {
+  background: #e5f2d6;
+}
+
+.trivia-results li.missed {
+  background: #f9ddd5;
+}
+
+.trivia-results img {
+  flex: none;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.trivia-results a {
+  flex: 1;
+  color: var(--ink);
+}
+
+.trivia-results .guess-mark {
+  flex: none;
+}
+
+.trivia-list {
+  padding-left: 1.6rem;
+}
+
+.trivia-list > li {
+  margin: 0 0 1.1rem;
+  scroll-margin-top: 5.5rem;
+}
+
+.trivia-list > li:target {
+  outline: 3px solid var(--accent);
+  outline-offset: 6px;
+  border-radius: 6px;
+}
+
+.trivia-q {
+  margin: 0 0 0.35rem;
+  font-weight: 700;
+}
+
+.trivia-opts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+  list-style: none;
+  margin: 0 0 0.35rem;
+  padding: 0;
+}
+
+.trivia-opts li {
+  margin: 0;
+  padding: 0.1rem 0.6rem;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  font-size: 0.88rem;
+}
+
+.trivia-a {
+  margin: 0;
+  color: var(--ink-soft);
+}
+
+.trivia-a strong {
+  color: var(--ink);
+}
+
+/* The 40 answers, folded away by topic (13 December 2026): one row per
+   topic, closed until the visitor opens it. */
+.trivia-group {
+  margin: 0 0 0.6rem;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: var(--surface);
+}
+
+.trivia-group summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.6rem;
+  padding: 0.8rem 1rem;
+  cursor: pointer;
+  font-weight: 700;
+  color: var(--accent-deep);
+  list-style: none;
+}
+
+.trivia-group summary::-webkit-details-marker {
+  display: none;
+}
+
+.trivia-group summary::after {
+  content: "+";
+  flex: none;
+  font-size: 1.3rem;
+  line-height: 1;
+}
+
+.trivia-group[open] summary::after {
+  content: "\2212";
+}
+
+.trivia-group summary span {
+  margin-left: auto;
+  white-space: nowrap;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--ink-soft);
+}
+
+.trivia-group summary:focus-visible {
+  outline: 3px solid var(--accent-deep);
+  outline-offset: 2px;
+  border-radius: 14px;
+}
+
+.trivia-group .trivia-list {
+  margin: 0;
+  padding: 0.2rem 1rem 0.4rem 2.6rem;
+}

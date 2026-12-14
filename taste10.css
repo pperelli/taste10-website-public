@@ -2771,3 +2771,117 @@ body.site-taste10 footer.bottom .footer-stores .store strong {
   margin: 0;
   padding: 0.2rem 1rem 0.4rem 2.6rem;
 }
+
+/* ---------------------------------------------------------------------
+   Weird Food Combos (Taste Tools, 14 December 2026): Guess the Dish's
+   layout (.guess-*) with the combo's name under the picture and three
+   answers ("Love it already", "I'd try it", "No way") instead of four
+   names; the reason the combo works shows after the tap. The result is
+   the trivia quiz's list (.trivia-results), coloured by answer. Below the
+   tool, every combo as a visible list with a small picture (.combo-list),
+   which the script reads.
+   --------------------------------------------------------------------- */
+.combo-progress {
+  gap: 0.25rem;
+}
+
+.combo-progress li {
+  width: 1.2rem;
+}
+
+/* Room for two lines always: names run to one or two lines on a phone, and
+   without a fixed height the answer buttons jumped by a line between combos. */
+.combo-title {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 2.5em;
+  margin: -0.2rem 0 0.2rem;
+  text-align: center;
+  font-size: 1.3rem;
+  font-weight: 800;
+  line-height: 1.25;
+}
+
+.combo-tool .step-q {
+  margin-top: 0;
+  font-size: 1rem;
+  color: var(--ink-soft);
+}
+
+@media (min-width: 640px) {
+  .combo-options {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    max-width: 36rem;
+  }
+}
+
+.guess-option.chosen {
+  opacity: 1;
+}
+
+.guess-option.chosen-love,
+.guess-option.chosen-try {
+  border-color: #5f9a2e;
+  background: #e5f2d6;
+}
+
+.guess-option.chosen-no {
+  border-color: #c2402a;
+  background: #f9ddd5;
+}
+
+.guess-verdict.combo-verdict-love,
+.guess-verdict.combo-verdict-try {
+  color: #4a7d20;
+}
+
+.guess-verdict.combo-verdict-no {
+  color: #b23a25;
+}
+
+.combo-results li.combo-love,
+.combo-results li.combo-try {
+  background: #e5f2d6;
+}
+
+.combo-results li.combo-no {
+  background: #f9ddd5;
+}
+
+.combo-list {
+  list-style: none;
+  margin: 0 0 1.4rem;
+  padding: 0;
+}
+
+.combo-list > li {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.85rem;
+  margin: 0 0 0.9rem;
+  scroll-margin-top: 5.5rem;
+}
+
+.combo-list > li:target {
+  outline: 3px solid var(--accent);
+  outline-offset: 6px;
+  border-radius: 6px;
+}
+
+.combo-list img {
+  flex: none;
+  width: 72px;
+  height: 72px;
+  border-radius: 16px;
+  object-fit: cover;
+}
+
+.combo-name {
+  margin: 0 0 0.15rem;
+  font-weight: 700;
+}
+
+.combo-text {
+  margin: 0;
+}

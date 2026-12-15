@@ -2885,3 +2885,123 @@ body.site-taste10 footer.bottom .footer-stores .store strong {
 .combo-text {
   margin: 0;
 }
+
+/* ---------------------------------------------------------------------
+   Words to Describe Food (Taste Tools, 15 December 2026): three rows of
+   small picture tiles on one screen (taste, texture, verdict), tapped on
+   and off; below them the description and the matching words appear at
+   once. The word lists below the tool use the same .word-list style.
+   --------------------------------------------------------------------- */
+.words-q {
+  text-align: center;
+  font-size: 1.2rem;
+  font-weight: 800;
+  margin: 1.1rem 0 0.6rem;
+}
+
+.words-tool .words-q:first-child {
+  margin-top: 0;
+}
+
+/* minmax(0, 1fr) and min-width: 0, as on the Picky Eater Test: a long
+   label ("Light and flaky") wraps inside its tile. */
+.words-tiles {
+  gap: 0.5rem;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+@media (min-width: 640px) {
+  .words-tiles {
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+  }
+  .words-tiles-3 {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    max-width: 50%;
+    margin: 0 auto;
+  }
+}
+
+.words-tiles .tile {
+  min-width: 0;
+  padding: 0.55rem 0.2rem 0.6rem;
+}
+
+.words-tiles .tile img {
+  width: 64px;
+  height: 64px;
+}
+
+.words-tiles .tile span {
+  font-size: 0.85rem;
+  hyphens: auto;
+  overflow-wrap: break-word;
+}
+
+@media (min-width: 640px) {
+  .words-tiles .tile img {
+    width: 80px;
+    height: 80px;
+  }
+}
+
+.words-hint {
+  margin: 1rem 0 0;
+  text-align: center;
+  color: var(--ink-soft);
+  font-size: 0.95rem;
+}
+
+.words-result {
+  margin-top: 1.25rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--line);
+  scroll-margin-top: 5.5rem;
+}
+
+.words-sentence-label {
+  margin: 0;
+  text-align: center;
+  color: var(--ink-soft);
+  font-size: 0.9rem;
+}
+
+.words-sentence {
+  margin: 0.2rem 0 0.75rem;
+  text-align: center;
+  font-size: 1.5rem;
+  font-weight: 800;
+  line-height: 1.25;
+}
+
+.words-picked {
+  margin-top: 1rem;
+}
+
+.words-group-name {
+  margin: 0.9rem 0 0.3rem;
+  font-weight: 800;
+  color: var(--accent-deep);
+}
+
+.word-list {
+  list-style: none;
+  margin: 0 0 1rem;
+  padding: 0;
+}
+
+.word-list li {
+  margin: 0 0 0.35rem;
+  line-height: 1.4;
+}
+
+.word-list .word {
+  margin-right: 0.25rem;
+}
+
+.word-list .word-means {
+  color: var(--ink-soft);
+}
+
+.words-picked .word-list {
+  margin: 0;
+}

@@ -280,6 +280,27 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://taste10.com/pl/poradniki-smaku/jak-smakuje-matcha.html"/>
   </url>
   <url>
+    <loc>https://taste10.com/guides/types-of-tea.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://taste10.com/guides/types-of-tea.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://taste10.com/de/geschmacksratgeber/teesorten.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://taste10.com/pl/poradniki-smaku/rodzaje-herbat.html"/>
+  </url>
+  <url>
+    <loc>https://taste10.com/de/geschmacksratgeber/teesorten.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://taste10.com/guides/types-of-tea.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://taste10.com/de/geschmacksratgeber/teesorten.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://taste10.com/pl/poradniki-smaku/rodzaje-herbat.html"/>
+  </url>
+  <url>
+    <loc>https://taste10.com/pl/poradniki-smaku/rodzaje-herbat.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://taste10.com/guides/types-of-tea.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://taste10.com/de/geschmacksratgeber/teesorten.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://taste10.com/pl/poradniki-smaku/rodzaje-herbat.html"/>
+  </url>
+  <url>
     <loc>https://taste10.com/eating-abroad/japanese-convenience-store-food.html</loc>
     <lastmod>2026-11-20</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://taste10.com/eating-abroad/japanese-convenience-store-food.html"/>
@@ -1436,21 +1457,21 @@
   </url>
   <url>
     <loc>https://taste10.com/guides/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://taste10.com/guides/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://taste10.com/de/geschmacksratgeber/"/>
     <xhtml:link rel="alternate" hreflang="pl" href="https://taste10.com/pl/poradniki-smaku/"/>
   </url>
   <url>
     <loc>https://taste10.com/de/geschmacksratgeber/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://taste10.com/guides/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://taste10.com/de/geschmacksratgeber/"/>
     <xhtml:link rel="alternate" hreflang="pl" href="https://taste10.com/pl/poradniki-smaku/"/>
   </url>
   <url>
     <loc>https://taste10.com/pl/poradniki-smaku/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://taste10.com/guides/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://taste10.com/de/geschmacksratgeber/"/>
     <xhtml:link rel="alternate" hreflang="pl" href="https://taste10.com/pl/poradniki-smaku/"/>

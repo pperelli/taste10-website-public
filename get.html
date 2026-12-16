@@ -13,11 +13,22 @@
     homepage; the store page works in a browser). Filled in on launch day,
     16 December 2026, when both store pages were live (CLAUDE.md, hard rule 8).
     Store links are the same in every country; the store opens its local page.
+
+    TAGS (Patrick, 16 December 2026; app repo docs/ANALYTICS.md section 8):
+    the store is told where a visitor came from, so its statistics show
+    downloads per tag. ?s=web (the website's QR code) is tagged "web";
+    everything else, which is the link at the end of every shared scan or
+    portrait, is tagged "share". Apple: ct= with our provider number pt=
+    (the same in every link, not secret); a new ct needs no registration and
+    shows in App Store Connect -> Analyse -> Kampagnen from 5 downloads.
+    Google Play: utm_source and utm_campaign in the referrer.
   -->
   <script>
     (function () {
-      var APP_STORE = 'https://apps.apple.com/app/id6812444915';
-      var GOOGLE_PLAY = 'https://play.google.com/store/apps/details?id=com.taste10.app';
+      var tag = /[?&]s=web(&|$)/.test(location.search) ? 'web' : 'share';
+      var APP_STORE = 'https://apps.apple.com/app/apple-store/id6812444915?pt=129462995&ct=' + tag + '&mt=8';
+      var GOOGLE_PLAY = 'https://play.google.com/store/apps/details?id=com.taste10.app&referrer=' +
+        encodeURIComponent('utm_source=' + tag + '&utm_campaign=' + tag);
       var ua = navigator.userAgent || '';
       var isAndroid = /Android/.test(ua);
       var target = isAndroid ? GOOGLE_PLAY : APP_STORE;

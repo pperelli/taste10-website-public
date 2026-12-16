@@ -141,9 +141,9 @@ body.site-taste10 header.top .brand {
 
 /* Six entries since Taste Tools (6 December 2026): the German names needed
    about 1,100 px and pushed the language menu off a 1,030 px screen. Between
-   the menu button (1,024 px and below) and 1,200 px the menu is set a little
-   tighter, in every language. */
-@media (min-width: 1025px) and (max-width: 1200px) {
+   the menu button (1,180 px and below since 16 December 2026, 1,024 px
+   before) and 1,200 px the menu is set a little tighter, in every language. */
+@media (width > 1180px) and (width <= 1200px) {
   .site-menu {
     gap: 0.85rem;
   }
@@ -243,7 +243,11 @@ body.site-taste10 header.top .brand {
   display: none;
 }
 
-@media (max-width: 1024px) {
+/* The menu becomes the menu button at 1,180 px and below (1,024 px until
+   16 December 2026): with "Get the app" in the header, the German and Polish
+   menus no longer fit on a small laptop screen. Also in the two blocks for
+   that button further down. */
+@media (max-width: 1180px) {
   .site-menu + .lang-menu {
     margin-left: auto;
   }
@@ -3101,7 +3105,7 @@ body.site-taste10 footer.bottom .stores-live .badge img {
   margin-left: 0.5rem;
 }
 
-@media (max-width: 1024px) {
+@media (max-width: 1180px) {
   .get-app-btn {
     margin-left: auto;
   }
@@ -3176,4 +3180,47 @@ body.site-taste10 footer.bottom .stores-live .badge img {
 .stores-live a.badge[target="_blank"]::after {
   content: none;
   display: none;
+}
+
+/* "Get the app" costs the header about 110 px. On a laptop (1,181 to
+   1,400 px) the German menu then ran past the screen's edge (16 December
+   2026, 32 px at 1,280 px): on pages with the button the menu is set a
+   little tighter there, and the language button shows only its globe, as
+   on a phone. Pages without the button are unchanged. */
+@media (width > 1180px) and (width <= 1400px) {
+  header.top .wrap:has(.get-app-btn) .site-menu {
+    gap: 0.85rem;
+  }
+  header.top .wrap:has(.get-app-btn) .site-menu a {
+    font-size: 0.88rem;
+  }
+  body.site-taste10 header.top .wrap:has(.get-app-btn) .brand {
+    margin-right: 1rem;
+  }
+  .get-app-btn {
+    margin-left: 0.9rem;
+  }
+  .get-app-btn ~ .lang-menu summary {
+    font-size: 0;
+    gap: 0;
+    padding: 0.45rem 0.55rem;
+  }
+  .get-app-btn ~ .lang-menu summary::after {
+    display: none;
+  }
+}
+
+/* The smallest phones (360 px and below, e.g. the first iPhone SE at
+   320 px): with "Get the app" the header was up to 36 px too wide. The logo
+   keeps only its mark there (it still links home; the name is in the page),
+   and the gaps shrink. */
+@media (max-width: 360px) {
+  body.site-taste10 header.top .wrap:has(.get-app-btn) .brand span {
+    display: none;
+  }
+  body.site-taste10 header.top .wrap:has(.get-app-btn) {
+    gap: 0.3rem;
+    padding-left: 0.75rem;
+    padding-right: 0.75rem;
+  }
 }

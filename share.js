@@ -5,12 +5,16 @@
     Two small things on pages that show the live store links (scripts/
     build_site.py, LAUNCHED; Patrick, 16 December 2026):
     1. The link "Let them know about Taste10.": on a phone it opens the
-       phone's own share menu (WhatsApp, Messages ...) with a short text and
-       taste10.com/get. On a computer it stays what it is in the page, an
+       phone's own share menu (WhatsApp, Messages ...) with the same subject
+       and message as the email (Patrick, 16 December 2026); the message
+       already ends with taste10.com/get, so no separate address is passed
+       (some apps would then show the link twice). On a computer it stays what it is in the page, an
        email ready to send in the page's language (Patrick, 16 December 2026:
        people on a computer send an email, not a copied link).
-    2. The header's "Get the app": on a phone it goes to /get?s=web, which
-       opens the phone's own store. On a computer, where no app can be
+    2. The header's "Get the app": on a phone it links straight to the
+       phone's own store (tagged web). Going through /get?s=web left Safari
+       on an empty page behind the App Store (Patrick, 16 December 2026);
+       a direct store link keeps this page where it was. On a computer, where no app can be
        installed, it opens a small panel under the button with the two
        badges and the QR code; a click elsewhere or Escape closes it.
 
@@ -34,14 +38,25 @@
       // A computer (or a phone without a share menu) follows the email link.
       if (computer || !navigator.share) return;
       event.preventDefault();
-      var text = event.currentTarget.getAttribute('data-text') || '';
-      // A cancelled share menu rejects; that is not an error.
-      navigator.share({ title: 'Taste10', text: text, url: SHARE_URL }).catch(function () {});
+      var link = event.currentTarget;
+      var text = link.getAttribute('data-text') || SHARE_URL;
+      var subject = link.getAttribute('data-subject') || 'Taste10';
+      // A cancelled share menu rejects; that is not an error. The title is
+      // what Mail uses as the subject where the phone passes it on.
+      navigator.share({ title: subject, text: text }).catch(function () {});
     });
   }
   var button = document.querySelector('.get-app-btn');
   var panel = document.getElementById('get-app-panel');
-  if (!computer || !button || !panel) return;
+  if (!button || !panel) return;
+  if (!computer) {
+    // The panel holds both badges, already tagged: take the phone's own.
+    var android = /Android/.test(navigator.userAgent || '');
+    var badges = panel.querySelectorAll('a.badge');
+    var store = badges[android ? 1 : 0];
+    if (store) button.setAttribute('href', store.getAttribute('href'));
+    return;
+  }
 
   function setOpen(open) {
     panel.hidden = !open;

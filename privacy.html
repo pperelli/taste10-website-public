@@ -58,8 +58,9 @@
     taste profile and your diet are sent to our AI provider; the
     other companies that help us run Taste10 are listed below. Payments go
     through Apple or Google; we never see your card. We do not sell your
-    personal data, and there is currently no advertising or tracking in the
-    app. You can delete your account in the app at any time; the little that
+    personal data, and there is no advertising in the app. To see which of
+    our own ads work, the app reports how far a new install got, never what
+    you scan, your taste or your diet. You can delete your account in the app at any time; the little that
     remains afterwards is explained below.</p>
   </div>
 
@@ -218,8 +219,8 @@
     <dd>Keeping the service secure and working, finding faults, preventing
       misuse (for example limits on how many scans an account can make in a
       day and in 30 days), understanding how memberships develop over time (see RevenueCat
-      below), counting how often Taste10 is shared, and creating anonymous
-      statistics.</dd>
+      below), counting how often Taste10 is shared, knowing which of our ads work, and
+      creating anonymous statistics.</dd>
 
     <dt>Establishing or defending legal claims</dt>
     <dd>The history of changes to your diet, so that what
@@ -266,8 +267,9 @@
       dates, plan, price, renewals and cancellations, and the country of the
       store, plus the technical data any request carries, such as the IP
       address. When we compare different versions of the membership screen, it also
-      learns which one you were shown. Nothing about your taste or diet is
-      ever sent to it.</dd>
+      learns which one you were shown. Where AppsFlyer is used (below), it also
+      receives the AppsFlyer ID and tells AppsFlyer about memberships.
+      Nothing about your taste or diet is ever sent to it.</dd>
 
     <dt>Sentry: error reports</dt>
     <dd>When the app or our server runs into an error, a report goes to
@@ -289,8 +291,28 @@
       runs on a test device, so that tests stay out of our figures. It contains no name, email address, photographs,
       taste data or diet; IP addresses are discarded, and PostHog
       stores no identifier of its own on your phone. You can switch it off at
-      any time: Profile, "Help improve Taste10". (Our legitimate interest in
-      improving the app; switching it off is your right to object.)</dd>
+      any time: Profile, Advanced settings, "Help improve Taste10". (Our
+      legitimate interest in improving the app; switching it off is your
+      right to object.)</dd>
+
+    <dt>AppsFlyer: which ad brought an install</dt>
+    <dd>In some countries, AppsFlyer Ltd. (Israel, which the EU and
+      Switzerland recognise as protecting data adequately) tells us which of
+      our ads led to an install. It receives that the app was installed and
+      how far it got. It also receives technical
+      data such as the IP address and phone model, a random AppsFlyer ID and,
+      on Android, Google's advertising ID. It tells the ad network that showed
+      the ad that it led to an install. It never receives your name, email
+      address, photographs, what you scan, your taste or your diet. You can
+      switch it off: Profile, Advanced settings, "Help improve Taste10". (Our
+      legitimate interest in knowing which ads work; switching it off is your
+      right to object.)</dd>
+
+    <dt>Apple: anonymous ad reports on iPhones</dt>
+    <dd>On iPhones the app also tells Apple's own ad measurement how far a new
+      install got. Only if you came from one of our ads does Apple report this
+      to the ad network, as a count per campaign without any identifier. The
+      same switch stops it.</dd>
 
     <dt>Google (Workspace): email</dt>
     <dd>The emails with your sign-in code are sent through our Google
@@ -366,7 +388,8 @@
   <p>
     The usage records in PostHog also stay after deletion, under the same
     account number, so that our figures stay correct. PostHog deletes them
-    after one year, and we delete them sooner if you ask.
+    after one year, and we delete them sooner if you ask. AppsFlyer's records
+    are not linked to your account; we have them deleted if you ask.
   </p>
 
   <h2>Your rights</h2>
@@ -384,8 +407,11 @@
 
   <h2>If you live in the United States</h2>
   <p>
-    We do not sell your personal data, and we do not share it for targeted
-    advertising. Taste10 does not collect allergies or intolerances, and the
+    We do not sell your personal data, and there is no advertising in the
+    app. To measure our own ads, the ad network that showed you one of them
+    learns that it led to an install (see AppsFlyer above); the switch "Help
+    improve Taste10" stops this. Nothing about your diet is ever part of it.
+    Taste10 does not collect allergies or intolerances, and the
     diets it offers are lifestyle choices. Some US state laws define
     "consumer health data" broadly; what that means for Taste10, and your
     rights, are set out in our
@@ -415,7 +441,7 @@
     the app or by email before a change that matters takes effect.
   </p>
 
-  <p class="updated">Last updated: 22 November 2026</p>
+  <p class="updated">Last updated: 16 December 2026</p>
 </main>
 
 <footer class="bottom">

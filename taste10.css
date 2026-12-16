@@ -3214,6 +3214,14 @@ body.site-taste10 footer.bottom .stores-live .badge img {
    320 px): with "Get the app" the header was up to 36 px too wide. The logo
    keeps only its mark there (it still links home; the name is in the page),
    and the gaps shrink. */
+/* Polish "Pobierz aplikacj\0119" is longer: the logo mark alone up to 374 px
+   (16 December 2026; at 361-374 px the header was 12 px too wide). */
+@media (max-width: 374px) {
+  html[lang="pl"] body.site-taste10 header.top .wrap:has(.get-app-btn) .brand span {
+    display: none;
+  }
+}
+
 @media (max-width: 360px) {
   body.site-taste10 header.top .wrap:has(.get-app-btn) .brand span {
     display: none;
@@ -3222,5 +3230,18 @@ body.site-taste10 footer.bottom .stores-live .badge img {
     gap: 0.3rem;
     padding-left: 0.75rem;
     padding-right: 0.75rem;
+  }
+}
+
+/* Very narrow phones (320 px): a single long word ("Datenschutzerklärung")
+   or a source address wider than the screen may break instead of pushing
+   the page sideways (16 December 2026; older than the store links). */
+@media (max-width: 360px) {
+  body.site-taste10 main h1 {
+    hyphens: auto;
+    overflow-wrap: break-word;
+  }
+  body.site-taste10 main li a {
+    overflow-wrap: anywhere;
   }
 }

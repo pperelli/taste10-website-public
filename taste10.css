@@ -3005,3 +3005,175 @@ body.site-taste10 footer.bottom .footer-stores .store strong {
 .words-picked .word-list {
   margin: 0;
 }
+
+/* ---------------------------------------------------------------------
+   The live store links (since 16 December 2026, Patrick; first on the
+   English Taste Guides overview only, scripts/build_site.py LAUNCHED).
+   The badges are Apple's and Google's own artwork, unchanged, at the same
+   height (Apple: never under 40 px). The QR code shows only on a computer
+   (a pointer that can hover, and room for it); on a phone the badge is
+   tapped. */
+.stores-live {
+  align-items: center;
+  gap: 0.75rem 1rem;
+}
+
+.stores-live .badge {
+  display: inline-block;
+  line-height: 0;
+}
+
+.stores-live .badge img {
+  height: 48px;
+  width: auto;
+}
+
+.stores-live .qr {
+  display: none;
+  margin: 0 0 0 0.5rem;
+  align-items: center;
+  gap: 0.6rem;
+  max-width: 13rem;
+  text-align: left;
+}
+
+.stores-live .qr img {
+  width: 96px;
+  height: 96px;
+  padding: 4px;
+  border-radius: 8px;
+  background: #fff;
+  border: 1px solid var(--line);
+}
+
+.stores-live .qr figcaption {
+  font-size: 0.85rem;
+  line-height: 1.35;
+  color: var(--ink-soft);
+}
+
+/* On a computer at any window width; in a narrow window it moves to the
+   next line instead of disappearing (Patrick, 16 December 2026). */
+@media (hover: hover) and (pointer: fine) {
+  .stores-live .qr {
+    display: flex;
+  }
+}
+
+body.site-taste10 footer.bottom .stores-live .badge img {
+  height: 44px;
+}
+
+/* The line under the badges: an invitation to tell somebody, in italics,
+   its last words the link that shares (share.js). Centred like the testing
+   line it replaced. */
+.share-line {
+  text-align: center;
+  margin: 0.75rem 0 0;
+  color: var(--ink-soft);
+  font-size: 0.88rem;
+}
+
+.share-line a,
+.share-call {
+  white-space: nowrap;
+}
+
+/* "Get the app" in the header, between the menu and the languages. */
+.get-app-btn {
+  margin-left: 1rem;
+  padding: 0.35rem 0.9rem;
+  border-radius: 999px;
+  background: var(--accent);
+  color: #fff;
+  font-size: 0.9rem;
+  font-weight: 600;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.get-app-btn:hover {
+  background: var(--accent-deep);
+  color: #fff;
+}
+
+.get-app-btn + .lang-menu {
+  margin-left: 0.5rem;
+}
+
+@media (max-width: 1024px) {
+  .get-app-btn {
+    margin-left: auto;
+  }
+}
+
+/* The panel "Get the app" opens on a computer (share.js): the badges and
+   the QR code in a card under the button, like the language list. */
+.get-app-panel {
+  position: absolute;
+  right: 1rem;
+  top: calc(100% + 0.4rem);
+  z-index: 20;
+  padding: 1rem 1.1rem;
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  box-shadow: var(--shadow);
+}
+
+.get-app-panel[hidden] {
+  display: none;
+}
+
+.get-app-panel .stores-live {
+  margin: 0;
+  flex-wrap: nowrap;
+}
+
+/* On a phone the header holds the logo, "Get the app", the languages and the
+   menu button on one line: the language button shows only its globe there
+   (Patrick, 4 November 2026 foresaw it), the gaps get smaller. Only on pages
+   with the button (.get-app-btn ~), so other pages are unchanged. */
+@media (max-width: 480px) {
+  body.site-taste10 header.top .wrap:has(.get-app-btn) .brand {
+    margin-right: 0.5rem;
+  }
+  .get-app-btn {
+    padding: 0.3rem 0.75rem;
+    font-size: 0.85rem;
+  }
+  .get-app-btn ~ .lang-menu summary {
+    font-size: 0;
+    gap: 0;
+    padding: 0.45rem 0.55rem;
+  }
+  .get-app-btn ~ .lang-menu summary::after {
+    display: none;
+  }
+  .get-app-btn ~ .menu-button {
+    margin-left: 0.4rem;
+  }
+  /* the two badges side by side in the page's box, as in the footer */
+  .stores-live .badge img {
+    height: 40px;
+  }
+}
+
+@media (max-width: 480px) {
+  body.site-taste10 header.top .wrap:has(.get-app-btn) {
+    gap: 0.4rem;
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+  .get-app-btn + .lang-menu,
+  .get-app-btn ~ .menu-button {
+    margin-left: 0;
+  }
+}
+
+/* The badges open the store in a new tab too, but carry no arrow: they are
+   the stores' own artwork and must not be altered. */
+.stores-live a.badge[target="_blank"]::after {
+  content: none;
+  display: none;
+}

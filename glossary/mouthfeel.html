@@ -144,7 +144,15 @@
       <a href="/taste-tools/">Taste Tools</a>
       <a href="/glossary/" aria-current="true">Taste Glossary</a>
     </nav>
-    <details class="lang-menu">
+
+    <a class="get-app-btn" href="/get?s=web" aria-controls="get-app-panel" aria-expanded="false">Get the app</a>
+    <div class="get-app-panel" id="get-app-panel" hidden>
+    <div class="stores stores-live in-panel" aria-label="Where to get Taste10">
+      <a class="badge" href="https://apps.apple.com/app/apple-store/id6812444915?pt=129462995&amp;ct=web&amp;mt=8" target="_blank" rel="noopener"><img src="/img/badge-app-store-en.svg" alt="Download on the App Store" width="144" height="48"></a>
+      <a class="badge" href="https://play.google.com/store/apps/details?id=com.taste10.app&amp;referrer=utm_source%3Dweb%26utm_campaign%3Dweb" target="_blank" rel="noopener"><img src="/img/badge-google-play-en.png" alt="Get it on Google Play" width="161" height="48"></a>
+      <figure class="qr"><img src="/img/qr-get-web.svg" alt="" width="96" height="96"><figcaption>On a computer? Scan with your phone's camera.</figcaption></figure>
+    </div>
+    </div>    <details class="lang-menu">
       <summary aria-label="Language: English"><svg class="icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg>EN</summary>
       <nav class="lang" aria-label="Language">
         <a href="/glossary/mouthfeel.html" aria-current="true" data-lang="en">English</a>
@@ -238,11 +246,18 @@
   <section class="cta" aria-labelledby="cta-title">
     <h2 id="cta-title">Which textures do you enjoy?</h2>
     <p>Some people love a crunch, others want everything soft and creamy. <a href="/">Taste10</a> learns your personal taste, including the textures you enjoy, and predicts how much you will like a food or drink before you try it, with the reason why.</p>
-    <div class="stores" aria-label="Where to get Taste10">
-      <span class="store"><small>Coming soon to the</small><strong>App Store</strong></span>
-      <span class="store"><small>Coming soon to</small><strong>Google Play</strong></span>
+    <div class="stores stores-live" aria-label="Where to get Taste10">
+      <a class="badge" href="https://apps.apple.com/app/apple-store/id6812444915?pt=129462995&amp;ct=web&amp;mt=8" target="_blank" rel="noopener"><img src="/img/badge-app-store-en.svg" alt="Download on the App Store" width="144" height="48"></a>
+      <a class="badge" href="https://play.google.com/store/apps/details?id=com.taste10.app&amp;referrer=utm_source%3Dweb%26utm_campaign%3Dweb" target="_blank" rel="noopener"><img src="/img/badge-google-play-en.png" alt="Get it on Google Play" width="161" height="48"></a>
+      <figure class="qr"><img src="/img/qr-get-web.svg" alt="" width="96" height="96"><figcaption>On a computer? Scan with your phone's camera.</figcaption></figure>
     </div>
-    <p class="early">Taste10 is in testing. Want to try it early? <a href="/support.html">Get in touch</a>.</p>
+    <p class="share-line">Know someone who would love a score for their personal taste?<br>
+<span class="share-call">&#x1F449; <a class="share-link" href="mailto:?subject=An%20app%20you%20might%20like%3A%20Taste10&amp;body=Hi%21%20%F0%9F%91%8B%0A%0AI%20came%20across%20Taste10%2C%20an%20app%20that%20learns%20your%20personal%20taste%20and%20tells%20you%20how%20much%20you%20will%20enjoy%20a%20food%2C%20drink%2C%20dish%20or%20menu%20before%20you%20try%20it%2C%20with%20the%20reason%20why.%20I%20thought%20it%20might%20be%20something%20for%20you%3A%0A%0Ahttps%3A//taste10.com/get%0A" data-subject="An app you might like: Taste10" data-text="Hi! 👋
+
+I came across Taste10, an app that learns your personal taste and tells you how much you will enjoy a food, drink, dish or menu before you try it, with the reason why. I thought it might be something for you:
+
+https://taste10.com/get
+">Let them know about Taste10.</a> &#x1F48C;</span></p>
   </section>
 
   <section class="faq" aria-labelledby="questions">
@@ -286,9 +301,10 @@
 <footer class="bottom">
   <div class="wrap">
     <p class="store-name footer-store-name">Taste10: Your Taste Companion</p>
-    <div class="stores footer-stores" aria-label="Where to get Taste10">
-      <span class="store"><small>Coming soon to the</small><strong>App Store</strong></span>
-      <span class="store"><small>Coming soon to</small><strong>Google Play</strong></span>
+    <div class="stores stores-live footer-stores" aria-label="Where to get Taste10">
+      <a class="badge" href="https://apps.apple.com/app/apple-store/id6812444915?pt=129462995&amp;ct=web&amp;mt=8" target="_blank" rel="noopener"><img src="/img/badge-app-store-en.svg" alt="Download on the App Store" width="144" height="48"></a>
+      <a class="badge" href="https://play.google.com/store/apps/details?id=com.taste10.app&amp;referrer=utm_source%3Dweb%26utm_campaign%3Dweb" target="_blank" rel="noopener"><img src="/img/badge-google-play-en.png" alt="Get it on Google Play" width="161" height="48"></a>
+      <figure class="qr"><img src="/img/qr-get-web.svg" alt="" width="96" height="96"><figcaption>On a computer? Scan with your phone's camera.</figcaption></figure>
     </div>
     <a href="/">Home</a>
     <a href="/how-it-works/">How Taste10 Works</a>
@@ -307,6 +323,7 @@
 </footer>
 
 <script src="/mail.js"></script>
+<script src="/share.js?v=6584b7bf"></script>
 
 </body>
 </html>

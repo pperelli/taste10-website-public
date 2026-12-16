@@ -8,21 +8,19 @@
   <!--
     taste10.com/get -- the link every shared scan and taste portrait ends with
     (the app's docs/SHARING.md). It sends an iPhone to the App Store and an
-    Android phone to Google Play; anything else, and every phone until the
-    store listings exist, goes to the homepage, which picks the language.
-
-    ON LAUNCH DAY: fill in the two links below. Until then they stay empty:
-    no store link before the store page exists (CLAUDE.md, hard rule 8).
+    Android phone to Google Play; a computer goes to the App Store page too
+    (Patrick, 16 December 2026: a page that shows the app, rather than the
+    homepage; the store page works in a browser). Filled in on launch day,
+    16 December 2026, when both store pages were live (CLAUDE.md, hard rule 8).
     Store links are the same in every country; the store opens its local page.
   -->
   <script>
     (function () {
-      var APP_STORE = '';   // e.g. https://apps.apple.com/app/id6812444915
-      var GOOGLE_PLAY = ''; // e.g. https://play.google.com/store/apps/details?id=com.taste10.app
+      var APP_STORE = 'https://apps.apple.com/app/id6812444915';
+      var GOOGLE_PLAY = 'https://play.google.com/store/apps/details?id=com.taste10.app';
       var ua = navigator.userAgent || '';
-      var isIos = /iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && 'ontouchend' in document);
       var isAndroid = /Android/.test(ua);
-      var target = (isIos && APP_STORE) || (isAndroid && GOOGLE_PLAY) || '/';
+      var target = isAndroid ? GOOGLE_PLAY : APP_STORE;
       window.location.replace(target);
     })();
   </script>

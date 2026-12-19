@@ -490,6 +490,27 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://taste10.com/pl/jedzenie-za-granica/kuchnia-grecka.html"/>
   </url>
   <url>
+    <loc>https://taste10.com/eating-abroad/turkish-menu-guide.html</loc>
+    <lastmod>2026-12-19</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://taste10.com/eating-abroad/turkish-menu-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://taste10.com/de/essen-im-ausland/tuerkisches-essen.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://taste10.com/pl/jedzenie-za-granica/kuchnia-turecka.html"/>
+  </url>
+  <url>
+    <loc>https://taste10.com/de/essen-im-ausland/tuerkisches-essen.html</loc>
+    <lastmod>2026-12-19</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://taste10.com/eating-abroad/turkish-menu-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://taste10.com/de/essen-im-ausland/tuerkisches-essen.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://taste10.com/pl/jedzenie-za-granica/kuchnia-turecka.html"/>
+  </url>
+  <url>
+    <loc>https://taste10.com/pl/jedzenie-za-granica/kuchnia-turecka.html</loc>
+    <lastmod>2026-12-19</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://taste10.com/eating-abroad/turkish-menu-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://taste10.com/de/essen-im-ausland/tuerkisches-essen.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://taste10.com/pl/jedzenie-za-granica/kuchnia-turecka.html"/>
+  </url>
+  <url>
     <loc>https://taste10.com/how-it-works/personal-taste-score.html</loc>
     <lastmod>2026-11-02</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://taste10.com/how-it-works/personal-taste-score.html"/>
@@ -698,6 +719,27 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://taste10.com/glossary/tangy.html"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://taste10.com/de/geschmackslexikon/tangy-bedeutung.html"/>
     <xhtml:link rel="alternate" hreflang="pl" href="https://taste10.com/pl/slownik-smaku/tangy-po-polsku.html"/>
+  </url>
+  <url>
+    <loc>https://taste10.com/glossary/savoury.html</loc>
+    <lastmod>2026-12-19</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://taste10.com/glossary/savoury.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://taste10.com/de/geschmackslexikon/herzhaft-bedeutung.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://taste10.com/pl/slownik-smaku/wytrawny-smak.html"/>
+  </url>
+  <url>
+    <loc>https://taste10.com/de/geschmackslexikon/herzhaft-bedeutung.html</loc>
+    <lastmod>2026-12-19</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://taste10.com/glossary/savoury.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://taste10.com/de/geschmackslexikon/herzhaft-bedeutung.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://taste10.com/pl/slownik-smaku/wytrawny-smak.html"/>
+  </url>
+  <url>
+    <loc>https://taste10.com/pl/slownik-smaku/wytrawny-smak.html</loc>
+    <lastmod>2026-12-19</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://taste10.com/glossary/savoury.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://taste10.com/de/geschmackslexikon/herzhaft-bedeutung.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://taste10.com/pl/slownik-smaku/wytrawny-smak.html"/>
   </url>
   <url>
     <loc>https://taste10.com/how-it-works/how-taste10-learns-your-taste.html</loc>
@@ -1499,21 +1541,21 @@
   </url>
   <url>
     <loc>https://taste10.com/eating-abroad/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://taste10.com/eating-abroad/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://taste10.com/de/essen-im-ausland/"/>
     <xhtml:link rel="alternate" hreflang="pl" href="https://taste10.com/pl/jedzenie-za-granica/"/>
   </url>
   <url>
     <loc>https://taste10.com/de/essen-im-ausland/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://taste10.com/eating-abroad/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://taste10.com/de/essen-im-ausland/"/>
     <xhtml:link rel="alternate" hreflang="pl" href="https://taste10.com/pl/jedzenie-za-granica/"/>
   </url>
   <url>
     <loc>https://taste10.com/pl/jedzenie-za-granica/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://taste10.com/eating-abroad/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://taste10.com/de/essen-im-ausland/"/>
     <xhtml:link rel="alternate" hreflang="pl" href="https://taste10.com/pl/jedzenie-za-granica/"/>
@@ -1541,21 +1583,21 @@
   </url>
   <url>
     <loc>https://taste10.com/glossary/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://taste10.com/glossary/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://taste10.com/de/geschmackslexikon/"/>
     <xhtml:link rel="alternate" hreflang="pl" href="https://taste10.com/pl/slownik-smaku/"/>
   </url>
   <url>
     <loc>https://taste10.com/de/geschmackslexikon/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://taste10.com/glossary/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://taste10.com/de/geschmackslexikon/"/>
     <xhtml:link rel="alternate" hreflang="pl" href="https://taste10.com/pl/slownik-smaku/"/>
   </url>
   <url>
     <loc>https://taste10.com/pl/slownik-smaku/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://taste10.com/glossary/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://taste10.com/de/geschmackslexikon/"/>
     <xhtml:link rel="alternate" hreflang="pl" href="https://taste10.com/pl/slownik-smaku/"/>

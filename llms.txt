@@ -140,6 +140,7 @@ Key facts:
 ## Taste Tools
 
 - [Taste Tools](https://taste10.com/taste-tools/): Free tools and quizzes for everyday food choices, starting with what to eat today.
+- [Your Apple Finder: which apple should I buy?](https://taste10.com/taste-tools/best-apples.html): Which apple should I buy? Tap what it’s for, how sweet you like it and the bite you want, and your Apple Finder lists every apple that suits you, best first.
 - [Words to describe food: find the right ones in a few taps](https://taste10.com/taste-tools/words-to-describe-food.html): Words to describe food, picked for you: tap how a dish tastes and feels, and get the right words from 75, each with what it means and an example.
 - [Weird Food Combos: would you eat them?](https://taste10.com/taste-tools/weird-food-combos.html): Weird food combos that taste good, from fries in a milkshake to apple pie with cheddar. Say yes or no to 12 and see why each combination works.
 - [Food Trivia Quiz: how much do you know about taste?](https://taste10.com/taste-tools/food-trivia-quiz.html): Food trivia questions and answers about taste: play a 10-question quiz or use all 40 at a quiz night. Chilli, umami, coffee and cheese, each with the why.
@@ -154,6 +155,7 @@ Key facts:
 ## Geschmacks-Tools
 
 - [Geschmacks-Tools](https://taste10.com/de/geschmacks-tools/): Kostenlose Tools und Quizze für die tägliche Essenswahl, angefangen mit der Frage, was du heute essen sollst.
+- [Dein Apfel-Finder: Welcher Apfel passt zu mir?](https://taste10.com/de/geschmacks-tools/welcher-apfel.html): Welche Äpfel für Apfelkuchen, Apfelmus oder zum Reinbeißen? Tippe, wofür, wie süß und welchen Biss, und dein Apfel-Finder zeigt jede passende Sorte.
 - [Essen beschreiben: die richtigen Wörter, schnell gefunden](https://taste10.com/de/geschmacks-tools/essen-beschreiben.html): Essen beschreiben leicht gemacht: Tippe an, wie ein Gericht schmeckt und sich anfühlt, und finde die passenden Wörter, dazu Synonyme für lecker.
 - [Komische Essenskombinationen: Würdest du das essen?](https://taste10.com/de/geschmacks-tools/komische-essenskombinationen.html): Komische Essenskombinationen, die gut schmecken: von Pommes im Milchshake bis Apple Pie mit Cheddar. Sag Ja oder Nein zu 12 und erfahre, warum sie passen.
 - [Essen-Quiz: Wie viel weißt du über Geschmack?](https://taste10.com/de/geschmacks-tools/essen-quiz.html): Ein Essen-Quiz mit 40 Quizfragen und Antworten rund um Geschmack: spiel 10 Fragen oder nimm alle für deinen Quizabend. Chili, Umami, Kaffee, Käse und mehr.
@@ -168,6 +170,7 @@ Key facts:
 ## Narzędzia smaku
 
 - [Narzędzia smaku](https://taste10.com/pl/narzedzia-smaku/): Darmowe narzędzia i quizy do codziennych wyborów jedzenia, na początek: co dziś zjeść.
+- [Twoja wyszukiwarka jabłek: jakie jabłko wybrać?](https://taste10.com/pl/narzedzia-smaku/jakie-jablka.html): Jakie jabłka do szarlotki, na mus albo na surowo? Wybierz, do czego, jak słodkie i jak chrupiące, a wyszukiwarka pokaże wszystkie pasujące odmiany.
 - [Jak opisać jedzenie? Znajdź właściwe słowa w kilka kliknięć](https://taste10.com/pl/narzedzia-smaku/jak-opisac-jedzenie.html): Jak opisać jedzenie? Kliknij, jak smakuje i jaką ma konsystencję, a dostaniesz pasujące słowa, a do tego synonimy słowa „pyszne”.
 - [Dziwne połączenia smakowe: zjesz to?](https://taste10.com/pl/narzedzia-smaku/dziwne-polaczenia-smakowe.html): Dziwne połączenia smakowe i dziwne połączenia jedzenia, które smakują: od frytek w milkshake’u po szarlotkę z cheddarem. Odpowiedz na 12 i zobacz, czemu pasują.
 - [Quiz o jedzeniu: ile wiesz o smaku?](https://taste10.com/pl/narzedzia-smaku/quiz-o-jedzeniu.html): Quiz kulinarny i pytania do quizu z odpowiedziami: zagraj w 10 pytań o smak albo użyj wszystkich 40 na wieczór quizowy. Ciekawostki kulinarne z wyjaśnieniem.

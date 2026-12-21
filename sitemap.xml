@@ -1498,6 +1498,27 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://taste10.com/pl/narzedzia-smaku/jak-opisac-jedzenie.html"/>
   </url>
   <url>
+    <loc>https://taste10.com/taste-tools/best-apples.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://taste10.com/taste-tools/best-apples.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://taste10.com/de/geschmacks-tools/welcher-apfel.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://taste10.com/pl/narzedzia-smaku/jakie-jablka.html"/>
+  </url>
+  <url>
+    <loc>https://taste10.com/de/geschmacks-tools/welcher-apfel.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://taste10.com/taste-tools/best-apples.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://taste10.com/de/geschmacks-tools/welcher-apfel.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://taste10.com/pl/narzedzia-smaku/jakie-jablka.html"/>
+  </url>
+  <url>
+    <loc>https://taste10.com/pl/narzedzia-smaku/jakie-jablka.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://taste10.com/taste-tools/best-apples.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://taste10.com/de/geschmacks-tools/welcher-apfel.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://taste10.com/pl/narzedzia-smaku/jakie-jablka.html"/>
+  </url>
+  <url>
     <loc>https://taste10.com/how-it-works/</loc>
     <lastmod>2026-11-02</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://taste10.com/how-it-works/"/>
@@ -1562,21 +1583,21 @@
   </url>
   <url>
     <loc>https://taste10.com/taste-tools/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://taste10.com/taste-tools/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://taste10.com/de/geschmacks-tools/"/>
     <xhtml:link rel="alternate" hreflang="pl" href="https://taste10.com/pl/narzedzia-smaku/"/>
   </url>
   <url>
     <loc>https://taste10.com/de/geschmacks-tools/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://taste10.com/taste-tools/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://taste10.com/de/geschmacks-tools/"/>
     <xhtml:link rel="alternate" hreflang="pl" href="https://taste10.com/pl/narzedzia-smaku/"/>
   </url>
   <url>
     <loc>https://taste10.com/pl/narzedzia-smaku/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://taste10.com/taste-tools/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://taste10.com/de/geschmacks-tools/"/>
     <xhtml:link rel="alternate" hreflang="pl" href="https://taste10.com/pl/narzedzia-smaku/"/>

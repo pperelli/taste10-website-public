@@ -54,6 +54,7 @@ Key facts:
 ## Taste Guides
 
 - [Taste Guides](https://taste10.com/guides/): What does it taste like? Plain-language guides to foods you may not know yet: taste, smell, texture, and what you might compare them to.
+- [Exotic fruits and what they taste like: a chart from sweet to sour](https://taste10.com/guides/exotic-fruits.html): Exotic fruits and what they taste like: a chart of 16, from sweet lychee and persimmon to sour passion fruit, with tips to pick a ripe one you’ll enjoy.
 - [Types of tea and what they taste like: a chart from mild to strong](https://taste10.com/guides/types-of-tea.html): Types of tea from mild to strong: white, green, oolong, black, pu-erh and herbal teas, what each tastes like, and how to pick one you’ll enjoy.
 - [Least fishy fish: 23 fish from mildest to strongest, and which to try first](https://taste10.com/guides/least-fishy-fish.html): 23 fish from mildest to strongest, why some fish taste fishy, and which to order first if you’re new to fish or don’t like its taste.
 - [Types of cheese and what they taste like: a chart from mild to strong](https://taste10.com/guides/types-of-cheese.html): 23 types of cheese from mild to strong: what mozzarella, Brie, Gouda, Gruyère, cheddar, Parmesan, Stilton and more taste like, and which to try next.
@@ -69,6 +70,7 @@ Key facts:
 ## Geschmacksratgeber
 
 - [Geschmacksratgeber](https://taste10.com/de/geschmacksratgeber/): Wie schmeckt das? Verständliche Ratgeber zu Lebensmitteln, die du vielleicht noch nicht kennst: Geschmack, Geruch, Konsistenz und womit man sie vergleicht.
+- [Exotische Früchte und wie sie schmecken: von süß bis sauer](https://taste10.com/de/geschmacksratgeber/exotische-fruechte.html): Exotische Früchte und wie sie schmecken: 16 Früchte von süßer Kaki und Litschi bis saurer Passionsfrucht, mit Tipps, woran du reife Früchte erkennst.
 - [Teesorten und wie sie schmecken: von mild bis kräftig](https://taste10.com/de/geschmacksratgeber/teesorten.html): Teesorten von mild bis kräftig: weißer, grüner, Oolong, schwarzer Tee, Pu-Erh und Kräutertees, wie sie schmecken und wie du einen findest, der dir schmeckt.
 - [Welcher Fisch schmeckt nicht nach Fisch? 23 Speisefische von mild bis kräftig](https://taste10.com/de/geschmacksratgeber/fisch-der-nicht-nach-fisch-schmeckt.html): 23 Speisefische von mild bis kräftig, warum mancher Fisch nach Fisch schmeckt und mit welchem du anfängst, wenn du Fisch eigentlich nicht magst.
 - [Käsesorten und wie sie schmecken: von mild bis kräftig](https://taste10.com/de/geschmacksratgeber/kaesesorten.html): 23 Käsesorten von mild bis kräftig: wie Mozzarella, Brie, Gouda, Tilsiter, Greyerzer, Parmesan und Roquefort schmecken und welche du als Nächstes probierst.
@@ -84,6 +86,7 @@ Key facts:
 ## Poradniki smaku
 
 - [Poradniki smaku](https://taste10.com/pl/poradniki-smaku/): Jak to smakuje? Proste poradniki o jedzeniu, którego możesz jeszcze nie znać: smak, zapach, konsystencja i do czego można je porównać.
+- [Owoce egzotyczne i jak smakują: od słodkich do kwaśnych](https://taste10.com/pl/poradniki-smaku/owoce-egzotyczne.html): Owoce egzotyczne i jak smakują: 16 owoców od słodkiego kaki i liczi po kwaśną marakuję. Podpowiadamy, jak poznać dojrzały owoc i od którego zacząć.
 - [Rodzaje herbat i jak smakują: od łagodnych do mocnych](https://taste10.com/pl/poradniki-smaku/rodzaje-herbat.html): Rodzaje herbat od łagodnych do mocnych: biała, zielona, oolong, czarna, pu-erh i napary ziołowe, jak smakują i jak wybrać taką, która ci zasmakuje.
 - [Która ryba najmniej smakuje rybą? 23 ryby od łagodnych do wyrazistych](https://taste10.com/pl/poradniki-smaku/najsmaczniejsza-ryba.html): 23 ryby od najłagodniejszych do najbardziej wyrazistych, dlaczego niektóre smakują rybą i od której zacząć, jeśli nie lubisz ryb.
 - [Rodzaje serów i jak smakują: od łagodnych do wyrazistych](https://taste10.com/pl/poradniki-smaku/rodzaje-serow.html): 23 rodzaje serów od łagodnych do wyrazistych: jak smakują mozzarella, twaróg, brie, gouda, gruyère, parmezan, roquefort i inne, i który wybrać na deskę serów.

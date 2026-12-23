@@ -82,6 +82,7 @@
         "Ranks the dishes on a menu by how well they fit the person",
         "Explains unfamiliar foods in plain words",
         "Checks every scan against the person's diet",
+        "Shows the nutrition values and an overall nutrition grade, read from the label or estimated",
         "Learns from ratings of what the person actually tried"
       ]
     },
@@ -127,6 +128,14 @@
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "Yes. You tell Taste10 which diets you follow, and every scan is checked against them, separately from taste: if something does not fit, you see a warning above the score. Taste10 doesn't check for allergens or food safety, though: with an allergy or intolerance, always check the label or ask the staff."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does Taste10 show nutrition values?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. The result shows the nutrition values and an overall nutrition grade, from Excellent to Very poor, read from the label or, where there is none in your photo, estimated. The grade follows a scientific method developed by public health experts and recommended by health authorities in several European countries. It is separate from your taste score and the same for everyone. It is general information, not medical or dietary advice, and you can switch it off."
           }
         },
         {
@@ -274,9 +283,9 @@
       <article class="feature wide">
         <img src="/img/taste10-caesar-salad-diet-warning.webp" alt="A Caesar salad beside a phone showing a warning sign above the score" width="640" height="640" loading="lazy">
         <div class="text">
-          <h3>Your diet comes first.</h3>
-          <p>Tell Taste10 what you don't eat, and every scan is checked against it.</p>
-          <p class="caption">Caesar salad for a vegetarian: the dressing usually contains anchovies. Worth asking before you order.</p>
+          <h3>Your diet first.<br>Nutrition too.</h3>
+          <p>Every scan checks what you don't eat, with a nutrition grade on top.</p>
+          <p class="caption">Caesar salad for a vegetarian: the dressing usually contains anchovies. Worth asking before you order. Nutrition: Average, mainly because of the salt.</p>
         </div>
       </article>
     </div>
@@ -330,6 +339,9 @@ https://taste10.com/get
 
     <h3>Does Taste10 check my diet?</h3>
     <p>Yes. You tell Taste10 which diets you follow, and every scan is checked against them, separately from taste: if something does not fit, you see a warning above the score. Taste10 doesn't check for allergens or food safety, though: with an allergy or intolerance, always check the label or ask the staff.</p>
+
+    <h3>Does Taste10 show nutrition values?</h3>
+    <p>Yes. The result shows the nutrition values and an overall nutrition grade, from Excellent to Very poor, read from the label or, where there is none in your photo, estimated. The grade follows a scientific method developed by public health experts and recommended by health authorities in several European countries. It is separate from your taste score and the same for everyone. It is general information, not medical or dietary advice, and you can switch it off.</p>
 
     <h3>What can I photograph with Taste10?</h3>
     <p>Anything to eat or drink: a packaged product, a drink, a dish on your plate, a shelf with several products, or a restaurant menu. You can take up to three photos at once. For a single product, the best result comes from a photo of the front of the pack, one of the ingredient list with the nutrition table, and one of the barcode.</p>

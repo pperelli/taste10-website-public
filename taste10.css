@@ -3345,3 +3345,119 @@ body.site-taste10 footer.bottom .stores-live .badge img {
     animation: none;
   }
 }
+
+/* THE APP'S RESULT CARDS, redrawn on a page ("What your Taste10 results tell you",
+   23 December 2026; Patrick: an article about the screen has to show the screen).
+   Real text instead of screenshots: sharp at any size, readable by search engines and
+   screen readers, and translated with the page. Sizes and colours are the app's
+   (src/theme.ts, ResultBody.tsx, NutritionCard.tsx, ScanItems.tsx there): if a card
+   changes in the app, change it here too. */
+.app-shot {
+  background: #f7ead9;
+  border-radius: 20px;
+  padding: 1.1rem;
+}
+
+.shot-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  align-items: center;
+  justify-content: center;
+}
+
+.shot-photos {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  justify-content: center;
+  flex: 0 1 150px;
+}
+
+.article .app-shot .shot-photo {
+  width: auto;
+  max-width: 150px;
+  max-height: 215px;
+  aspect-ratio: auto;
+  border-radius: 12px;
+}
+
+/* On a phone the photos stand above the card, two of them side by side. */
+@media (max-width: 600px) {
+  .shot-photos { flex-basis: 100%; flex-wrap: nowrap; }
+  .article .app-shot .shot-photo { max-width: 48%; }
+}
+
+.shot-cards {
+  flex: 1 1 290px;
+  max-width: 390px;
+  min-width: 0;
+  display: grid;
+  gap: 0.8rem;
+}
+
+.app-card {
+  background: #fffcf7;
+  border: 1px solid #ede4da;
+  border-radius: 14px;
+  padding: 1rem;
+  color: #1f1a17;
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
+.app-card.big { border-radius: 22px; padding: 1.3rem; }
+.app-card p { margin: 0 0 0.5rem; }
+.app-card > :last-child { margin-bottom: 0; }
+.app-card hr { border: 0; border-top: 1px solid #ede4da; margin: 0.6rem 0; }
+.app-card .mid { text-align: center; }
+.app-card .soft { color: #6b615a; }
+.app-card .app-label { font-size: 0.81rem; font-weight: 600; letter-spacing: 0.3px; text-transform: uppercase; color: #6b615a; }
+.app-card .app-small { font-size: 0.85rem; line-height: 1.45; color: #6b615a; }
+.app-card .app-title { font-size: 1.4rem; font-weight: 700; line-height: 1.25; color: #e8542f; }
+.app-card .app-score { text-align: center; font-size: 1.5rem; font-weight: 700; color: #6b615a; line-height: 1.1; margin: 0; }
+.app-score b { font-size: 4rem; letter-spacing: -2px; color: #e8542f; margin-right: 3px; }
+.app-score.mid-score b, .app-rank .mid-score { color: #8a6100; }
+.app-card.blocked { background: #b3261e; border-color: #b3261e; }
+.app-card.blocked p { color: #fff; }
+.app-card .app-h { font-size: 1.06rem; font-weight: 600; margin-bottom: 0.25rem; }
+
+.app-head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.5rem; }
+.app-card .app-head p { margin: 0; }
+.app-card .app-pill { color: #fff; border-radius: 999px; padding: 0.1rem 1rem; font-size: 0.81rem; }
+.app-pill b { font-size: 1.06rem; font-weight: 600; }
+.app-card .app-basis { font-size: 0.81rem; font-weight: 700; color: #6b615a; text-align: right; padding-right: 18px; margin-bottom: 0.1rem; }
+.article .app-rows, .article .app-rank { list-style: none; margin: 0 0 0.5rem; padding: 0; }
+.app-rows li { display: flex; align-items: center; gap: 8px; margin: 0 0 2px; font-size: 0.94rem; line-height: 1.5; }
+.app-rows li.sub { padding-left: 26px; }
+.app-rows li.sub span:first-of-type { color: #6b615a; }
+.app-rows i { width: 18px; height: 18px; background: #6b615a; -webkit-mask: var(--i) center / contain no-repeat; mask: var(--i) center / contain no-repeat; }
+.app-rows span:first-of-type { flex: 1; }
+.app-rows em { width: 10px; height: 10px; border-radius: 50%; }
+.app-rows .green { background: #2e8b57; }
+.app-rows .light { background: #8dbf4a; }
+.app-rows .rose { background: #c96a78; }
+.app-rows .red, .app-pill.red { background: #c8423b; }
+.app-rows .grey, .app-pill.grey { background: #b8afa6; }
+.app-rows .honey, .app-pill.honey { background: #e6b800; }
+.article .app-name [lang="ja"] { color: inherit; }
+.app-name { padding: 0 0.25rem; color: #1f1a17; }
+.app-name p { margin: 0 0 0.25rem; }
+.app-name .app-label { font-size: 0.81rem; font-weight: 600; letter-spacing: 0.3px; text-transform: uppercase; color: #6b615a; }
+.app-name .app-big { font-size: 1.5rem; font-weight: 700; line-height: 1.22; letter-spacing: -0.3px; }
+.app-name .soft { color: #6b615a; }
+
+.app-tip { position: relative; padding-left: 18px; margin-bottom: 0.6rem; color: #8a6100; }
+.app-tip::before { content: ""; position: absolute; left: 0; top: 7px; width: 10px; height: 10px; border-radius: 50%; background: currentColor; }
+.app-tip.best { color: #7a4e8c; }
+.app-card .app-tip p { margin: 0; }
+.app-tip p + p { color: #6b615a; }
+
+.app-chips { display: flex; flex-wrap: wrap; gap: 5px; }
+.app-chips span { background: #f7f1e8; border: 1.5px solid #e8542f; border-radius: 999px; padding: 0.3rem 0.65rem; font-size: 0.85rem; line-height: 1.4; }
+
+.article .app-rank { counter-reset: rank; border-top: 1px solid #ede4da; margin: 0.7rem 0 0; }
+.app-rank li { counter-increment: rank; display: flex; align-items: center; gap: 0.9rem; margin: 0; padding: 0.5rem 0; border-bottom: 1px solid #ede4da; }
+.app-rank li::before { content: counter(rank); font-weight: 600; color: #e8542f; }
+.app-rank span { flex: 1; }
+.app-rank b { font-weight: 600; color: #e8542f; }

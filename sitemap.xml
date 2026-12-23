@@ -805,6 +805,27 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://taste10.com/pl/jak-dziala-taste10/supermarket-za-granica.html"/>
   </url>
   <url>
+    <loc>https://taste10.com/how-it-works/what-your-results-tell-you.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://taste10.com/how-it-works/what-your-results-tell-you.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://taste10.com/de/so-funktioniert-taste10/was-dein-ergebnis-zeigt.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://taste10.com/pl/jak-dziala-taste10/co-mowi-wynik-taste10.html"/>
+  </url>
+  <url>
+    <loc>https://taste10.com/de/so-funktioniert-taste10/was-dein-ergebnis-zeigt.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://taste10.com/how-it-works/what-your-results-tell-you.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://taste10.com/de/so-funktioniert-taste10/was-dein-ergebnis-zeigt.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://taste10.com/pl/jak-dziala-taste10/co-mowi-wynik-taste10.html"/>
+  </url>
+  <url>
+    <loc>https://taste10.com/pl/jak-dziala-taste10/co-mowi-wynik-taste10.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://taste10.com/how-it-works/what-your-results-tell-you.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://taste10.com/de/so-funktioniert-taste10/was-dein-ergebnis-zeigt.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://taste10.com/pl/jak-dziala-taste10/co-mowi-wynik-taste10.html"/>
+  </url>
+  <url>
     <loc>https://taste10.com/how-it-works/your-taste-portrait.html</loc>
     <lastmod>2026-11-02</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://taste10.com/how-it-works/your-taste-portrait.html"/>
@@ -1520,21 +1541,21 @@
   </url>
   <url>
     <loc>https://taste10.com/how-it-works/</loc>
-    <lastmod>2026-11-02</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://taste10.com/how-it-works/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://taste10.com/de/so-funktioniert-taste10/"/>
     <xhtml:link rel="alternate" hreflang="pl" href="https://taste10.com/pl/jak-dziala-taste10/"/>
   </url>
   <url>
     <loc>https://taste10.com/de/so-funktioniert-taste10/</loc>
-    <lastmod>2026-11-03</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://taste10.com/how-it-works/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://taste10.com/de/so-funktioniert-taste10/"/>
     <xhtml:link rel="alternate" hreflang="pl" href="https://taste10.com/pl/jak-dziala-taste10/"/>
   </url>
   <url>
     <loc>https://taste10.com/pl/jak-dziala-taste10/</loc>
-    <lastmod>2026-11-03</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://taste10.com/how-it-works/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://taste10.com/de/so-funktioniert-taste10/"/>
     <xhtml:link rel="alternate" hreflang="pl" href="https://taste10.com/pl/jak-dziala-taste10/"/>

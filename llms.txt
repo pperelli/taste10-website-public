@@ -24,6 +24,7 @@ Key facts:
 ## How Taste10 Works
 
 - [How Taste10 Works](https://taste10.com/how-it-works/): Scan a product, a shelf or a menu in any language and see how much you will enjoy it. How Taste10 learns your taste, and what your portrait shows.
+- [What your Taste10 results tell you](https://taste10.com/how-it-works/what-your-results-tell-you.html): A Taste10 result explained with one example: your personal score and the reason why, the diet check, the nutrition grade and the tips.
 - [Your taste portrait: what it shows and how it grows](https://taste10.com/how-it-works/your-taste-portrait.html): Your Taste10 taste portrait is the picture Taste10 has of your palate: your taste archetype, your taste patterns and foods you might love. It grows as you rate.
 - [Choosing in a foreign supermarket](https://taste10.com/how-it-works/choosing-in-a-foreign-supermarket.html): Photograph a product or a whole shelf in a foreign supermarket and see what it is, what it tastes like and how well it fits your own taste.
 - [Reading a menu in a language you don't speak](https://taste10.com/how-it-works/read-a-menu-in-any-language.html): Photograph a menu in any language, even in a script you cannot read, and see what each dish is and which ones fit your own taste best.
@@ -33,6 +34,7 @@ Key facts:
 ## So funktioniert Taste10
 
 - [So funktioniert Taste10](https://taste10.com/de/so-funktioniert-taste10/): Fotografiere ein Produkt, ein Regal oder eine Speisekarte in jeder Sprache und sieh, wie gut es dir schmecken wird. Und so lernt Taste10 dich kennen.
+- [Was dein Taste10-Ergebnis dir sagt](https://taste10.com/de/so-funktioniert-taste10/was-dein-ergebnis-zeigt.html): Ein Taste10-Ergebnis an einem Beispiel erklärt: dein persönlicher Score mit Begründung, die Prüfung deiner Ernährung, die Nährwerte und die Tipps.
 - [Dein Geschmacksporträt: was es zeigt und wie es wächst](https://taste10.com/de/so-funktioniert-taste10/dein-geschmacksportraet.html): Dein Geschmacksporträt ist das Bild, das Taste10 von deinem Gaumen hat: dein Archetyp, deine Vorlieben und Lebensmittel, die du lieben könntest.
 - [Einkaufen im Supermarkt im Ausland](https://taste10.com/de/so-funktioniert-taste10/supermarkt-im-ausland.html): Fotografiere im Supermarkt im Ausland ein Produkt oder ein ganzes Regal und sieh, was es ist, wie es schmeckt und wie gut es zu deinem Geschmack passt.
 - [Eine Speisekarte lesen, deren Sprache du nicht sprichst](https://taste10.com/de/so-funktioniert-taste10/speisekarte-in-fremder-sprache.html): Fotografiere eine Speisekarte in jeder Sprache, auch in einer Schrift, die du nicht lesen kannst, und sieh, was jedes Gericht ist und was zu dir passt.
@@ -42,6 +44,7 @@ Key facts:
 ## Jak działa Taste10
 
 - [Jak działa Taste10](https://taste10.com/pl/jak-dziala-taste10/): Zrób zdjęcie produktu, półki albo menu w dowolnym języku i zobacz, jak bardzo ci zasmakuje. Jak Taste10 poznaje twój smak i co pokazuje portret smaku.
+- [Co mówi ci wynik Taste10](https://taste10.com/pl/jak-dziala-taste10/co-mowi-wynik-taste10.html): Wynik Taste10 wyjaśniony na przykładzie: spersonalizowany wynik z uzasadnieniem, sprawdzenie diety, wartości odżywcze i wskazówki.
 - [Twój portret smaku: co pokazuje i jak rośnie](https://taste10.com/pl/jak-dziala-taste10/portret-smaku.html): Twój portret smaku to obraz twojego podniebienia w Taste10: twój archetyp smaku, twoje nuty smakowe i jedzenie, które może ci zasmakować. Rośnie z każdą oceną.
 - [Zakupy w supermarkecie za granicą](https://taste10.com/pl/jak-dziala-taste10/supermarket-za-granica.html): Zrób zdjęcie produktu albo całej półki w supermarkecie za granicą i zobacz, co to jest, jak smakuje i jak bardzo pasuje do twojego smaku.
 - [Jak przeczytać menu w języku, którego nie znasz](https://taste10.com/pl/jak-dziala-taste10/menu-w-obcym-jezyku.html): Zrób zdjęcie menu w dowolnym języku, nawet w alfabecie, którego nie umiesz czytać, i zobacz, czym jest każde danie i które najbardziej pasują do ciebie.

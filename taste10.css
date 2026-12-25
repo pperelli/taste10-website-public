@@ -3865,3 +3865,183 @@ body.site-taste10 main.wrap.overview {
     backdrop-filter: none;
   }
 }
+
+/* ------------------------------------------------- app bar on articles */
+
+/* On trial on two pages (Patrick, 25 December 2026): a small bar at the bottom while a long
+   article or a tool scrolls, with the app box's look. app-bar.js shows it.
+   One line high on purpose: Google asks for "a small fraction of the screen". */
+.app-bar {
+  position: fixed;
+  left: 50%;
+  bottom: calc(0.7rem + env(safe-area-inset-bottom, 0px));
+  z-index: 9;
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  box-sizing: border-box;
+  /* A little wider than the article's card (42rem), so it stands out from it
+     (Patrick, 25 December 2026). */
+  width: min(46rem, 100% - 1.5rem);
+  padding: 0.5rem 0.4rem 0.5rem 0.6rem;
+  border: 1.5px solid var(--accent);
+  border-radius: 18px;
+  background: linear-gradient(100deg, var(--honey), var(--paper));
+  box-shadow: 0 4px 18px rgba(31, 26, 23, 0.18);
+  transform: translate(-50%, 160%);
+  visibility: hidden;
+  transition: transform 0.25s ease-out, visibility 0.25s;
+}
+
+.app-bar[hidden] {
+  display: none;
+}
+
+.app-bar.is-shown {
+  transform: translate(-50%, 0);
+  visibility: visible;
+}
+
+.app-bar > img {
+  flex: none;
+  width: 40px;
+  height: 40px;
+  margin: 0;
+  border-radius: 10px;
+}
+
+.app-bar p {
+  flex: 1;
+  margin: 0;
+  font-size: 0.95rem;
+  line-height: 1.25;
+}
+
+.app-bar p > span {
+  display: block;
+  text-wrap: balance;
+  color: var(--ink-soft);
+  font-size: 0.85rem;
+}
+
+/* On a computer a QR code instead of the button, beside the x, with the words
+   that say what it is for on its left. */
+.app-bar-scan {
+  display: none;
+  flex: none;
+  align-items: center;
+  gap: 0.7rem;
+}
+
+.app-bar .app-bar-scan p {
+  flex: none;
+  width: 6.8rem;
+  text-align: right;
+}
+
+.app-bar-scan strong {
+  color: var(--accent-deep);
+}
+
+.app-bar-scan img {
+  box-sizing: border-box;
+  width: 80px;
+  height: 80px;
+  margin: 0;
+  padding: 4px;
+  border-radius: 8px;
+  background: #fff;
+}
+
+@media (hover: hover) and (pointer: fine) and (min-width: 601px) {
+  .app-bar-scan {
+    display: flex;
+  }
+
+  .app-bar .app-bar-get {
+    display: none;
+  }
+}
+
+/* The page's end can scroll clear of the bar, and a tool's own bar (Picky
+   Eater Test) sits on top of it instead of under it. */
+body.has-app-bar {
+  padding-bottom: 7.5rem;
+}
+
+body.has-app-bar .picky-bar {
+  bottom: 7.4rem;
+}
+
+.app-bar-get {
+  flex: none;
+  padding: 0.55rem 1rem;
+  border-radius: 999px;
+  background: var(--accent);
+  color: #fff;
+  font-size: 0.95rem;
+  font-weight: 600;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.app-bar-get:hover {
+  background: var(--accent-deep);
+  color: #fff;
+}
+
+.app-bar-close {
+  flex: none;
+  width: 2.5rem;
+  height: 2.75rem;
+  margin-left: -0.5rem;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--ink-soft);
+  font: inherit;
+  font-size: 1.5rem;
+  line-height: 1;
+  cursor: pointer;
+}
+
+/* A narrow window: beside the QR code only the first line fits. */
+@media (max-width: 680px) {
+  .app-bar > p span {
+    display: none;
+  }
+}
+
+/* A phone has room for the first line only. */
+@media (max-width: 600px) {
+  .app-bar p span {
+    display: none;
+  }
+
+  body.has-app-bar .picky-bar {
+    bottom: 5.1rem;
+  }
+}
+
+@media (max-width: 350px) {
+  .app-bar > img {
+    display: none;
+  }
+
+  .app-bar-get {
+    padding: 0.55rem 0.8rem;
+    font-size: 0.85rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .app-bar {
+    transition: none;
+  }
+}
+
+@media print {
+  .app-bar {
+    display: none;
+  }
+}

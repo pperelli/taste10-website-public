@@ -3550,8 +3550,11 @@ body.site-taste10 footer.bottom .stores-live .badge img {
 /* ------------------------------------------------- overviews as cards */
 /* A section overview whose articles are cards with their pictures (Patrick,
    25 December 2026), written by scripts/build_site.py (CARD_OVERVIEWS). The
-   page is not one sheet, like the homepage: the introduction, every article
-   and the app box are each a card of their own, on the homepage's width. */
+   page is not one sheet, like the homepage: every article and the app
+   box are each a card of their own, on the homepage's width. The introduction
+   is no card but the open top of the page, straight on the food background: in
+   a card it looked like one more of them (Patrick, 25 December 2026, his pick
+   for the phone first, then for every size). */
 body.site-taste10 main.wrap.overview {
   max-width: 68rem;
   padding: 0 1.25rem;
@@ -3562,7 +3565,6 @@ body.site-taste10 main.wrap.overview {
   backdrop-filter: none;
 }
 
-.overview-intro,
 .index-cards li,
 .overview .cta {
   border: 1px solid var(--glass-edge);
@@ -3570,7 +3572,6 @@ body.site-taste10 main.wrap.overview {
   box-shadow: var(--shadow);
 }
 
-.overview-intro,
 .index-cards li {
   background: var(--glass);
   -webkit-backdrop-filter: blur(10px);
@@ -3587,12 +3588,11 @@ body.site-taste10 main.wrap.overview {
 }
 
 .overview-intro {
-  grid-template-columns: 15rem minmax(0, 1fr);
-  padding: 1.75rem 2.5rem;
+  grid-template-columns: 19rem minmax(0, 1fr);
+  padding: 1.25rem 2.5rem;
 }
 
 /* A soft fade instead of one flat colour (Patrick, 25 December 2026). */
-.overview-intro,
 .overview .cta {
   background: linear-gradient(100deg, var(--honey), var(--paper));
 }
@@ -3617,13 +3617,24 @@ body.site-taste10 main.wrap.overview {
   object-fit: cover;
 }
 
+/* The glow in the page's cream keeps the words clear of the food behind them. */
+.overview-intro h1,
+.overview-intro .lead {
+  color: var(--ink);
+  text-shadow: 0 0 6px var(--paper), 0 0 12px var(--paper), 0 0 18px var(--paper);
+}
+
 .overview-intro h1 {
-  margin-top: 0;
+  margin: 0 0 0.7rem;
+  font-size: 3.2rem;
+  line-height: 1.1;
 }
 
 .overview-intro .lead {
   margin: 0;
-  text-wrap: pretty; /* no single word on the last line */
+  font-size: 1.2rem;
+  line-height: 1.55;
+  text-wrap: balance; /* no word or two alone on the last line */
 }
 
 .index-cards {
@@ -3758,14 +3769,21 @@ body.site-taste10 main.wrap.overview {
   }
 
   .overview-intro {
-    grid-template-columns: 12rem minmax(0, 1fr);
+    grid-template-columns: 13rem minmax(0, 1fr);
+  }
+
+  .overview-intro h1 {
+    font-size: 2.7rem;
+  }
+
+  .overview-intro .lead {
+    font-size: 1.05rem;
+    line-height: 1.5;
   }
 }
 
-/* On a phone the introduction is no card but the open top of the page, painting,
-   large heading and text straight on the food background: as a card it had the
-   articles' width and looked like a lesser one of them (Patrick, 25 December
-   2026, his pick of three). The app box has its painting on top. */
+/* On a phone everything stands in one column: the introduction centred under its
+   painting, the app box with its painting on top. */
 @media (max-width: 600px) {
   .index-cards {
     grid-template-columns: minmax(0, 1fr);
@@ -3785,12 +3803,6 @@ body.site-taste10 main.wrap.overview {
   .overview-intro {
     display: block;
     padding: 1.1rem 0.5rem 0.6rem;
-    border: 0;
-    border-radius: 0;
-    background: none;
-    box-shadow: none;
-    -webkit-backdrop-filter: none;
-    backdrop-filter: none;
     text-align: center;
   }
 
@@ -3799,22 +3811,12 @@ body.site-taste10 main.wrap.overview {
     margin: 0 auto;
   }
 
-  /* The glow in the page's cream keeps the words clear of the food behind them. */
-  .overview-intro h1,
-  .overview-intro .lead {
-    color: var(--ink);
-    text-shadow: 0 0 6px var(--paper), 0 0 12px var(--paper), 0 0 18px var(--paper);
-  }
-
   .overview-intro h1 {
     margin: 0.4rem 0 0.5rem;
-    font-size: 2.7rem;
-    line-height: 1.1;
   }
 
   .overview-intro .lead {
-    font-size: 1.05rem;
-    line-height: 1.5;
+    text-wrap: pretty; /* the narrow column needs its full width */
   }
 
   .overview .cta > img {

@@ -3869,7 +3869,7 @@ body.site-taste10 main.wrap.overview {
 
 /* ------------------------------------------------- app bar on articles */
 
-/* On trial on two pages (Patrick, 25 December 2026): a small bar at the bottom while a long
+/* Patrick, 25 December 2026: a small bar at the bottom while a long
    article or a tool scrolls, with the app box's look. app-bar.js shows it.
    One line high on purpose: Google asks for "a small fraction of the screen". */
 .app-bar {
@@ -3945,9 +3945,13 @@ body.site-taste10 main.wrap.overview {
   text-align: right;
 }
 
-.app-bar:lang(de) .app-bar-scan p,
+/* Longer words than the English ones. */
+.app-bar:lang(de) .app-bar-scan p {
+  width: 8.4rem;
+}
+
 .app-bar:lang(pl) .app-bar-scan p {
-  width: 9rem; /* longer words than the English ones */
+  width: 9rem;
 }
 
 .app-bar-scan strong {

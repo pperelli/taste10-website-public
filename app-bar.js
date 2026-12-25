@@ -2,8 +2,8 @@
   public/app-bar.js
 
   PURPOSE
-    The small app bar at the bottom of articles and Taste Tools (on trial,
-    Patrick, 25 December 2026). The bar itself is in the page (.app-bar,
+    The small app bar at the bottom of articles and Taste Tools (Patrick,
+    25 December 2026). The bar itself is in the page (.app-bar,
     hidden); this file shows it with the first scroll and leaves it there,
     also back at the top and beside the page's own app box (his choice: a
     first draft came later and hid itself there). Only the x closes it, for

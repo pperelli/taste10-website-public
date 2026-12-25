@@ -28,37 +28,21 @@
   var button = bar.querySelector('.app-bar-get');
   var computer = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
 
-  // On a phone the bar waits for a calm moment. On a first visit pictures are
-  // still loading and Safari's own bar shrinks with the first scroll; coming in
-  // on top of that it blinked or stuttered (Patrick's iPhone, 25 December 2026).
-  var CALM_MS = 250; // no scrolling for this long counts as calm
-  var LATEST_MS = 2000; // from the first scroll: then it comes in anyway
-  var firstScroll = 0;
-  var lastScroll = 0;
-
-  function onScroll() {
-    if (window.scrollY <= 0 && !firstScroll) return;
-    lastScroll = performance.now();
-    if (firstScroll) return;
-    firstScroll = lastScroll;
-    if (computer) setTimeout(slideIn, 50);
-    else waitForCalm();
-  }
-
-  function waitForCalm() {
-    var now = performance.now();
-    var calm = document.readyState === 'complete' && now - lastScroll >= CALM_MS;
-    if (calm || now - firstScroll >= LATEST_MS) slideIn();
-    else setTimeout(waitForCalm, 50);
-  }
-
-  function slideIn() {
-    window.removeEventListener('scroll', onScroll);
-    if (!bar.isConnected) return;
-    bar.inert = false;
-    bar.classList.add('is-shown');
-    // A tool's own bar moves up (taste10.css).
-    document.body.classList.add('has-app-bar');
+  function show() {
+    if (window.scrollY <= 0) return;
+    window.removeEventListener('scroll', show);
+    // On a phone a moment later: with the first scroll Safari's own bar
+    // shrinks, and two bars moving at once hid ours and made it blink. Waiting
+    // until the page had loaded and scrolling rested (up to 2 s) was tried on
+    // 25 December 2026 and came too late for Patrick: keep it right after the
+    // first movement.
+    setTimeout(function () {
+      if (!bar.isConnected) return;
+      bar.inert = false;
+      bar.classList.add('is-shown');
+      // A tool's own bar moves up (taste10.css).
+      document.body.classList.add('has-app-bar');
+    }, computer ? 50 : 350);
   }
 
   if (!computer) {
@@ -79,6 +63,6 @@
   // Room under the page's end, from the start: adding it as the bar comes in
   // would lay out the whole page again in the middle of the movement.
   document.body.classList.add('app-bar-room');
-  window.addEventListener('scroll', onScroll, { passive: true });
-  onScroll();
+  window.addEventListener('scroll', show, { passive: true });
+  show();
 })();

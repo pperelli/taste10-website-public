@@ -3546,3 +3546,264 @@ body.site-taste10 footer.bottom .stores-live .badge img {
     transition: none;
   }
 }
+
+/* ------------------------------------------------- overviews as cards */
+/* A section overview whose articles are cards with their pictures (Patrick,
+   25 December 2026), written by scripts/build_site.py (CARD_OVERVIEWS). The
+   page is not one sheet, like the homepage: the introduction, every article
+   and the app box are each a card of their own, on the homepage's width. */
+body.site-taste10 main.wrap.overview {
+  max-width: 68rem;
+  padding: 0 1.25rem;
+  background: none;
+  border: 0;
+  box-shadow: none;
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+}
+
+.overview-intro,
+.index-cards li,
+.overview .cta {
+  border: 1px solid var(--glass-edge);
+  border-radius: 20px;
+  box-shadow: var(--shadow);
+}
+
+.overview-intro,
+.index-cards li {
+  background: var(--glass);
+  -webkit-backdrop-filter: blur(10px);
+  backdrop-filter: blur(10px);
+}
+
+/* Words on one side, a painting on the other, so the wide card is filled
+   (Patrick, 25 December 2026: centred text left it mostly empty). */
+.overview-intro,
+.overview .cta {
+  display: grid;
+  align-items: center;
+  gap: 1rem 2.5rem;
+}
+
+.overview-intro {
+  grid-template-columns: 15rem minmax(0, 1fr);
+  padding: 1.75rem 2.5rem;
+}
+
+/* A soft fade instead of one flat colour (Patrick, 25 December 2026). */
+.overview-intro,
+.overview .cta {
+  background: linear-gradient(100deg, var(--honey), var(--paper));
+}
+
+/* The introduction's painting is square with empty edges above and below:
+   trimmed here. The app box's painting is already cut to its edges. */
+.overview-intro img,
+.overview .cta > img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.overview-intro img {
+  aspect-ratio: 6 / 5;
+  object-fit: cover;
+}
+
+.overview-intro h1 {
+  margin-top: 0;
+}
+
+.overview-intro .lead {
+  margin: 0;
+  text-wrap: pretty; /* no single word on the last line */
+}
+
+.index-cards {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.25rem;
+  margin: 1.25rem 0;
+  padding: 0;
+}
+
+.index-cards li {
+  position: relative; /* the link below stretches over the whole card */
+  display: flex;
+  flex-direction: column;
+  margin: 0;
+  overflow: hidden;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.index-cards img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+}
+
+.index-cards a {
+  margin: 1rem 1.15rem 0;
+  color: var(--ink);
+  font-size: 1.08rem;
+  font-weight: 700;
+  line-height: 1.35;
+  text-decoration: none;
+  text-wrap: balance;
+}
+
+/* The main words of each title, as if gone over with a marker pen. Short ones
+   stay on one line; long ones may break and get the stroke on both lines. */
+.index-cards mark {
+  margin: 0 -0.12em;
+  padding: 0 0.12em;
+  background: linear-gradient(transparent 55%, #ffc9a8 55%, #ffc9a8 94%, transparent 94%);
+  color: inherit;
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+}
+
+.index-cards mark.whole {
+  white-space: nowrap;
+}
+
+.index-cards a::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 20px;
+}
+
+.index-cards a:focus-visible {
+  outline: none;
+}
+
+.index-cards a:focus-visible::after {
+  outline: 3px solid var(--accent);
+  outline-offset: -3px;
+}
+
+.index-cards span {
+  margin: 0.5rem 1.15rem 1.25rem;
+  color: var(--ink-soft);
+  font-size: 0.92rem;
+  line-height: 1.5;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .index-cards li:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 2px 4px rgba(31, 26, 23, 0.06), 0 14px 32px rgba(31, 26, 23, 0.12);
+  }
+
+  .index-cards li:hover a {
+    color: var(--accent-deep);
+  }
+}
+
+.overview .cta {
+  /* Leaves room for both badges and the QR code on one line. */
+  grid-template-columns: 22.5rem minmax(0, 1fr);
+  gap: 1rem 2rem;
+  margin: 0;
+  padding: 1.5rem 2rem;
+}
+
+.overview .cta .qr {
+  margin-left: 0;
+}
+
+.overview .cta .stores {
+  justify-content: flex-start;
+}
+
+.overview .cta .share-line {
+  text-align: left;
+}
+
+@media (max-width: 960px) {
+  .index-cards {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .overview .cta {
+    grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+  }
+}
+
+@media (max-width: 760px) {
+  body.site-taste10 main.wrap.overview:not(.home-main) {
+    margin: 1rem 0;
+    padding: 0 0.75rem;
+  }
+
+  .overview-intro,
+  .overview .cta {
+    gap: 0.75rem 1.5rem;
+    padding: 1.35rem 1.15rem;
+  }
+
+  .overview-intro {
+    grid-template-columns: 12rem minmax(0, 1fr);
+  }
+}
+
+/* On a phone the introduction is words only, so the first article is on the
+   first screen; the app box has its painting on top and is centred. */
+@media (max-width: 600px) {
+  .index-cards {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1rem;
+    margin: 1rem 0;
+  }
+
+  .overview-intro,
+  .overview .cta {
+    grid-template-columns: minmax(0, 1fr);
+    text-align: center;
+  }
+
+  .overview-intro img {
+    display: none;
+  }
+
+  .overview .cta > img {
+    max-width: 22rem;
+    margin: 0 auto;
+  }
+
+  .overview .cta .stores {
+    justify-content: center;
+  }
+
+  .overview .cta .share-line {
+    text-align: center;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .index-cards li {
+    transition: none;
+  }
+
+  .index-cards li:hover {
+    transform: none;
+  }
+}
+
+@media (prefers-reduced-transparency: reduce) {
+  body.site-taste10 main.wrap.overview {
+    background: none;
+  }
+
+  .overview-intro,
+  .index-cards li {
+    background: var(--paper);
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+  }
+}

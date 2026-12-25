@@ -3675,6 +3675,7 @@ body.site-taste10 main.wrap.overview {
 
 /* The main words of each title, as if gone over with a marker pen. Short ones
    stay on one line; long ones may break and get the stroke on both lines. */
+.article h1 mark,
 .index-cards mark {
   margin: 0 -0.12em;
   padding: 0 0.12em;
@@ -3944,8 +3945,14 @@ body.site-taste10 main.wrap.overview {
   text-align: right;
 }
 
+.app-bar:lang(de) .app-bar-scan p,
+.app-bar:lang(pl) .app-bar-scan p {
+  width: 9rem; /* longer words than the English ones */
+}
+
 .app-bar-scan strong {
   color: var(--accent-deep);
+  white-space: nowrap;
 }
 
 .app-bar-scan img {
@@ -4030,6 +4037,57 @@ body.has-app-bar .picky-bar {
 
   body.has-app-bar .picky-bar {
     bottom: 5.1rem;
+  }
+}
+
+/* The test's own bar on phones: its words, longest in German and Polish, ran
+   out of the bar or even the screen (25 December 2026). */
+@media (max-width: 430px) {
+  .picky-bar:not(:lang(en)) .picky-count {
+    font-size: 0.85rem;
+  }
+
+  .picky-bar:not(:lang(en)) .btn-main {
+    padding: 0.6rem 0.9rem;
+    font-size: 0.95rem;
+  }
+}
+
+@media (max-width: 389px) {
+  .picky-bar {
+    gap: 0.4rem;
+    padding: 0.45rem 0.45rem 0.45rem 0.8rem;
+  }
+
+  .picky-bar .picky-count,
+  .picky-bar:not(:lang(en)) .picky-count {
+    font-size: 0.8rem;
+  }
+
+  .picky-count span {
+    font-size: 1rem;
+  }
+
+  .picky-bar .btn-main,
+  .picky-bar:not(:lang(en)) .btn-main {
+    padding: 0.55rem 0.8rem;
+    font-size: 0.85rem;
+  }
+}
+
+@media (max-width: 350px) {
+  .picky-bar {
+    margin: 0.4rem -0.75rem 0;
+    padding-left: 0.7rem;
+  }
+
+  .picky-bar:not(:lang(en)) .picky-count {
+    font-size: 0.74rem;
+  }
+
+  .picky-bar:not(:lang(en)) .btn-main {
+    padding: 0.55rem 0.65rem;
+    font-size: 0.8rem;
   }
 }
 

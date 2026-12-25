@@ -3461,3 +3461,85 @@ body.site-taste10 footer.bottom .stores-live .badge img {
 .app-rank li::before { content: counter(rank); font-weight: 600; color: #e8542f; }
 .app-rank span { flex: 1; }
 .app-rank b { font-weight: 600; color: #e8542f; }
+
+/* ---------------------------------------------------------------------
+   Coffee Face-Off (Taste Tools, 25 December 2026): the heat tool's small
+   tiles and two side-by-side cards (.heat-pair), with a "vs" badge between
+   them and four pairs of bars growing outwards from the middle, so the eye
+   sees at once which drink has more of what (compare-coffee-drinks.js).
+   --------------------------------------------------------------------- */
+/* Three across on a phone, not four: "macchiato" did not fit a quarter of it. */
+.tiles-coffee {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+@media (min-width: 640px) {
+  .tiles-coffee {
+    grid-template-columns: repeat(6, 1fr);
+  }
+}
+
+.face-pair {
+  position: relative;
+}
+
+.face-vs {
+  position: absolute;
+  top: 4.6rem;
+  left: 50%;
+  width: 2.6rem;
+  height: 2.6rem;
+  margin-left: -1.3rem;
+  border-radius: 50%;
+  background: var(--accent);
+  color: #fff;
+  font-weight: 800;
+  line-height: 2.5rem;
+  text-align: center;
+}
+
+.face-rows {
+  margin: 1.2rem 0 0.4rem;
+}
+
+.face-row {
+  display: grid;
+  grid-template-columns: 1fr 6.6rem 1fr;
+  align-items: center;
+  margin: 0.5rem 0;
+}
+
+.face-label {
+  text-align: center;
+  font-size: 0.9rem;
+  font-weight: 700;
+}
+
+.face-track {
+  display: flex;
+  height: 0.9rem;
+  border-radius: 999px;
+  background: var(--line);
+  overflow: hidden;
+}
+
+.face-track:first-child {
+  justify-content: flex-end;
+}
+
+.face-bar {
+  width: 0;
+  border-radius: 999px;
+  background: var(--accent);
+  transition: width 0.7s cubic-bezier(0.2, 0.9, 0.3, 1);
+}
+
+.face-bar.b {
+  background: #7a4a2b;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .face-bar {
+    transition: none;
+  }
+}

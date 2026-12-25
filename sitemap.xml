@@ -1582,6 +1582,27 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://taste10.com/pl/narzedzia-smaku/jakie-jablka.html"/>
   </url>
   <url>
+    <loc>https://taste10.com/taste-tools/compare-coffee-drinks.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://taste10.com/taste-tools/compare-coffee-drinks.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://taste10.com/de/geschmacks-tools/kaffee-vergleich.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://taste10.com/pl/narzedzia-smaku/porownanie-kaw.html"/>
+  </url>
+  <url>
+    <loc>https://taste10.com/de/geschmacks-tools/kaffee-vergleich.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://taste10.com/taste-tools/compare-coffee-drinks.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://taste10.com/de/geschmacks-tools/kaffee-vergleich.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://taste10.com/pl/narzedzia-smaku/porownanie-kaw.html"/>
+  </url>
+  <url>
+    <loc>https://taste10.com/pl/narzedzia-smaku/porownanie-kaw.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://taste10.com/taste-tools/compare-coffee-drinks.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://taste10.com/de/geschmacks-tools/kaffee-vergleich.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://taste10.com/pl/narzedzia-smaku/porownanie-kaw.html"/>
+  </url>
+  <url>
     <loc>https://taste10.com/how-it-works/</loc>
     <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://taste10.com/how-it-works/"/>
@@ -1646,21 +1667,21 @@
   </url>
   <url>
     <loc>https://taste10.com/taste-tools/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://taste10.com/taste-tools/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://taste10.com/de/geschmacks-tools/"/>
     <xhtml:link rel="alternate" hreflang="pl" href="https://taste10.com/pl/narzedzia-smaku/"/>
   </url>
   <url>
     <loc>https://taste10.com/de/geschmacks-tools/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://taste10.com/taste-tools/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://taste10.com/de/geschmacks-tools/"/>
     <xhtml:link rel="alternate" hreflang="pl" href="https://taste10.com/pl/narzedzia-smaku/"/>
   </url>
   <url>
     <loc>https://taste10.com/pl/narzedzia-smaku/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://taste10.com/taste-tools/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://taste10.com/de/geschmacks-tools/"/>
     <xhtml:link rel="alternate" hreflang="pl" href="https://taste10.com/pl/narzedzia-smaku/"/>

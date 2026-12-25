@@ -198,6 +198,7 @@ Key facts:
 ## Taste Glossary
 
 - [Taste Glossary](https://taste10.com/glossary/): Taste explained in plain language: what the words for flavour really mean, and why the same food can taste so different to different people.
+- [What are the five basic tastes?](https://taste10.com/glossary/five-basic-tastes.html): What are the five basic tastes? Sweet, sour, salty, bitter and umami explained with foods for each, why the tongue map is wrong, and taste vs flavour.
 - [What does savoury mean? Savoury food and taste explained](https://taste10.com/glossary/savoury.html): Savoury meaning: food that is salty or spicy rather than sweet. What savoury tastes like, how it differs from salty and umami, and savoury foods.
 - [What does tangy mean? The tangy taste explained, with foods from mild to sharp](https://taste10.com/glossary/tangy.html): Tangy means pleasantly sharp and a little sour. What a tangy taste is, how it differs from sour, tart and zesty, and 16 tangy foods from mild to sharp.
 - [What do rare, medium and well done mean? Steak doneness explained, level by level](https://taste10.com/glossary/steak-doneness.html): What rare, medium rare, medium and well done mean, how each level of steak doneness tastes and feels, and how to order a steak you will enjoy.
@@ -213,6 +214,7 @@ Key facts:
 ## Geschmackslexikon
 
 - [Geschmackslexikon](https://taste10.com/de/geschmackslexikon/): Geschmack einfach erklärt: was die Wörter für Aromen wirklich bedeuten und warum dasselbe Essen für verschiedene Menschen so verschieden schmeckt.
+- [Welche fünf Geschmacksrichtungen gibt es?](https://taste10.com/de/geschmackslexikon/geschmacksrichtungen.html): Die fünf Geschmacksrichtungen einfach erklärt: Lebensmittel für süß, sauer, salzig, bitter und umami, und ob es Geschmackszonen auf der Zunge wirklich gibt.
 - [Was bedeutet herzhaft? Herzhafter Geschmack einfach erklärt](https://taste10.com/de/geschmackslexikon/herzhaft-bedeutung.html): Herzhaft Bedeutung: kräftig und würzig im Geschmack, nicht süß. Wie herzhaft schmeckt, der Unterschied zu deftig, salzig und umami, und herzhafte Lebensmittel.
 - [Was bedeutet tangy? Der säuerlich-frische Geschmack erklärt, mit Lebensmitteln von mild bis kräftig](https://taste10.com/de/geschmackslexikon/tangy-bedeutung.html): Tangy heißt angenehm säuerlich und frisch. Was das Wort beim Essen bedeutet, der Unterschied zu sauer und herb, und 16 Beispiele von mild bis kräftig.
 - [Garstufen beim Steak: Was bedeuten rare, medium und well done?](https://taste10.com/de/geschmackslexikon/garstufen-steak.html): Was rare, medium rare, medium und well done bedeuten, wie sich jede Garstufe beim Steak anfühlt und schmeckt und wie du ein Steak bestellst, das dir schmeckt.
@@ -228,6 +230,7 @@ Key facts:
 ## Słownik smaku
 
 - [Słownik smaku](https://taste10.com/pl/slownik-smaku/): Smak w prostych słowach: co naprawdę znaczą słowa opisujące smak i dlaczego to samo jedzenie smakuje różnym ludziom tak różnie.
+- [Jakie są podstawowe smaki? Pięć smaków w prostych słowach](https://taste10.com/pl/slownik-smaku/piec-smakow.html): Pięć podstawowych smaków w prostych słowach: jedzenie słodkie, kwaśne, słone, gorzkie i umami, kubki smakowe i mapa języka oraz to, czy ostry to smak.
 - [Co znaczy wytrawne jedzenie? Wytrawny smak wyjaśniony](https://taste10.com/pl/slownik-smaku/wytrawny-smak.html): Wytrawne jedzenie to jedzenie niesłodkie: słone, pikantne albo treściwe. Skąd to znaczenie, czym wytrawny różni się od słonego i umami, i przykłady.
 - [Co znaczy tangy? Kwaskowaty smak wyjaśniony, z przykładami od łagodnych do wyrazistych](https://taste10.com/pl/slownik-smaku/tangy-po-polsku.html): Tangy to po polsku przyjemnie kwaskowaty, orzeźwiający smak. Czym różni się od kwaśnego i cierpkiego, oraz 16 przykładów od łagodnych do wyrazistych.
 - [Stopnie wysmażenia steka: co znaczą rare, medium i well done?](https://taste10.com/pl/slownik-smaku/stopnie-wysmazenia-steka.html): Co znaczą rare, medium rare, medium i well done, jak smakuje i jaką konsystencję ma każdy stopień wysmażenia steka oraz jak zamówić stek, który ci zasmakuje.

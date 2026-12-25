@@ -784,6 +784,27 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://taste10.com/pl/slownik-smaku/wytrawny-smak.html"/>
   </url>
   <url>
+    <loc>https://taste10.com/glossary/five-basic-tastes.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://taste10.com/glossary/five-basic-tastes.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://taste10.com/de/geschmackslexikon/geschmacksrichtungen.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://taste10.com/pl/slownik-smaku/piec-smakow.html"/>
+  </url>
+  <url>
+    <loc>https://taste10.com/de/geschmackslexikon/geschmacksrichtungen.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://taste10.com/glossary/five-basic-tastes.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://taste10.com/de/geschmackslexikon/geschmacksrichtungen.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://taste10.com/pl/slownik-smaku/piec-smakow.html"/>
+  </url>
+  <url>
+    <loc>https://taste10.com/pl/slownik-smaku/piec-smakow.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://taste10.com/glossary/five-basic-tastes.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://taste10.com/de/geschmackslexikon/geschmacksrichtungen.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://taste10.com/pl/slownik-smaku/piec-smakow.html"/>
+  </url>
+  <url>
     <loc>https://taste10.com/how-it-works/how-taste10-learns-your-taste.html</loc>
     <lastmod>2026-11-02</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://taste10.com/how-it-works/how-taste10-learns-your-taste.html"/>
@@ -1688,21 +1709,21 @@
   </url>
   <url>
     <loc>https://taste10.com/glossary/</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://taste10.com/glossary/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://taste10.com/de/geschmackslexikon/"/>
     <xhtml:link rel="alternate" hreflang="pl" href="https://taste10.com/pl/slownik-smaku/"/>
   </url>
   <url>
     <loc>https://taste10.com/de/geschmackslexikon/</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://taste10.com/glossary/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://taste10.com/de/geschmackslexikon/"/>
     <xhtml:link rel="alternate" hreflang="pl" href="https://taste10.com/pl/slownik-smaku/"/>
   </url>
   <url>
     <loc>https://taste10.com/pl/slownik-smaku/</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://taste10.com/glossary/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://taste10.com/de/geschmackslexikon/"/>
     <xhtml:link rel="alternate" hreflang="pl" href="https://taste10.com/pl/slownik-smaku/"/>

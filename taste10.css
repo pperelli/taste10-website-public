@@ -3762,9 +3762,10 @@ body.site-taste10 main.wrap.overview {
   }
 }
 
-/* On a phone the introduction's painting is small, beside the heading, so the
-   first article is still on the first screen (words alone looked dull: Patrick,
-   25 December 2026); the app box has its painting on top and is centred. */
+/* On a phone the introduction is no card but the open top of the page, painting,
+   large heading and text straight on the food background: as a card it had the
+   articles' width and looked like a lesser one of them (Patrick, 25 December
+   2026, his pick of three). The app box has its painting on top. */
 @media (max-width: 600px) {
   .index-cards {
     grid-template-columns: minmax(0, 1fr);
@@ -3777,22 +3778,43 @@ body.site-taste10 main.wrap.overview {
     text-align: center;
   }
 
-  .overview-intro {
-    grid-template-columns: 8rem minmax(0, 1fr);
-    gap: 0.75rem 1rem;
+  body.site-taste10 main.wrap.overview:not(.home-main) {
+    margin-top: 0;
   }
 
-  /* Heading and text join the grid themselves: the text runs below both. */
-  .overview-intro > div {
-    display: contents;
+  .overview-intro {
+    display: block;
+    padding: 1.1rem 0.5rem 0.6rem;
+    border: 0;
+    border-radius: 0;
+    background: none;
+    box-shadow: none;
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+    text-align: center;
+  }
+
+  .overview-intro img {
+    width: 13rem;
+    margin: 0 auto;
+  }
+
+  /* The glow in the page's cream keeps the words clear of the food behind them. */
+  .overview-intro h1,
+  .overview-intro .lead {
+    color: var(--ink);
+    text-shadow: 0 0 6px var(--paper), 0 0 12px var(--paper), 0 0 18px var(--paper);
   }
 
   .overview-intro h1 {
-    margin: 0;
+    margin: 0.4rem 0 0.5rem;
+    font-size: 2.7rem;
+    line-height: 1.1;
   }
 
   .overview-intro .lead {
-    grid-column: 1 / -1;
+    font-size: 1.05rem;
+    line-height: 1.5;
   }
 
   .overview .cta > img {

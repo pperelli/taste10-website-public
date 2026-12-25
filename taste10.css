@@ -3746,9 +3746,15 @@ body.site-taste10 main.wrap.overview {
   text-align: left;
 }
 
+/* .long: a name with one very long word ("Geschmacksratgeber"), which cannot
+   break and would run out of the page in the usual size. */
 @media (max-width: 960px) {
   .index-cards {
     grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .overview-intro h1.long {
+    font-size: 1.9rem;
   }
 
   .overview .cta {
@@ -3813,6 +3819,10 @@ body.site-taste10 main.wrap.overview {
 
   .overview-intro h1 {
     margin: 0.4rem 0 0.5rem;
+  }
+
+  .overview-intro h1.long {
+    font-size: min(2.7rem, 9vw);
   }
 
   .overview-intro .lead {

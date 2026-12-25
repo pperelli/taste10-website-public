@@ -31,16 +31,15 @@
   function show() {
     if (window.scrollY <= 0) return;
     window.removeEventListener('scroll', show);
-    // Two frames later: the browser must have drawn the bar out of sight once,
-    // or it skips the way in and the bar is simply there.
-    requestAnimationFrame(function () {
-      requestAnimationFrame(function () {
-        bar.inert = false;
-        bar.classList.add('is-shown');
-        // Room under the page's end and for a tool's own bar (taste10.css).
-        document.body.classList.add('has-app-bar');
-      });
-    });
+    // On a phone a moment later: with the first scroll Safari's own bar
+    // shrinks, and two bars moving at once hid ours and made it blink.
+    setTimeout(function () {
+      if (!bar.isConnected) return;
+      bar.inert = false;
+      bar.classList.add('is-shown');
+      // A tool's own bar moves up (taste10.css).
+      document.body.classList.add('has-app-bar');
+    }, computer ? 50 : 350);
   }
 
   if (!computer) {
@@ -52,12 +51,15 @@
 
   bar.querySelector('.app-bar-close').addEventListener('click', function () {
     bar.remove();
-    document.body.classList.remove('has-app-bar');
+    document.body.classList.remove('has-app-bar', 'app-bar-room');
   });
 
   // Out of sight also means out of reach for the keyboard and screen readers.
   bar.inert = true;
   bar.hidden = false;
+  // Room under the page's end, from the start: adding it as the bar comes in
+  // would lay out the whole page again in the middle of the movement.
+  document.body.classList.add('app-bar-room');
   window.addEventListener('scroll', show, { passive: true });
   show();
 })();

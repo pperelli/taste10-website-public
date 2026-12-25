@@ -3888,14 +3888,14 @@ body.site-taste10 main.wrap.overview {
   border-radius: 18px;
   background: linear-gradient(100deg, var(--honey), var(--paper));
   box-shadow: 0 4px 18px rgba(31, 26, 23, 0.18);
-  /* Glides in: from well below the screen, slowing down at the end, fading in
-     on the way. A first 0.25 s looked on the iPhone as if it just appeared
-     (Patrick, 25 December 2026): there most of the way is behind Safari's bar. */
-  transform: translate(-50%, 220%);
-  opacity: 0;
-  visibility: hidden;
-  will-change: transform, opacity;
-  transition: transform 0.9s cubic-bezier(0.35, 0, 0.2, 1), opacity 0.6s ease-out, visibility 0.9s;
+  /* Slides in quickly with a small bounce, so the eye catches it (Patrick, 25
+     December 2026). Tried on his iPhone: 0.25 s looked as if it was just there,
+     0.9 s with a fade went unnoticed and blinked once. So movement only: no
+     opacity and no visibility, which made Safari draw the bar anew on the way.
+     It waits far enough down not to show through Safari's own bar. */
+  transform: translate(-50%, calc(100% + 9rem));
+  will-change: transform;
+  transition: transform 0.5s cubic-bezier(0.3, 1.35, 0.6, 1);
 }
 
 .app-bar[hidden] {
@@ -3904,8 +3904,6 @@ body.site-taste10 main.wrap.overview {
 
 .app-bar.is-shown {
   transform: translate(-50%, 0);
-  opacity: 1;
-  visibility: visible;
 }
 
 .app-bar > img {
@@ -3925,7 +3923,8 @@ body.site-taste10 main.wrap.overview {
 
 .app-bar p > span {
   display: block;
-  text-wrap: balance;
+  /* Not "balance": two equal lines left a wide gap before the QR code's words. */
+  text-wrap: pretty;
   color: var(--ink-soft);
   font-size: 0.85rem;
 }
@@ -3971,13 +3970,13 @@ body.site-taste10 main.wrap.overview {
 
 /* The page's end can scroll clear of the bar, and a tool's own bar (Picky
    Eater Test) sits on top of it instead of under it. */
-body.has-app-bar {
+body.app-bar-room {
   padding-bottom: 7.5rem;
 }
 
 /* It moves up together with the bar coming in. */
 .picky-bar {
-  transition: bottom 0.9s cubic-bezier(0.35, 0, 0.2, 1);
+  transition: bottom 0.5s cubic-bezier(0.3, 1.35, 0.6, 1);
 }
 
 body.has-app-bar .picky-bar {
@@ -4049,7 +4048,14 @@ body.has-app-bar .picky-bar {
 @media (prefers-reduced-motion: reduce) {
   .app-bar {
     transform: translate(-50%, 0);
-    transition: opacity 0.8s ease-out, visibility 0.8s;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.4s ease-out, visibility 0.4s;
+  }
+
+  .app-bar.is-shown {
+    opacity: 1;
+    visibility: visible;
   }
 
   .picky-bar {

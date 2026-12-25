@@ -3888,9 +3888,14 @@ body.site-taste10 main.wrap.overview {
   border-radius: 18px;
   background: linear-gradient(100deg, var(--honey), var(--paper));
   box-shadow: 0 4px 18px rgba(31, 26, 23, 0.18);
-  transform: translate(-50%, 160%);
+  /* Glides in: from well below the screen, slowing down at the end, fading in
+     on the way. A first 0.25 s looked on the iPhone as if it just appeared
+     (Patrick, 25 December 2026): there most of the way is behind Safari's bar. */
+  transform: translate(-50%, 220%);
+  opacity: 0;
   visibility: hidden;
-  transition: transform 0.25s ease-out, visibility 0.25s;
+  will-change: transform, opacity;
+  transition: transform 0.9s cubic-bezier(0.35, 0, 0.2, 1), opacity 0.6s ease-out, visibility 0.9s;
 }
 
 .app-bar[hidden] {
@@ -3899,6 +3904,7 @@ body.site-taste10 main.wrap.overview {
 
 .app-bar.is-shown {
   transform: translate(-50%, 0);
+  opacity: 1;
   visibility: visible;
 }
 
@@ -3969,6 +3975,11 @@ body.has-app-bar {
   padding-bottom: 7.5rem;
 }
 
+/* It moves up together with the bar coming in. */
+.picky-bar {
+  transition: bottom 0.9s cubic-bezier(0.35, 0, 0.2, 1);
+}
+
 body.has-app-bar .picky-bar {
   bottom: 7.4rem;
 }
@@ -4034,8 +4045,14 @@ body.has-app-bar .picky-bar {
   }
 }
 
+/* Whoever switched movement off on their device gets a soft fade instead. */
 @media (prefers-reduced-motion: reduce) {
   .app-bar {
+    transform: translate(-50%, 0);
+    transition: opacity 0.8s ease-out, visibility 0.8s;
+  }
+
+  .picky-bar {
     transition: none;
   }
 }

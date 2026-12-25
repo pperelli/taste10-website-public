@@ -31,10 +31,16 @@
   function show() {
     if (window.scrollY <= 0) return;
     window.removeEventListener('scroll', show);
-    bar.inert = false;
-    bar.classList.add('is-shown');
-    // Room under the page's end and for a tool's own bar (taste10.css).
-    document.body.classList.add('has-app-bar');
+    // Two frames later: the browser must have drawn the bar out of sight once,
+    // or it skips the way in and the bar is simply there.
+    requestAnimationFrame(function () {
+      requestAnimationFrame(function () {
+        bar.inert = false;
+        bar.classList.add('is-shown');
+        // Room under the page's end and for a tool's own bar (taste10.css).
+        document.body.classList.add('has-app-bar');
+      });
+    });
   }
 
   if (!computer) {

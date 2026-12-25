@@ -3597,6 +3597,12 @@ body.site-taste10 main.wrap.overview {
   background: linear-gradient(100deg, var(--honey), var(--paper));
 }
 
+/* The app boxes stand out from the cards around them, which on a phone fill
+   the screen just the same (Patrick, 25 December 2026). */
+.overview .cta {
+  border: 3px solid var(--accent);
+}
+
 /* The introduction's painting is square with empty edges above and below:
    trimmed here. The app box's painting is already cut to its edges. */
 .overview-intro img,
@@ -3713,6 +3719,10 @@ body.site-taste10 main.wrap.overview {
   padding: 1.5rem 2rem;
 }
 
+.overview .cta p {
+  text-wrap: pretty; /* no single word on the last line */
+}
+
 .overview .cta .qr {
   margin-left: 0;
 }
@@ -3752,8 +3762,9 @@ body.site-taste10 main.wrap.overview {
   }
 }
 
-/* On a phone the introduction is words only, so the first article is on the
-   first screen; the app box has its painting on top and is centred. */
+/* On a phone the introduction's painting is small, beside the heading, so the
+   first article is still on the first screen (words alone looked dull: Patrick,
+   25 December 2026); the app box has its painting on top and is centred. */
 @media (max-width: 600px) {
   .index-cards {
     grid-template-columns: minmax(0, 1fr);
@@ -3761,14 +3772,27 @@ body.site-taste10 main.wrap.overview {
     margin: 1rem 0;
   }
 
-  .overview-intro,
   .overview .cta {
     grid-template-columns: minmax(0, 1fr);
     text-align: center;
   }
 
-  .overview-intro img {
-    display: none;
+  .overview-intro {
+    grid-template-columns: 8rem minmax(0, 1fr);
+    gap: 0.75rem 1rem;
+  }
+
+  /* Heading and text join the grid themselves: the text runs below both. */
+  .overview-intro > div {
+    display: contents;
+  }
+
+  .overview-intro h1 {
+    margin: 0;
+  }
+
+  .overview-intro .lead {
+    grid-column: 1 / -1;
   }
 
   .overview .cta > img {

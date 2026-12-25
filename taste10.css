@@ -116,10 +116,13 @@ body.site-taste10 header.top .wrap {
   /* As wide as what is in it, centred (Patrick, 3 November 2026): in the
      article's 42rem the menu ran out to the right and the header sat
      off-centre; at the homepage's 68rem it left a wide empty gap after the
-     logo. Never narrower than an article, never wider than the homepage. */
+     logo. Never narrower than an article. No upper limit since 25 December
+     2026: with "Get the app" the German and Polish menus are wider than the
+     homepage's 68rem, and what did not fit ran out on the right only, so the
+     header sat off-centre (Patrick). fit-content never exceeds the screen. */
   width: fit-content;
   min-width: min(100%, 42rem);
-  max-width: 68rem;
+  max-width: none;
 }
 
 body.site-taste10 header.top .brand {

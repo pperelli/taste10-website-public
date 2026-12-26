@@ -1120,6 +1120,27 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://taste10.com/pl/praktyczne-porady/sushi-dla-poczatkujacych.html"/>
   </url>
   <url>
+    <loc>https://taste10.com/how-to/types-of-ramen.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://taste10.com/how-to/types-of-ramen.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://taste10.com/de/praxis-ratgeber/ramen-arten.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://taste10.com/pl/praktyczne-porady/rodzaje-ramenu.html"/>
+  </url>
+  <url>
+    <loc>https://taste10.com/de/praxis-ratgeber/ramen-arten.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://taste10.com/how-to/types-of-ramen.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://taste10.com/de/praxis-ratgeber/ramen-arten.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://taste10.com/pl/praktyczne-porady/rodzaje-ramenu.html"/>
+  </url>
+  <url>
+    <loc>https://taste10.com/pl/praktyczne-porady/rodzaje-ramenu.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://taste10.com/how-to/types-of-ramen.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://taste10.com/de/praxis-ratgeber/ramen-arten.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://taste10.com/pl/praktyczne-porady/rodzaje-ramenu.html"/>
+  </url>
+  <url>
     <loc>https://taste10.com/how-to/what-do-i-want-to-eat.html</loc>
     <lastmod>2026-12-18</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://taste10.com/how-to/what-do-i-want-to-eat.html"/>
@@ -1730,21 +1751,21 @@
   </url>
   <url>
     <loc>https://taste10.com/how-to/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://taste10.com/how-to/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://taste10.com/de/praxis-ratgeber/"/>
     <xhtml:link rel="alternate" hreflang="pl" href="https://taste10.com/pl/praktyczne-porady/"/>
   </url>
   <url>
     <loc>https://taste10.com/de/praxis-ratgeber/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://taste10.com/how-to/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://taste10.com/de/praxis-ratgeber/"/>
     <xhtml:link rel="alternate" hreflang="pl" href="https://taste10.com/pl/praktyczne-porady/"/>
   </url>
   <url>
     <loc>https://taste10.com/pl/praktyczne-porady/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://taste10.com/how-to/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://taste10.com/de/praxis-ratgeber/"/>
     <xhtml:link rel="alternate" hreflang="pl" href="https://taste10.com/pl/praktyczne-porady/"/>
